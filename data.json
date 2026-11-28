@@ -1,8 +1,8 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-11-28T15:01:08.086291Z",
-  "generated_warsaw": "2026-11-28T16:01:08.086291+01:00",
-  "last_results_sync_utc": "2026-11-28T15:01:04.646330Z",
+  "generated_utc": "2026-11-28T19:01:07.491975Z",
+  "generated_warsaw": "2026-11-28T20:01:07.491975+01:00",
+  "last_results_sync_utc": "2026-11-28T19:01:04.324122Z",
   "status": "LIVE",
   "singles": [],
   "no_bet": [
@@ -4219,7 +4219,7 @@
       "pick_name": "Suzan Lamens",
       "pick_probability": 0.6474731054077892,
       "pick_odds": null,
-      "virtual_status": "PENDING",
+      "virtual_status": "UNVERIFIABLE",
       "virtual_profit_1u": null
     },
     {
@@ -4253,8 +4253,8 @@
       "pick_name": "Carlos Alcaraz",
       "pick_probability": 0.9748125342252483,
       "pick_odds": 1.002,
-      "virtual_status": "PENDING",
-      "virtual_profit_1u": null
+      "virtual_status": "WIN",
+      "virtual_profit_1u": 0.0020000000000000018
     },
     {
       "match_id": "75b0cd1fde7835072b3030c8",
@@ -4287,8 +4287,8 @@
       "pick_name": "Guiomar Maristany Zuleta De Reales",
       "pick_probability": 0.598025773684565,
       "pick_odds": 1.303,
-      "virtual_status": "PENDING",
-      "virtual_profit_1u": null
+      "virtual_status": "WIN",
+      "virtual_profit_1u": 0.30299999999999994
     },
     {
       "match_id": "9c002132b22197e0b17176af",
@@ -18905,16 +18905,16 @@
       "NO_BET": {
         "metrics": {
           "n": 140,
-          "wins": 80,
+          "wins": 82,
           "losses": 33,
           "voids": 0,
-          "pending": 12,
+          "pending": 9,
           "review_required": 7,
-          "unverifiable": 8,
-          "wr": 0.7079646017699115,
-          "profit": 7.591000000000002,
-          "roi": 0.0671769911504425,
-          "pf": 1.2300303030303026,
+          "unverifiable": 9,
+          "wr": 0.7130434782608696,
+          "profit": 7.896000000000002,
+          "roi": 0.0686608695652174,
+          "pf": 1.2392727272727269,
           "max_dd": 6.267,
           "avg_odds": 1.5407692307692316,
           "avg_ev": -0.10761459888007073,
@@ -19371,6 +19371,14 @@
             {
               "at": "2026-11-28T15:01:04.646330Z",
               "equity": 7.591
+            },
+            {
+              "at": "2026-11-28T19:01:04.324122Z",
+              "equity": 7.593
+            },
+            {
+              "at": "2026-11-28T19:01:04.324122Z",
+              "equity": 7.896
             }
           ]
         },
@@ -22051,8 +22059,8 @@
             "ev": null,
             "selection_group": "NO_BET",
             "selection_reason": "real pre-match odds unavailable",
-            "status": "PENDING",
-            "settled_utc": null,
+            "status": "UNVERIFIABLE",
+            "settled_utc": "2026-11-28T19:01:04.324122Z",
             "profit_1u": null
           },
           {
@@ -22071,9 +22079,9 @@
             "ev": -0.023237840706301194,
             "selection_group": "NO_BET",
             "selection_reason": "EV/quality/confidence threshold not passed",
-            "status": "PENDING",
-            "settled_utc": null,
-            "profit_1u": null
+            "status": "WIN",
+            "settled_utc": "2026-11-28T19:01:04.324122Z",
+            "profit_1u": 0.0020000000000000018
           },
           {
             "prediction_id": "5dea59cc61f9a10a32cdb343",
@@ -22091,9 +22099,9 @@
             "ev": -0.22077241688901184,
             "selection_group": "NO_BET",
             "selection_reason": "EV/quality/confidence threshold not passed",
-            "status": "PENDING",
-            "settled_utc": null,
-            "profit_1u": null
+            "status": "WIN",
+            "settled_utc": "2026-11-28T19:01:04.324122Z",
+            "profit_1u": 0.30299999999999994
           },
           {
             "prediction_id": "a69ffb3549adcbf08231c957",
@@ -22180,16 +22188,16 @@
       "ALL_PICKS": {
         "metrics": {
           "n": 217,
-          "wins": 107,
+          "wins": 109,
           "losses": 78,
           "voids": 0,
-          "pending": 14,
+          "pending": 11,
           "review_required": 10,
-          "unverifiable": 8,
-          "wr": 0.5783783783783784,
-          "profit": -4.180999999999999,
-          "roi": -0.022599999999999995,
-          "pf": 0.9463974358974361,
+          "unverifiable": 9,
+          "wr": 0.5828877005347594,
+          "profit": -3.8759999999999994,
+          "roi": -0.020727272727272723,
+          "pf": 0.9503076923076924,
           "max_dd": 13.158000000000001,
           "avg_odds": 2.111106280193237,
           "avg_ev": 0.2266844729346797,
@@ -22934,6 +22942,14 @@
             {
               "at": "2026-11-28T15:01:04.646330Z",
               "equity": -4.181
+            },
+            {
+              "at": "2026-11-28T19:01:04.324122Z",
+              "equity": -4.179
+            },
+            {
+              "at": "2026-11-28T19:01:04.324122Z",
+              "equity": -3.876
             }
           ]
         },
@@ -27134,8 +27150,8 @@
             "ev": null,
             "selection_group": "NO_BET",
             "selection_reason": "real pre-match odds unavailable",
-            "status": "PENDING",
-            "settled_utc": null,
+            "status": "UNVERIFIABLE",
+            "settled_utc": "2026-11-28T19:01:04.324122Z",
             "profit_1u": null
           },
           {
@@ -27174,9 +27190,9 @@
             "ev": -0.023237840706301194,
             "selection_group": "NO_BET",
             "selection_reason": "EV/quality/confidence threshold not passed",
-            "status": "PENDING",
-            "settled_utc": null,
-            "profit_1u": null
+            "status": "WIN",
+            "settled_utc": "2026-11-28T19:01:04.324122Z",
+            "profit_1u": 0.0020000000000000018
           },
           {
             "prediction_id": "5dea59cc61f9a10a32cdb343",
@@ -27194,9 +27210,9 @@
             "ev": -0.22077241688901184,
             "selection_group": "NO_BET",
             "selection_reason": "EV/quality/confidence threshold not passed",
-            "status": "PENDING",
-            "settled_utc": null,
-            "profit_1u": null
+            "status": "WIN",
+            "settled_utc": "2026-11-28T19:01:04.324122Z",
+            "profit_1u": 0.30299999999999994
           },
           {
             "prediction_id": "a69ffb3549adcbf08231c957",
@@ -28108,16 +28124,16 @@
           {
             "label": "1.00-1.49",
             "n": 65,
-            "wins": 43,
+            "wins": 45,
             "losses": 13,
             "voids": 0,
-            "pending": 5,
+            "pending": 3,
             "review_required": 4,
             "unverifiable": 0,
-            "wr": 0.7678571428571429,
-            "profit": -0.9200000000000006,
-            "roi": -0.016428571428571438,
-            "pf": 0.9292307692307692,
+            "wr": 0.7758620689655172,
+            "profit": -0.6150000000000007,
+            "roi": -0.010603448275862081,
+            "pf": 0.9526923076923078,
             "max_dd": 2.9000000000000004,
             "avg_odds": 1.2827230769230769,
             "avg_ev": -0.21885025612030495,
@@ -28346,6 +28362,14 @@
               {
                 "at": "2026-11-28T11:01:05.093714Z",
                 "equity": -0.92
+              },
+              {
+                "at": "2026-11-28T19:01:04.324122Z",
+                "equity": -0.918
+              },
+              {
+                "at": "2026-11-28T19:01:04.324122Z",
+                "equity": -0.615
               }
             ]
           },
@@ -28680,16 +28704,16 @@
           {
             "label": "<0%",
             "n": 100,
-            "wins": 64,
+            "wins": 66,
             "losses": 22,
             "voids": 0,
-            "pending": 8,
+            "pending": 6,
             "review_required": 6,
             "unverifiable": 0,
-            "wr": 0.7441860465116279,
-            "profit": 5.209,
-            "roi": 0.06056976744186046,
-            "pf": 1.236772727272727,
+            "wr": 0.75,
+            "profit": 5.513999999999999,
+            "roi": 0.0626590909090909,
+            "pf": 1.2506363636363633,
             "max_dd": 3.148,
             "avg_odds": 1.4266800000000006,
             "avg_ev": -0.1770617701243977,
@@ -29038,6 +29062,14 @@
               {
                 "at": "2026-11-28T15:01:04.646330Z",
                 "equity": 5.209
+              },
+              {
+                "at": "2026-11-28T19:01:04.324122Z",
+                "equity": 5.211
+              },
+              {
+                "at": "2026-11-28T19:01:04.324122Z",
+                "equity": 5.514
               }
             ]
           },
@@ -29256,16 +29288,16 @@
           {
             "label": "1.00-1.49",
             "n": 70,
-            "wins": 48,
+            "wins": 50,
             "losses": 13,
             "voids": 0,
-            "pending": 5,
+            "pending": 3,
             "review_required": 4,
             "unverifiable": 0,
-            "wr": 0.7868852459016393,
-            "profit": 0.9730000000000001,
-            "roi": 0.015950819672131147,
-            "pf": 1.074846153846154,
+            "wr": 0.7936507936507936,
+            "profit": 1.278,
+            "roi": 0.020285714285714285,
+            "pf": 1.0983076923076924,
             "max_dd": 2.6950000000000003,
             "avg_odds": 1.2895714285714288,
             "avg_ev": -0.1913438960666108,
@@ -29514,6 +29546,14 @@
               {
                 "at": "2026-11-28T11:01:05.093714Z",
                 "equity": 0.973
+              },
+              {
+                "at": "2026-11-28T19:01:04.324122Z",
+                "equity": 0.975
+              },
+              {
+                "at": "2026-11-28T19:01:04.324122Z",
+                "equity": 1.278
               }
             ]
           },
@@ -30118,16 +30158,16 @@
           {
             "label": "<0%",
             "n": 100,
-            "wins": 64,
+            "wins": 66,
             "losses": 22,
             "voids": 0,
-            "pending": 8,
+            "pending": 6,
             "review_required": 6,
             "unverifiable": 0,
-            "wr": 0.7441860465116279,
-            "profit": 5.209,
-            "roi": 0.06056976744186046,
-            "pf": 1.236772727272727,
+            "wr": 0.75,
+            "profit": 5.513999999999999,
+            "roi": 0.0626590909090909,
+            "pf": 1.2506363636363633,
             "max_dd": 3.148,
             "avg_odds": 1.4266800000000006,
             "avg_ev": -0.1770617701243977,
@@ -30476,6 +30516,14 @@
               {
                 "at": "2026-11-28T15:01:04.646330Z",
                 "equity": 5.209
+              },
+              {
+                "at": "2026-11-28T19:01:04.324122Z",
+                "equity": 5.211
+              },
+              {
+                "at": "2026-11-28T19:01:04.324122Z",
+                "equity": 5.514
               }
             ]
           },
@@ -30979,7 +31027,7 @@
       }
     },
     "calibration": {
-      "n": 185,
+      "n": 187,
       "bins": [
         {
           "bin": "0-10%",
@@ -31013,9 +31061,9 @@
         },
         {
           "bin": "50-60%",
-          "n": 133,
-          "predicted": 0.5481270822924682,
-          "actual": 0.5338345864661654
+          "n": 134,
+          "predicted": 0.5484994605864391,
+          "actual": 0.5373134328358209
         },
         {
           "bin": "60-70%",
@@ -31037,13 +31085,13 @@
         },
         {
           "bin": "90-100%",
-          "n": 2,
-          "predicted": 0.920145317711226,
+          "n": 3,
+          "predicted": 0.9383677232159,
           "actual": 1.0
         }
       ],
-      "brier": 0.23489198419936663,
-      "log_loss": 0.6594534248440043
+      "brier": 0.23324724472693514,
+      "log_loss": 0.6552861771195434
     }
   },
   "source": {
