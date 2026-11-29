@@ -1,8 +1,8 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-11-28T23:00:10.239916Z",
-  "generated_warsaw": "2026-11-29T00:00:10.239916+01:00",
-  "last_results_sync_utc": "2026-11-28T23:00:06.301197Z",
+  "generated_utc": "2026-11-29T07:00:28.792712Z",
+  "generated_warsaw": "2026-11-29T08:00:28.792712+01:00",
+  "last_results_sync_utc": "2026-11-29T03:00:05.458077Z",
   "status": "LIVE",
   "singles": [],
   "no_bet": [
@@ -4423,6 +4423,40 @@
       "pick_name": "Philip Henning",
       "pick_probability": 0.5203819727222159,
       "pick_odds": 1.24,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
+    },
+    {
+      "match_id": "7f8ef7a30552293a10129f02",
+      "tour": "ATP",
+      "surface": "HARD",
+      "start_utc": "2026-11-29T18:00:00Z",
+      "tournament": "Temuco Challenger",
+      "player1": "Ignacio Carou",
+      "player2": "Diego Fernandez Flores",
+      "prediction_id": "e3e536732318f49e2b942a6a",
+      "p1": 0.3457351337552874,
+      "p2": 0.6542648662447126,
+      "ev": -0.14225876035318186,
+      "decision": "NO_BET",
+      "model_confidence": 0.569277564549371,
+      "data_quality": 0.8928571428571429,
+      "decision_reason": "EV/quality/confidence threshold not passed",
+      "p1_odds": 3.39,
+      "p2_odds": 1.311,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-11-29T07:00:10.226052Z",
+      "odds_source_updated_utc": null,
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "2",
+      "pick_name": "Diego Fernandez Flores",
+      "pick_probability": 0.6542648662447126,
+      "pick_odds": 1.311,
       "virtual_status": "PENDING",
       "virtual_profit_1u": null
     }
@@ -18904,11 +18938,11 @@
       },
       "NO_BET": {
         "metrics": {
-          "n": 140,
+          "n": 141,
           "wins": 82,
           "losses": 34,
           "voids": 0,
-          "pending": 8,
+          "pending": 9,
           "review_required": 7,
           "unverifiable": 9,
           "wr": 0.7068965517241379,
@@ -18916,9 +18950,9 @@
           "roi": 0.05944827586206898,
           "pf": 1.2028235294117644,
           "max_dd": 6.267,
-          "avg_odds": 1.5407692307692316,
-          "avg_ev": -0.10761459888007073,
-          "avg_probability": 0.5829550799809551,
+          "avg_odds": 1.5390152671755732,
+          "avg_ev": -0.10787905812795708,
+          "avg_probability": 0.5834608231459463,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -22186,16 +22220,36 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "e3e536732318f49e2b942a6a",
+            "match_id": "7f8ef7a30552293a10129f02",
+            "tour": "ATP",
+            "player1_name": "Ignacio Carou",
+            "player2_name": "Diego Fernandez Flores",
+            "start_utc": "2026-11-29T18:00:00Z",
+            "predicted_utc": "2026-11-29T07:00:16.104752Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Diego Fernandez Flores",
+            "model_probability": 0.6542648662447126,
+            "offered_odds": 1.311,
+            "ev": -0.14225876035318186,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 217,
+          "n": 218,
           "wins": 109,
           "losses": 79,
           "voids": 0,
-          "pending": 10,
+          "pending": 11,
           "review_required": 10,
           "unverifiable": 9,
           "wr": 0.5797872340425532,
@@ -22203,9 +22257,9 @@
           "roi": -0.025936170212765956,
           "pf": 0.9382784810126583,
           "max_dd": 13.158000000000001,
-          "avg_odds": 2.111106280193237,
-          "avg_ev": 0.2266844729346797,
-          "avg_probability": 0.5835499820644097,
+          "avg_odds": 2.1072596153846153,
+          "avg_ev": 0.22491070739002653,
+          "avg_probability": 0.5838743622670717,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -27301,6 +27355,26 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "e3e536732318f49e2b942a6a",
+            "match_id": "7f8ef7a30552293a10129f02",
+            "tour": "ATP",
+            "player1_name": "Ignacio Carou",
+            "player2_name": "Diego Fernandez Flores",
+            "start_utc": "2026-11-29T18:00:00Z",
+            "predicted_utc": "2026-11-29T07:00:16.104752Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Diego Fernandez Flores",
+            "model_probability": 0.6542648662447126,
+            "offered_odds": 1.311,
+            "ev": -0.14225876035318186,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -28131,11 +28205,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 65,
+            "n": 66,
             "wins": 45,
             "losses": 13,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 4,
             "unverifiable": 0,
             "wr": 0.7758620689655172,
@@ -28143,9 +28217,9 @@
             "roi": -0.010603448275862081,
             "pf": 0.9526923076923078,
             "max_dd": 2.9000000000000004,
-            "avg_odds": 1.2827230769230769,
-            "avg_ev": -0.21885025612030495,
-            "avg_probability": 0.6116000396775568,
+            "avg_odds": 1.283151515151515,
+            "avg_ev": -0.21768977891171218,
+            "avg_probability": 0.6122464764437258,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -28715,11 +28789,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 100,
+            "n": 101,
             "wins": 66,
             "losses": 23,
             "voids": 0,
-            "pending": 5,
+            "pending": 6,
             "review_required": 6,
             "unverifiable": 0,
             "wr": 0.7415730337078652,
@@ -28727,9 +28801,9 @@
             "roi": 0.0507191011235955,
             "pf": 1.196260869565217,
             "max_dd": 3.148,
-            "avg_odds": 1.4266800000000006,
-            "avg_ev": -0.1770617701243977,
-            "avg_probability": 0.580976298271543,
+            "avg_odds": 1.4255346534653472,
+            "avg_ev": -0.17671718586923715,
+            "avg_probability": 0.5817019276574159,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -29303,11 +29377,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 70,
+            "n": 71,
             "wins": 50,
             "losses": 13,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 4,
             "unverifiable": 0,
             "wr": 0.7936507936507936,
@@ -29315,9 +29389,9 @@
             "roi": 0.020285714285714285,
             "pf": 1.0983076923076924,
             "max_dd": 2.6950000000000003,
-            "avg_odds": 1.2895714285714288,
-            "avg_ev": -0.1913438960666108,
-            "avg_probability": 0.6285566194969302,
+            "avg_odds": 1.28987323943662,
+            "avg_ev": -0.19065255612698503,
+            "avg_probability": 0.6289187074792932,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -30177,11 +30251,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 100,
+            "n": 101,
             "wins": 66,
             "losses": 23,
             "voids": 0,
-            "pending": 5,
+            "pending": 6,
             "review_required": 6,
             "unverifiable": 0,
             "wr": 0.7415730337078652,
@@ -30189,9 +30263,9 @@
             "roi": 0.0507191011235955,
             "pf": 1.196260869565217,
             "max_dd": 3.148,
-            "avg_odds": 1.4266800000000006,
-            "avg_ev": -0.1770617701243977,
-            "avg_probability": 0.580976298271543,
+            "avg_odds": 1.4255346534653472,
+            "avg_ev": -0.17671718586923715,
+            "avg_probability": 0.5817019276574159,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
