@@ -1,7 +1,7 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-01T15:01:07.686579Z",
-  "generated_warsaw": "2026-12-01T16:01:07.686579+01:00",
+  "generated_utc": "2026-12-01T19:00:23.471213Z",
+  "generated_warsaw": "2026-12-01T20:00:23.471213+01:00",
   "last_results_sync_utc": "2026-12-01T15:01:03.986029Z",
   "status": "LIVE",
   "singles": [],
@@ -4629,6 +4629,40 @@
       "pick_odds": 1.311,
       "virtual_status": "WIN",
       "virtual_profit_1u": 0.31099999999999994
+    },
+    {
+      "match_id": "6ddd1a6ee37dfbd5f9533fe0",
+      "tour": "ATP",
+      "surface": "HARD",
+      "start_utc": "2026-12-02T10:30:00Z",
+      "tournament": "Soma Bay Challenger",
+      "player1": "Karim Bennani",
+      "player2": "Filip Misolic",
+      "prediction_id": "bbaed35013443cfe33e8dd89",
+      "p1": 0.4497650898145068,
+      "p2": 0.5502349101854932,
+      "ev": -0.26818756945329403,
+      "decision": "NO_BET",
+      "model_confidence": 0.3918186626443394,
+      "data_quality": 0.8571428571428571,
+      "decision_reason": "EV/quality/confidence threshold not passed",
+      "p1_odds": 2.98,
+      "p2_odds": 1.33,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-01T19:00:05.497024Z",
+      "odds_source_updated_utc": null,
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "2",
+      "pick_name": "Filip Misolic",
+      "pick_probability": 0.5502349101854932,
+      "pick_odds": 1.33,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
     }
   ],
   "locks": [
@@ -19714,11 +19748,11 @@
       },
       "NO_BET": {
         "metrics": {
-          "n": 146,
+          "n": 147,
           "wins": 87,
           "losses": 36,
           "voids": 0,
-          "pending": 7,
+          "pending": 8,
           "review_required": 7,
           "unverifiable": 9,
           "wr": 0.7073170731707317,
@@ -19726,9 +19760,9 @@
           "roi": 0.053065040650406514,
           "pf": 1.1813055555555552,
           "max_dd": 6.267,
-          "avg_odds": 1.5337555555555564,
-          "avg_ev": -0.10992104406100311,
-          "avg_probability": 0.584804107539136,
+          "avg_odds": 1.5322573529411776,
+          "avg_ev": -0.11108476851241703,
+          "avg_probability": 0.5845689429312881,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -23144,16 +23178,36 @@
             "status": "WIN",
             "settled_utc": "2026-12-01T15:01:03.986029Z",
             "profit_1u": 0.31099999999999994
+          },
+          {
+            "prediction_id": "bbaed35013443cfe33e8dd89",
+            "match_id": "6ddd1a6ee37dfbd5f9533fe0",
+            "tour": "ATP",
+            "player1_name": "Karim Bennani",
+            "player2_name": "Filip Misolic",
+            "start_utc": "2026-12-02T10:30:00Z",
+            "predicted_utc": "2026-12-01T19:00:14.513689Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Filip Misolic",
+            "model_probability": 0.5502349101854932,
+            "offered_odds": 1.33,
+            "ev": -0.26818756945329403,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 228,
+          "n": 229,
           "wins": 116,
           "losses": 81,
           "voids": 0,
-          "pending": 11,
+          "pending": 12,
           "review_required": 11,
           "unverifiable": 9,
           "wr": 0.5888324873096447,
@@ -23161,9 +23215,9 @@
           "roi": -0.015081218274111671,
           "pf": 0.963320987654321,
           "max_dd": 13.158000000000001,
-          "avg_odds": 2.112073732718894,
-          "avg_ev": 0.2305180696669228,
-          "avg_probability": 0.5857490963081616,
+          "avg_odds": 2.10848623853211,
+          "avg_ev": 0.22823042912049976,
+          "avg_probability": 0.5855940125259664,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -28515,6 +28569,26 @@
             "status": "WIN",
             "settled_utc": "2026-12-01T15:01:03.986029Z",
             "profit_1u": 0.31099999999999994
+          },
+          {
+            "prediction_id": "bbaed35013443cfe33e8dd89",
+            "match_id": "6ddd1a6ee37dfbd5f9533fe0",
+            "tour": "ATP",
+            "player1_name": "Karim Bennani",
+            "player2_name": "Filip Misolic",
+            "start_utc": "2026-12-02T10:30:00Z",
+            "predicted_utc": "2026-12-01T19:00:14.513689Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Filip Misolic",
+            "model_probability": 0.5502349101854932,
+            "offered_odds": 1.33,
+            "ev": -0.26818756945329403,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -29361,11 +29435,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 69,
+            "n": 70,
             "wins": 49,
             "losses": 14,
             "voids": 0,
-            "pending": 2,
+            "pending": 3,
             "review_required": 4,
             "unverifiable": 0,
             "wr": 0.7777777777777778,
@@ -29373,9 +29447,9 @@
             "roi": -0.011079365079365093,
             "pf": 0.9501428571428573,
             "max_dd": 3.39,
-            "avg_odds": 1.279623188405797,
-            "avg_ev": -0.2175843783283181,
-            "avg_probability": 0.6146936498621379,
+            "avg_odds": 1.2803428571428568,
+            "avg_ev": -0.2183072810586749,
+            "avg_probability": 0.6137728107239001,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -29973,11 +30047,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 105,
+            "n": 106,
             "wins": 71,
             "losses": 24,
             "voids": 0,
-            "pending": 4,
+            "pending": 5,
             "review_required": 6,
             "unverifiable": 0,
             "wr": 0.7473684210526316,
@@ -29985,9 +30059,9 @@
             "roi": 0.0541578947368421,
             "pf": 1.2143749999999995,
             "max_dd": 3.402,
-            "avg_odds": 1.423095238095239,
-            "avg_ev": -0.1767201914882476,
-            "avg_probability": 0.5835009952693222,
+            "avg_odds": 1.4222169811320764,
+            "avg_ev": -0.17758309128037067,
+            "avg_probability": 0.5831871642779654,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -30589,11 +30663,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 74,
+            "n": 75,
             "wins": 54,
             "losses": 14,
             "voids": 0,
-            "pending": 2,
+            "pending": 3,
             "review_required": 4,
             "unverifiable": 0,
             "wr": 0.7941176470588235,
@@ -30601,9 +30675,9 @@
             "roi": 0.017573529411764703,
             "pf": 1.085357142857143,
             "max_dd": 3.39,
-            "avg_odds": 1.286310810810811,
-            "avg_ev": -0.19165038083103894,
-            "avg_probability": 0.6305246300842086,
+            "avg_odds": 1.2868933333333334,
+            "avg_ev": -0.1926708766793357,
+            "avg_probability": 0.629454100485559,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -31499,11 +31573,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 105,
+            "n": 106,
             "wins": 71,
             "losses": 24,
             "voids": 0,
-            "pending": 4,
+            "pending": 5,
             "review_required": 6,
             "unverifiable": 0,
             "wr": 0.7473684210526316,
@@ -31511,9 +31585,9 @@
             "roi": 0.0541578947368421,
             "pf": 1.2143749999999995,
             "max_dd": 3.402,
-            "avg_odds": 1.423095238095239,
-            "avg_ev": -0.1767201914882476,
-            "avg_probability": 0.5835009952693222,
+            "avg_odds": 1.4222169811320764,
+            "avg_ev": -0.17758309128037067,
+            "avg_probability": 0.5831871642779654,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
