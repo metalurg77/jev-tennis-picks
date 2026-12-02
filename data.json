@@ -1,7 +1,7 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-02T07:00:59.203127Z",
-  "generated_warsaw": "2026-12-02T08:00:59.203127+01:00",
+  "generated_utc": "2026-12-02T11:01:23.942329Z",
+  "generated_warsaw": "2026-12-02T12:01:23.942329+01:00",
   "last_results_sync_utc": "2026-12-02T03:00:07.955491Z",
   "status": "LIVE",
   "singles": [
@@ -68,6 +68,38 @@
       "pick_name": "Gonzalo Villanueva",
       "pick_probability": 0.5902650485964669,
       "pick_odds": 2.33
+    },
+    {
+      "match_id": "acbd91eefef9fe54b5e9c921",
+      "tour": "ATP",
+      "surface": "HARD",
+      "start_utc": "2026-12-03T08:00:00Z",
+      "tournament": "Hersonissos 5 Challenger",
+      "player1": "Oleksii Krutykh",
+      "player2": "Alexander Vasilev",
+      "prediction_id": "23f59aecdbebd5ddd8e9086f",
+      "p1": 0.46680453706570924,
+      "p2": 0.5331954629342908,
+      "ev": 2.2258325507524592,
+      "decision": "PICK",
+      "model_confidence": 0.5255702331651106,
+      "data_quality": 0.8214285714285714,
+      "decision_reason": "positive EV and quality thresholds passed",
+      "p1_odds": 1.084,
+      "p2_odds": 6.05,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-02T11:00:08.392023Z",
+      "odds_source_updated_utc": null,
+      "lock_id": "LOCK_a807ea0135a9db1dd3b2",
+      "locked_utc": "2026-12-02T11:00:13.368246Z",
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "2",
+      "pick_name": "Alexander Vasilev",
+      "pick_probability": 0.5331954629342908,
+      "pick_odds": 6.05
     }
   ],
   "no_bet": [
@@ -4762,6 +4794,40 @@
       "pick_odds": 1.12,
       "virtual_status": "PENDING",
       "virtual_profit_1u": null
+    },
+    {
+      "match_id": "8f1eb67cd23c6f48373240ac",
+      "tour": "ATP",
+      "surface": "HARD",
+      "start_utc": "2026-12-03T08:00:00Z",
+      "tournament": "Soma Bay Challenger",
+      "player1": "Giles Hussey",
+      "player2": "Leo Borg",
+      "prediction_id": "7bed1347111e5e9650efb395",
+      "p1": 0.5922823149622173,
+      "p2": 0.4077176850377827,
+      "ev": -0.23003299054911752,
+      "decision": "NO_BET",
+      "model_confidence": 0.7969129271751062,
+      "data_quality": 0.9642857142857143,
+      "decision_reason": "EV/quality/confidence threshold not passed",
+      "p1_odds": 1.3,
+      "p2_odds": 3.14,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-02T11:00:08.392023Z",
+      "odds_source_updated_utc": null,
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "1",
+      "pick_name": "Giles Hussey",
+      "pick_probability": 0.5922823149622173,
+      "pick_odds": 1.3,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
     }
   ],
   "locks": [
@@ -7772,6 +7838,38 @@
       "pick_name": "Gonzalo Villanueva",
       "pick_probability": 0.5902650485964669,
       "pick_odds": 2.33
+    },
+    {
+      "match_id": "acbd91eefef9fe54b5e9c921",
+      "tour": "ATP",
+      "surface": "HARD",
+      "start_utc": "2026-12-03T08:00:00Z",
+      "tournament": "Hersonissos 5 Challenger",
+      "player1": "Oleksii Krutykh",
+      "player2": "Alexander Vasilev",
+      "prediction_id": "23f59aecdbebd5ddd8e9086f",
+      "p1": 0.46680453706570924,
+      "p2": 0.5331954629342908,
+      "ev": 2.2258325507524592,
+      "decision": "PICK",
+      "model_confidence": 0.5255702331651106,
+      "data_quality": 0.8214285714285714,
+      "decision_reason": "positive EV and quality thresholds passed",
+      "p1_odds": 1.084,
+      "p2_odds": 6.05,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-02T11:00:08.392023Z",
+      "odds_source_updated_utc": null,
+      "lock_id": "LOCK_a807ea0135a9db1dd3b2",
+      "locked_utc": "2026-12-02T11:00:13.368246Z",
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "2",
+      "pick_name": "Alexander Vasilev",
+      "pick_probability": 0.5331954629342908,
+      "pick_odds": 6.05
     }
   ],
   "results": [
@@ -12627,6 +12725,38 @@
         "pick_name": "Gonzalo Villanueva",
         "pick_probability": 0.5902650485964669,
         "pick_odds": 2.33
+      },
+      {
+        "match_id": "acbd91eefef9fe54b5e9c921",
+        "tour": "ATP",
+        "surface": "HARD",
+        "start_utc": "2026-12-03T08:00:00Z",
+        "tournament": "Hersonissos 5 Challenger",
+        "player1": "Oleksii Krutykh",
+        "player2": "Alexander Vasilev",
+        "prediction_id": "23f59aecdbebd5ddd8e9086f",
+        "p1": 0.46680453706570924,
+        "p2": 0.5331954629342908,
+        "ev": 2.2258325507524592,
+        "decision": "PICK",
+        "model_confidence": 0.5255702331651106,
+        "data_quality": 0.8214285714285714,
+        "decision_reason": "positive EV and quality thresholds passed",
+        "p1_odds": 1.084,
+        "p2_odds": 6.05,
+        "bookmaker": "Marathonbet",
+        "odds_fetched_utc": "2026-12-02T11:00:08.392023Z",
+        "odds_source_updated_utc": null,
+        "lock_id": "LOCK_a807ea0135a9db1dd3b2",
+        "locked_utc": "2026-12-02T11:00:13.368246Z",
+        "settlement_status": null,
+        "settled_utc": null,
+        "profit_1u": null,
+        "settlement_reason": null,
+        "pick_side": "2",
+        "pick_name": "Alexander Vasilev",
+        "pick_probability": 0.5331954629342908,
+        "pick_odds": 6.05
       }
     ],
     "active_packages": [
@@ -17604,7 +17734,7 @@
   },
   "status_counts": {
     "SINGLE": {
-      "pending": 6,
+      "pending": 7,
       "review_required": 5
     },
     "TOP2": {
@@ -18128,11 +18258,11 @@
     "groups": {
       "LOCK": {
         "metrics": {
-          "n": 84,
+          "n": 85,
           "wins": 29,
           "losses": 46,
           "voids": 0,
-          "pending": 5,
+          "pending": 6,
           "review_required": 4,
           "unverifiable": 0,
           "wr": 0.38666666666666666,
@@ -18140,9 +18270,9 @@
           "roi": -0.1399733333333333,
           "pf": 0.7717826086956521,
           "max_dd": 12.475000000000001,
-          "avg_odds": 3.0594404761904777,
-          "avg_ev": 0.7859666421919067,
-          "avg_probability": 0.5867190474643575,
+          "avg_odds": 3.0946235294117663,
+          "avg_ev": 0.8029062411161485,
+          "avg_probability": 0.586089358234592,
           "equity": [
             {
               "at": "2026-11-13T07:07:30.850702Z",
@@ -20126,16 +20256,36 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "23f59aecdbebd5ddd8e9086f",
+            "match_id": "acbd91eefef9fe54b5e9c921",
+            "tour": "ATP",
+            "player1_name": "Oleksii Krutykh",
+            "player2_name": "Alexander Vasilev",
+            "start_utc": "2026-12-03T08:00:00Z",
+            "predicted_utc": "2026-12-02T11:00:13.368246Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Alexander Vasilev",
+            "model_probability": 0.5331954629342908,
+            "offered_odds": 6.05,
+            "ev": 2.2258325507524592,
+            "selection_group": "LOCK",
+            "selection_reason": "positive EV and quality thresholds passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "NO_BET": {
         "metrics": {
-          "n": 148,
+          "n": 149,
           "wins": 87,
           "losses": 36,
           "voids": 0,
-          "pending": 8,
+          "pending": 9,
           "review_required": 7,
           "unverifiable": 10,
           "wr": 0.7073170731707317,
@@ -20143,9 +20293,9 @@
           "roi": 0.053065040650406514,
           "pf": 1.1813055555555552,
           "max_dd": 6.267,
-          "avg_odds": 1.529248175182483,
-          "avg_ev": -0.11346648531793328,
-          "avg_probability": 0.5840133373150285,
+          "avg_odds": 1.5275869565217404,
+          "avg_ev": -0.11431117013844912,
+          "avg_probability": 0.584068833809305,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -23601,16 +23751,36 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "7bed1347111e5e9650efb395",
+            "match_id": "8f1eb67cd23c6f48373240ac",
+            "tour": "ATP",
+            "player1_name": "Giles Hussey",
+            "player2_name": "Leo Borg",
+            "start_utc": "2026-12-03T08:00:00Z",
+            "predicted_utc": "2026-12-02T11:00:13.368246Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Giles Hussey",
+            "model_probability": 0.5922823149622173,
+            "offered_odds": 1.3,
+            "ev": -0.23003299054911752,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 232,
+          "n": 234,
           "wins": 116,
           "losses": 82,
           "voids": 0,
-          "pending": 13,
+          "pending": 15,
           "review_required": 11,
           "unverifiable": 10,
           "wr": 0.5858585858585859,
@@ -23618,9 +23788,9 @@
           "roi": -0.020055555555555552,
           "pf": 0.9515731707317072,
           "max_dd": 13.158000000000001,
-          "avg_odds": 2.110859728506787,
-          "avg_ev": 0.2283994997989289,
-          "avg_probability": 0.5849929909897855,
+          "avg_odds": 2.1248878923766816,
+          "avg_ev": 0.23530084760433465,
+          "avg_probability": 0.5848027849894304,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -29056,6 +29226,46 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "23f59aecdbebd5ddd8e9086f",
+            "match_id": "acbd91eefef9fe54b5e9c921",
+            "tour": "ATP",
+            "player1_name": "Oleksii Krutykh",
+            "player2_name": "Alexander Vasilev",
+            "start_utc": "2026-12-03T08:00:00Z",
+            "predicted_utc": "2026-12-02T11:00:13.368246Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Alexander Vasilev",
+            "model_probability": 0.5331954629342908,
+            "offered_odds": 6.05,
+            "ev": 2.2258325507524592,
+            "selection_group": "LOCK",
+            "selection_reason": "positive EV and quality thresholds passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
+          },
+          {
+            "prediction_id": "7bed1347111e5e9650efb395",
+            "match_id": "8f1eb67cd23c6f48373240ac",
+            "tour": "ATP",
+            "player1_name": "Giles Hussey",
+            "player2_name": "Leo Borg",
+            "start_utc": "2026-12-03T08:00:00Z",
+            "predicted_utc": "2026-12-02T11:00:13.368246Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Giles Hussey",
+            "model_probability": 0.5922823149622173,
+            "offered_odds": 1.3,
+            "ev": -0.23003299054911752,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -29445,11 +29655,11 @@
           },
           {
             "label": "4.00+",
-            "n": 8,
+            "n": 9,
             "wins": 0,
             "losses": 5,
             "voids": 0,
-            "pending": 0,
+            "pending": 1,
             "review_required": 3,
             "unverifiable": 0,
             "wr": 0.0,
@@ -29457,9 +29667,9 @@
             "roi": -1.0,
             "pf": 0.0,
             "max_dd": 5.0,
-            "avg_odds": 8.309999999999999,
-            "avg_ev": 3.9803245712048505,
-            "avg_probability": 0.569232885774519,
+            "avg_odds": 8.058888888888887,
+            "avg_ev": 3.7853810133768073,
+            "avg_probability": 0.5652287276811604,
             "equity": [
               {
                 "at": "2026-11-13T08:23:33.736540Z",
@@ -29762,11 +29972,11 @@
           },
           {
             "label": "50%+",
-            "n": 38,
+            "n": 39,
             "wins": 9,
             "losses": 22,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 4,
             "unverifiable": 0,
             "wr": 0.2903225806451613,
@@ -29774,9 +29984,9 @@
             "roi": -0.15741935483870964,
             "pf": 0.7781818181818181,
             "max_dd": 9.0,
-            "avg_odds": 4.203157894736842,
-            "avg_ev": 1.4740906669279041,
-            "avg_probability": 0.5810719557304036,
+            "avg_odds": 4.250512820512821,
+            "avg_ev": 1.4933660998464824,
+            "avg_probability": 0.5798443533510161,
             "equity": [
               {
                 "at": "2026-11-13T07:07:30.850702Z",
@@ -29910,11 +30120,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 71,
+            "n": 72,
             "wins": 49,
             "losses": 14,
             "voids": 0,
-            "pending": 4,
+            "pending": 5,
             "review_required": 4,
             "unverifiable": 0,
             "wr": 0.7777777777777778,
@@ -29922,9 +30132,9 @@
             "roi": -0.011079365079365093,
             "pf": 0.9501428571428573,
             "max_dd": 3.39,
-            "avg_odds": 1.2780845070422533,
-            "avg_ev": -0.2213928119010618,
-            "avg_probability": 0.6122033248225053,
+            "avg_odds": 1.2783888888888886,
+            "avg_ev": -0.2215128143822848,
+            "avg_probability": 0.6119266441300013,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -30522,11 +30732,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 107,
+            "n": 108,
             "wins": 71,
             "losses": 24,
             "voids": 0,
-            "pending": 6,
+            "pending": 7,
             "review_required": 6,
             "unverifiable": 0,
             "wr": 0.7473684210526316,
@@ -30534,9 +30744,9 @@
             "roi": 0.0541578947368421,
             "pf": 1.2143749999999995,
             "max_dd": 3.402,
-            "avg_odds": 1.419392523364487,
-            "avg_ev": -0.18001109950081717,
-            "avg_probability": 0.5824315768709271,
+            "avg_odds": 1.4182870370370382,
+            "avg_ev": -0.1804742651586718,
+            "avg_probability": 0.5825227874088094,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -31138,11 +31348,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 76,
+            "n": 77,
             "wins": 54,
             "losses": 14,
             "voids": 0,
-            "pending": 4,
+            "pending": 5,
             "review_required": 4,
             "unverifiable": 0,
             "wr": 0.7941176470588235,
@@ -31150,9 +31360,9 @@
             "roi": 0.017573529411764703,
             "pf": 1.085357142857143,
             "max_dd": 3.39,
-            "avg_odds": 1.2846973684210528,
-            "avg_ev": -0.19589073318182001,
-            "avg_probability": 0.62778153747555,
+            "avg_odds": 1.284896103896104,
+            "avg_ev": -0.19633413912165507,
+            "avg_probability": 0.6273205086117405,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -32010,11 +32220,11 @@
           },
           {
             "label": "4.00+",
-            "n": 8,
+            "n": 9,
             "wins": 0,
             "losses": 5,
             "voids": 0,
-            "pending": 0,
+            "pending": 1,
             "review_required": 3,
             "unverifiable": 0,
             "wr": 0.0,
@@ -32022,9 +32232,9 @@
             "roi": -1.0,
             "pf": 0.0,
             "max_dd": 5.0,
-            "avg_odds": 8.309999999999999,
-            "avg_ev": 3.9803245712048505,
-            "avg_probability": 0.569232885774519,
+            "avg_odds": 8.058888888888887,
+            "avg_ev": 3.7853810133768073,
+            "avg_probability": 0.5652287276811604,
             "equity": [
               {
                 "at": "2026-11-13T08:23:33.736540Z",
@@ -32052,11 +32262,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 107,
+            "n": 108,
             "wins": 71,
             "losses": 24,
             "voids": 0,
-            "pending": 6,
+            "pending": 7,
             "review_required": 6,
             "unverifiable": 0,
             "wr": 0.7473684210526316,
@@ -32064,9 +32274,9 @@
             "roi": 0.0541578947368421,
             "pf": 1.2143749999999995,
             "max_dd": 3.402,
-            "avg_odds": 1.419392523364487,
-            "avg_ev": -0.18001109950081717,
-            "avg_probability": 0.5824315768709271,
+            "avg_odds": 1.4182870370370382,
+            "avg_ev": -0.1804742651586718,
+            "avg_probability": 0.5825227874088094,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -32816,11 +33026,11 @@
           },
           {
             "label": "50%+",
-            "n": 39,
+            "n": 40,
             "wins": 10,
             "losses": 22,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 4,
             "unverifiable": 0,
             "wr": 0.3125,
@@ -32828,9 +33038,9 @@
             "roi": -0.09749999999999999,
             "pf": 0.8581818181818182,
             "max_dd": 8.0,
-            "avg_odds": 4.166153846153847,
-            "avg_ev": 1.4503649619122767,
-            "avg_probability": 0.5805612680074616,
+            "avg_odds": 4.21325,
+            "avg_ev": 1.4697516516332814,
+            "avg_probability": 0.5793771228806323,
             "equity": [
               {
                 "at": "2026-11-13T07:07:30.850702Z",
