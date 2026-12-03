@@ -1,43 +1,10 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-03T11:00:24.914920Z",
-  "generated_warsaw": "2026-12-03T12:00:24.914920+01:00",
-  "last_results_sync_utc": "2026-12-03T03:00:06.024050Z",
+  "generated_utc": "2026-12-03T15:00:19.820029Z",
+  "generated_warsaw": "2026-12-03T16:00:19.820029+01:00",
+  "last_results_sync_utc": "2026-12-03T11:01:05.845614Z",
   "status": "LIVE",
-  "singles": [
-    {
-      "match_id": "6a2ce90636481a65497b5e0a",
-      "tour": "ATP",
-      "surface": "HARD",
-      "start_utc": "2026-12-03T13:00:00Z",
-      "tournament": "Temuco Challenger",
-      "player1": "Federico Agustin Gomez",
-      "player2": "Javier Barranco Cosano",
-      "prediction_id": "344c0302a1f4bc1619dd1a4e",
-      "p1": 0.4690183908049682,
-      "p2": 0.5309816091950318,
-      "ev": 0.4230307126426853,
-      "decision": "PICK",
-      "model_confidence": 0.7113552636174756,
-      "data_quality": 0.9285714285714286,
-      "decision_reason": "positive EV and quality thresholds passed",
-      "p1_odds": 1.4,
-      "p2_odds": 2.68,
-      "bookmaker": "Marathonbet",
-      "odds_fetched_utc": "2026-12-02T15:00:09.596824Z",
-      "odds_source_updated_utc": null,
-      "lock_id": "LOCK_76fb1bc1fbc6ea857809",
-      "locked_utc": "2026-12-02T15:00:16.289378Z",
-      "settlement_status": null,
-      "settled_utc": null,
-      "profit_1u": null,
-      "settlement_reason": null,
-      "pick_side": "2",
-      "pick_name": "Javier Barranco Cosano",
-      "pick_probability": 0.5309816091950318,
-      "pick_odds": 2.68
-    }
-  ],
+  "singles": [],
   "no_bet": [
     {
       "match_id": "8eb360c225247707b1a5e42d",
@@ -4796,6 +4763,40 @@
       "pick_name": "Yassine Dlimi",
       "pick_probability": 0.635846689881849,
       "pick_odds": 1.045,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
+    },
+    {
+      "match_id": "67c79a10323533ed9abbe6a3",
+      "tour": "ATP",
+      "surface": "CLAY",
+      "start_utc": "2026-12-04T15:00:00Z",
+      "tournament": "Bogota Challenger",
+      "player1": "Nicolas Jarry",
+      "player2": "Felipe Meligeni Alves",
+      "prediction_id": "5169c260558bd52c2cb34d68",
+      "p1": 0.6176316152387857,
+      "p2": 0.38236838476121426,
+      "ev": 0.02526848129638437,
+      "decision": "NO_BET",
+      "model_confidence": 0.7904098254339775,
+      "data_quality": 0.9642857142857143,
+      "decision_reason": "EV/quality/confidence threshold not passed",
+      "p1_odds": 1.66,
+      "p2_odds": 2.06,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-03T15:00:07.343538Z",
+      "odds_source_updated_utc": null,
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "1",
+      "pick_name": "Nicolas Jarry",
+      "pick_probability": 0.6176316152387857,
+      "pick_odds": 1.66,
       "virtual_status": "PENDING",
       "virtual_profit_1u": null
     }
@@ -12828,7 +12829,9 @@
     }
   ],
   "views": {
-    "active_singles": [
+    "active_singles": [],
+    "active_packages": [],
+    "awaiting_singles": [
       {
         "match_id": "6a2ce90636481a65497b5e0a",
         "tour": "ATP",
@@ -12860,10 +12863,7 @@
         "pick_name": "Javier Barranco Cosano",
         "pick_probability": 0.5309816091950318,
         "pick_odds": 2.68
-      }
-    ],
-    "active_packages": [],
-    "awaiting_singles": [
+      },
       {
         "match_id": "acbd91eefef9fe54b5e9c921",
         "tour": "ATP",
@@ -20616,11 +20616,11 @@
       },
       "NO_BET": {
         "metrics": {
-          "n": 150,
+          "n": 151,
           "wins": 90,
           "losses": 36,
           "voids": 0,
-          "pending": 7,
+          "pending": 8,
           "review_required": 7,
           "unverifiable": 10,
           "wr": 0.7142857142857143,
@@ -20628,9 +20628,9 @@
           "roi": 0.06203968253968255,
           "pf": 1.2171388888888885,
           "max_dd": 6.267,
-          "avg_odds": 1.52411510791367,
-          "avg_ev": -0.11590274595812552,
-          "avg_probability": 0.5844140195164552,
+          "avg_odds": 1.5250857142857153,
+          "avg_ev": -0.11489438004916475,
+          "avg_probability": 0.5846340035940866,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -24138,16 +24138,36 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "5169c260558bd52c2cb34d68",
+            "match_id": "67c79a10323533ed9abbe6a3",
+            "tour": "ATP",
+            "player1_name": "Nicolas Jarry",
+            "player2_name": "Felipe Meligeni Alves",
+            "start_utc": "2026-12-04T15:00:00Z",
+            "predicted_utc": "2026-12-03T15:00:11.905939Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Nicolas Jarry",
+            "model_probability": 0.6176316152387857,
+            "offered_odds": 1.66,
+            "ev": 0.02526848129638437,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 237,
+          "n": 238,
           "wins": 120,
           "losses": 84,
           "voids": 0,
-          "pending": 12,
+          "pending": 13,
           "review_required": 11,
           "unverifiable": 10,
           "wr": 0.5882352941176471,
@@ -24155,9 +24175,9 @@
           "roi": -0.01642647058823529,
           "pf": 0.9601071428571428,
           "max_dd": 13.158000000000001,
-          "avg_odds": 2.121349557522124,
-          "avg_ev": 0.2327788939894337,
-          "avg_probability": 0.584714810120864,
+          "avg_odds": 2.1193171806167403,
+          "avg_ev": 0.23186475120223965,
+          "avg_probability": 0.5848531160247209,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -29717,6 +29737,26 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "5169c260558bd52c2cb34d68",
+            "match_id": "67c79a10323533ed9abbe6a3",
+            "tour": "ATP",
+            "player1_name": "Nicolas Jarry",
+            "player2_name": "Felipe Meligeni Alves",
+            "start_utc": "2026-12-04T15:00:00Z",
+            "predicted_utc": "2026-12-03T15:00:11.905939Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Nicolas Jarry",
+            "model_probability": 0.6176316152387857,
+            "offered_odds": 1.66,
+            "ev": 0.02526848129638437,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -30875,11 +30915,11 @@
           },
           {
             "label": "1.50-1.99",
-            "n": 52,
+            "n": 53,
             "wins": 32,
             "losses": 16,
             "voids": 0,
-            "pending": 2,
+            "pending": 3,
             "review_required": 2,
             "unverifiable": 0,
             "wr": 0.6666666666666666,
@@ -30887,9 +30927,9 @@
             "roi": 0.11020833333333331,
             "pf": 1.330625,
             "max_dd": 3.5950000000000006,
-            "avg_odds": 1.6889999999999996,
-            "avg_ev": -0.051465919489488504,
-            "avg_probability": 0.5629622295570561,
+            "avg_odds": 1.6884528301886788,
+            "avg_ev": -0.050018100606736185,
+            "avg_probability": 0.5639937274001076,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -31631,11 +31671,11 @@
           },
           {
             "label": "0-5%",
-            "n": 10,
+            "n": 11,
             "wins": 7,
             "losses": 3,
             "voids": 0,
-            "pending": 0,
+            "pending": 1,
             "review_required": 0,
             "unverifiable": 0,
             "wr": 0.7,
@@ -31643,9 +31683,9 @@
             "roi": 0.004700000000000015,
             "pf": 1.0156666666666665,
             "max_dd": 1.896,
-            "avg_odds": 1.5717,
-            "avg_ev": 0.022888778601917646,
-            "avg_probability": 0.6782600059090426,
+            "avg_odds": 1.5797272727272726,
+            "avg_ev": 0.023105115210505532,
+            "avg_probability": 0.6727483340299283,
             "equity": [
               {
                 "at": "2026-11-14T16:00:03.547164Z",
@@ -32147,11 +32187,11 @@
           },
           {
             "label": "1.50-1.99",
-            "n": 64,
+            "n": 65,
             "wins": 38,
             "losses": 21,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 2,
             "unverifiable": 0,
             "wr": 0.6440677966101694,
@@ -32159,9 +32199,9 @@
             "roi": 0.08328813559322032,
             "pf": 1.234,
             "max_dd": 3.932000000000001,
-            "avg_odds": 1.713015625,
-            "avg_ev": -0.020756485841573004,
-            "avg_probability": 0.5725450324236471,
+            "avg_odds": 1.7122,
+            "avg_ev": -0.020048409424065966,
+            "avg_probability": 0.5732386721592646,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -33197,11 +33237,11 @@
           },
           {
             "label": "0-5%",
-            "n": 15,
+            "n": 16,
             "wins": 10,
             "losses": 4,
             "voids": 0,
-            "pending": 1,
+            "pending": 2,
             "review_required": 0,
             "unverifiable": 0,
             "wr": 0.7142857142857143,
@@ -33209,9 +33249,9 @@
             "roi": 0.05714285714285716,
             "pf": 1.2,
             "max_dd": 1.896,
-            "avg_odds": 1.6193333333333333,
-            "avg_ev": 0.028891865994483425,
-            "avg_probability": 0.6643502585883417,
+            "avg_odds": 1.621875,
+            "avg_ev": 0.028665404450852236,
+            "avg_probability": 0.6614303433789944,
             "equity": [
               {
                 "at": "2026-11-14T16:00:03.547164Z",
