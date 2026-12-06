@@ -1,43 +1,10 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-06T07:01:14.055656Z",
-  "generated_warsaw": "2026-12-06T08:01:14.055656+01:00",
+  "generated_utc": "2026-12-06T11:00:22.886435Z",
+  "generated_warsaw": "2026-12-06T12:00:22.886435+01:00",
   "last_results_sync_utc": "2026-12-06T07:01:09.301594Z",
   "status": "LIVE",
-  "singles": [
-    {
-      "match_id": "7df5a89df67948b689e39004",
-      "tour": "ATP",
-      "surface": "HARD",
-      "start_utc": "2026-12-06T09:00:00Z",
-      "tournament": "Hersonissos 5 Challenger",
-      "player1": "Ryan Peniston",
-      "player2": "Mees Rottgering",
-      "prediction_id": "2e5e292287ec941dc62ad2df",
-      "p1": 0.5984128271970941,
-      "p2": 0.4015871728029059,
-      "ev": 0.6037463768882123,
-      "decision": "PICK",
-      "model_confidence": 0.7094217133378009,
-      "data_quality": 0.9642857142857143,
-      "decision_reason": "positive EV and quality thresholds passed",
-      "p1_odds": 2.68,
-      "p2_odds": 1.4,
-      "bookmaker": "Marathonbet",
-      "odds_fetched_utc": "2026-12-05T19:00:06.454382Z",
-      "odds_source_updated_utc": null,
-      "lock_id": "LOCK_162c2a8e36de94676798",
-      "locked_utc": "2026-12-05T19:00:11.999855Z",
-      "settlement_status": null,
-      "settled_utc": null,
-      "profit_1u": null,
-      "settlement_reason": null,
-      "pick_side": "1",
-      "pick_name": "Ryan Peniston",
-      "pick_probability": 0.5984128271970941,
-      "pick_odds": 2.68
-    }
-  ],
+  "singles": [],
   "no_bet": [
     {
       "match_id": "8eb360c225247707b1a5e42d",
@@ -5000,6 +4967,40 @@
       "pick_name": "Federico Agustin Gomez",
       "pick_probability": 0.6148400098207172,
       "pick_odds": 1.518,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
+    },
+    {
+      "match_id": "c1488b5d9ccc36c34bcb8d7f",
+      "tour": "ATP",
+      "surface": "HARD",
+      "start_utc": "2026-12-07T10:00:00Z",
+      "tournament": "Monastir 3 Challenger",
+      "player1": "Giles Hussey",
+      "player2": "Karim Bennani",
+      "prediction_id": "b875fd32229313009ca2e03a",
+      "p1": 0.5051115265079641,
+      "p2": 0.4948884734920359,
+      "ev": -0.18424488468963796,
+      "decision": "NO_BET",
+      "model_confidence": 0.5475879547825386,
+      "data_quality": 0.8571428571428571,
+      "decision_reason": "EV/quality/confidence threshold not passed",
+      "p1_odds": 1.615,
+      "p2_odds": 2.14,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-06T11:00:06.426119Z",
+      "odds_source_updated_utc": null,
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "1",
+      "pick_name": "Giles Hussey",
+      "pick_probability": 0.5051115265079641,
+      "pick_odds": 1.615,
       "virtual_status": "PENDING",
       "virtual_profit_1u": null
     }
@@ -13795,7 +13796,9 @@
     }
   ],
   "views": {
-    "active_singles": [
+    "active_singles": [],
+    "active_packages": [],
+    "awaiting_singles": [
       {
         "match_id": "7df5a89df67948b689e39004",
         "tour": "ATP",
@@ -13827,10 +13830,7 @@
         "pick_name": "Ryan Peniston",
         "pick_probability": 0.5984128271970941,
         "pick_odds": 2.68
-      }
-    ],
-    "active_packages": [],
-    "awaiting_singles": [
+      },
       {
         "match_id": "acbd91eefef9fe54b5e9c921",
         "tour": "ATP",
@@ -22246,11 +22246,11 @@
       },
       "NO_BET": {
         "metrics": {
-          "n": 157,
+          "n": 158,
           "wins": 93,
           "losses": 39,
           "voids": 0,
-          "pending": 6,
+          "pending": 7,
           "review_required": 9,
           "unverifiable": 10,
           "wr": 0.7045454545454546,
@@ -22258,9 +22258,9 @@
           "roi": 0.04696212121212122,
           "pf": 1.1589487179487177,
           "max_dd": 6.267,
-          "avg_odds": 1.5286780821917818,
-          "avg_ev": -0.11168736868634255,
-          "avg_probability": 0.585339680514055,
+          "avg_odds": 1.5292653061224502,
+          "avg_ev": -0.11218095723058265,
+          "avg_probability": 0.5848319073874343,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -25932,16 +25932,36 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "b875fd32229313009ca2e03a",
+            "match_id": "c1488b5d9ccc36c34bcb8d7f",
+            "tour": "ATP",
+            "player1_name": "Giles Hussey",
+            "player2_name": "Karim Bennani",
+            "start_utc": "2026-12-07T10:00:00Z",
+            "predicted_utc": "2026-12-06T11:00:11.066612Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Giles Hussey",
+            "model_probability": 0.5051115265079641,
+            "offered_odds": 1.615,
+            "ev": -0.18424488468963796,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 252,
+          "n": 253,
           "wins": 126,
           "losses": 93,
           "voids": 0,
-          "pending": 9,
+          "pending": 10,
           "review_required": 14,
           "unverifiable": 10,
           "wr": 0.5753424657534246,
@@ -25949,9 +25969,9 @@
           "roi": -0.027757990867579903,
           "pf": 0.9346344086021506,
           "max_dd": 13.158000000000001,
-          "avg_odds": 2.1226970954356847,
-          "avg_ev": 0.23170158704569083,
-          "avg_probability": 0.5841923481010487,
+          "avg_odds": 2.120599173553719,
+          "avg_ev": 0.22998279997240434,
+          "avg_probability": 0.5838797756836848,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -31871,6 +31891,26 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "b875fd32229313009ca2e03a",
+            "match_id": "c1488b5d9ccc36c34bcb8d7f",
+            "tour": "ATP",
+            "player1_name": "Giles Hussey",
+            "player2_name": "Karim Bennani",
+            "start_utc": "2026-12-07T10:00:00Z",
+            "predicted_utc": "2026-12-06T11:00:11.066612Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Giles Hussey",
+            "model_probability": 0.5051115265079641,
+            "offered_odds": 1.615,
+            "ev": -0.18424488468963796,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -33117,11 +33157,11 @@
           },
           {
             "label": "1.50-1.99",
-            "n": 55,
+            "n": 56,
             "wins": 33,
             "losses": 16,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 3,
             "unverifiable": 0,
             "wr": 0.673469387755102,
@@ -33129,9 +33169,9 @@
             "roi": 0.1251020408163265,
             "pf": 1.383125,
             "max_dd": 3.5950000000000006,
-            "avg_odds": 1.6881090909090906,
-            "avg_ev": -0.04997803771466148,
-            "avg_probability": 0.5642372928564368,
+            "avg_odds": 1.686803571428571,
+            "avg_ev": -0.052375659982071776,
+            "avg_probability": 0.563181475600214,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -33469,11 +33509,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 114,
+            "n": 115,
             "wins": 77,
             "losses": 26,
             "voids": 0,
-            "pending": 4,
+            "pending": 5,
             "review_required": 7,
             "unverifiable": 0,
             "wr": 0.7475728155339806,
@@ -33481,9 +33521,9 @@
             "roi": 0.0564757281553398,
             "pf": 1.2237307692307688,
             "max_dd": 3.402,
-            "avg_odds": 1.4189912280701766,
-            "avg_ev": -0.1775503947915542,
-            "avg_probability": 0.5842709081253841,
+            "avg_odds": 1.4206956521739142,
+            "avg_ev": -0.1776086077471897,
+            "avg_probability": 0.5835825656765369,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -34437,11 +34477,11 @@
           },
           {
             "label": "1.50-1.99",
-            "n": 67,
+            "n": 68,
             "wins": 39,
             "losses": 22,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 3,
             "unverifiable": 0,
             "wr": 0.639344262295082,
@@ -34449,9 +34489,9 @@
             "roi": 0.07793442622950818,
             "pf": 1.2160909090909091,
             "max_dd": 3.932000000000001,
-            "avg_odds": 1.7112089552238805,
-            "avg_ev": -0.020910139622591813,
-            "avg_probability": 0.5731626454515002,
+            "avg_odds": 1.7097941176470588,
+            "avg_ev": -0.023312121167695432,
+            "avg_probability": 0.5721618937023306,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -35119,11 +35159,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 114,
+            "n": 115,
             "wins": 77,
             "losses": 26,
             "voids": 0,
-            "pending": 4,
+            "pending": 5,
             "review_required": 7,
             "unverifiable": 0,
             "wr": 0.7475728155339806,
@@ -35131,9 +35171,9 @@
             "roi": 0.0564757281553398,
             "pf": 1.2237307692307688,
             "max_dd": 3.402,
-            "avg_odds": 1.4189912280701766,
-            "avg_ev": -0.1775503947915542,
-            "avg_probability": 0.5842709081253841,
+            "avg_odds": 1.4206956521739142,
+            "avg_ev": -0.1776086077471897,
+            "avg_probability": 0.5835825656765369,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
