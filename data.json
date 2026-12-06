@@ -1,7 +1,7 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-06T15:01:28.293937Z",
-  "generated_warsaw": "2026-12-06T16:01:28.293937+01:00",
+  "generated_utc": "2026-12-06T19:00:24.785108Z",
+  "generated_warsaw": "2026-12-06T20:00:24.785108+01:00",
   "last_results_sync_utc": "2026-12-06T15:01:09.652485Z",
   "status": "LIVE",
   "singles": [],
@@ -5001,6 +5001,40 @@
       "pick_name": "Giles Hussey",
       "pick_probability": 0.5051115265079641,
       "pick_odds": 1.615,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
+    },
+    {
+      "match_id": "fa3e9b36b138fd5fac1d11de",
+      "tour": "ATP",
+      "surface": "HARD",
+      "start_utc": "2026-12-07T10:00:00Z",
+      "tournament": "Monastir 3 Challenger",
+      "player1": "Oleksandr Ovcharenko",
+      "player2": "Amir Omarkhanov",
+      "prediction_id": "be67b79b26d4ebc232eaf69b",
+      "p1": 0.600150779230619,
+      "p2": 0.399849220769381,
+      "ev": -0.23780851037711392,
+      "decision": "NO_BET",
+      "model_confidence": 0.6013962868730667,
+      "data_quality": 0.8571428571428571,
+      "decision_reason": "EV/quality/confidence threshold not passed",
+      "p1_odds": 1.27,
+      "p2_odds": 3.34,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-06T19:00:06.181816Z",
+      "odds_source_updated_utc": null,
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "1",
+      "pick_name": "Oleksandr Ovcharenko",
+      "pick_probability": 0.600150779230619,
+      "pick_odds": 1.27,
       "virtual_status": "PENDING",
       "virtual_profit_1u": null
     }
@@ -22286,11 +22320,11 @@
       },
       "NO_BET": {
         "metrics": {
-          "n": 158,
+          "n": 159,
           "wins": 93,
           "losses": 39,
           "voids": 0,
-          "pending": 7,
+          "pending": 8,
           "review_required": 9,
           "unverifiable": 10,
           "wr": 0.7045454545454546,
@@ -22298,9 +22332,9 @@
           "roi": 0.04696212121212122,
           "pf": 1.1589487179487177,
           "max_dd": 6.267,
-          "avg_odds": 1.5292653061224502,
-          "avg_ev": -0.11218095723058265,
-          "avg_probability": 0.5848319073874343,
+          "avg_odds": 1.5275135135135147,
+          "avg_ev": -0.11302979204914029,
+          "avg_probability": 0.5849282524933662,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -25992,16 +26026,36 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "be67b79b26d4ebc232eaf69b",
+            "match_id": "fa3e9b36b138fd5fac1d11de",
+            "tour": "ATP",
+            "player1_name": "Oleksandr Ovcharenko",
+            "player2_name": "Amir Omarkhanov",
+            "start_utc": "2026-12-07T10:00:00Z",
+            "predicted_utc": "2026-12-06T19:00:13.049101Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Oleksandr Ovcharenko",
+            "model_probability": 0.600150779230619,
+            "offered_odds": 1.27,
+            "ev": -0.23780851037711392,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 253,
+          "n": 254,
           "wins": 126,
           "losses": 94,
           "voids": 0,
-          "pending": 9,
+          "pending": 10,
           "review_required": 14,
           "unverifiable": 10,
           "wr": 0.5727272727272728,
@@ -26009,9 +26063,9 @@
           "roi": -0.03217727272727272,
           "pf": 0.9246914893617022,
           "max_dd": 13.158000000000001,
-          "avg_odds": 2.120599173553719,
-          "avg_ev": 0.22998279997240434,
-          "avg_probability": 0.5838797756836848,
+          "avg_odds": 2.1170987654320985,
+          "avg_ev": 0.22805773285162442,
+          "avg_probability": 0.5839438347527672,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -31955,6 +32009,26 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "be67b79b26d4ebc232eaf69b",
+            "match_id": "fa3e9b36b138fd5fac1d11de",
+            "tour": "ATP",
+            "player1_name": "Oleksandr Ovcharenko",
+            "player2_name": "Amir Omarkhanov",
+            "start_utc": "2026-12-07T10:00:00Z",
+            "predicted_utc": "2026-12-06T19:00:13.049101Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Oleksandr Ovcharenko",
+            "model_probability": 0.600150779230619,
+            "offered_odds": 1.27,
+            "ev": -0.23780851037711392,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -32913,11 +32987,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 76,
+            "n": 77,
             "wins": 53,
             "losses": 16,
             "voids": 0,
-            "pending": 2,
+            "pending": 3,
             "review_required": 5,
             "unverifiable": 0,
             "wr": 0.7681159420289855,
@@ -32925,9 +32999,9 @@
             "roi": -0.024724637681159428,
             "pf": 0.8933750000000001,
             "max_dd": 3.978,
-            "avg_odds": 1.2799473684210525,
-            "avg_ev": -0.2184291350325759,
-            "avg_probability": 0.613312596165844,
+            "avg_odds": 1.2798181818181815,
+            "avg_ev": -0.21868081523185562,
+            "avg_probability": 0.6131416634783735,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -33561,11 +33635,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 115,
+            "n": 116,
             "wins": 77,
             "losses": 26,
             "voids": 0,
-            "pending": 5,
+            "pending": 6,
             "review_required": 7,
             "unverifiable": 0,
             "wr": 0.7475728155339806,
@@ -33573,9 +33647,9 @@
             "roi": 0.0564757281553398,
             "pf": 1.2237307692307688,
             "max_dd": 3.402,
-            "avg_odds": 1.4206956521739142,
-            "avg_ev": -0.1776086077471897,
-            "avg_probability": 0.5835825656765369,
+            "avg_odds": 1.4193965517241391,
+            "avg_ev": -0.17812757242503388,
+            "avg_probability": 0.5837253951037272,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -34213,11 +34287,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 81,
+            "n": 82,
             "wins": 58,
             "losses": 16,
             "voids": 0,
-            "pending": 2,
+            "pending": 3,
             "review_required": 5,
             "unverifiable": 0,
             "wr": 0.7837837837837838,
@@ -34225,9 +34299,9 @@
             "roi": 0.0025270270270270276,
             "pf": 1.0116875000000003,
             "max_dd": 3.978,
-            "avg_odds": 1.286037037037037,
-            "avg_ev": -0.194684201719984,
-            "avg_probability": 0.6278607172141737,
+            "avg_odds": 1.2858414634146342,
+            "avg_ev": -0.1952101079231197,
+            "avg_probability": 0.6275227911412035,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -35215,11 +35289,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 115,
+            "n": 116,
             "wins": 77,
             "losses": 26,
             "voids": 0,
-            "pending": 5,
+            "pending": 6,
             "review_required": 7,
             "unverifiable": 0,
             "wr": 0.7475728155339806,
@@ -35227,9 +35301,9 @@
             "roi": 0.0564757281553398,
             "pf": 1.2237307692307688,
             "max_dd": 3.402,
-            "avg_odds": 1.4206956521739142,
-            "avg_ev": -0.1776086077471897,
-            "avg_probability": 0.5835825656765369,
+            "avg_odds": 1.4193965517241391,
+            "avg_ev": -0.17812757242503388,
+            "avg_probability": 0.5837253951037272,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
