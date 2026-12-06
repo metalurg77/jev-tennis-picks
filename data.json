@@ -1,7 +1,7 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-06T03:00:10.315416Z",
-  "generated_warsaw": "2026-12-06T04:00:10.315416+01:00",
+  "generated_utc": "2026-12-06T07:00:40.314763Z",
+  "generated_warsaw": "2026-12-06T08:00:40.314763+01:00",
   "last_results_sync_utc": "2026-12-06T03:00:06.272870Z",
   "status": "LIVE",
   "singles": [
@@ -4968,6 +4968,40 @@
       "pick_odds": 1.497,
       "virtual_status": "WIN",
       "virtual_profit_1u": 0.4970000000000001
+    },
+    {
+      "match_id": "1bd6bf13a265141c002b6e1c",
+      "tour": "ATP",
+      "surface": "HARD",
+      "start_utc": "2026-12-06T16:00:00Z",
+      "tournament": "Temuco Challenger",
+      "player1": "Federico Agustin Gomez",
+      "player2": "Nicolas Kicker",
+      "prediction_id": "bfb72772cbd4c6b148a48477",
+      "p1": 0.6148400098207172,
+      "p2": 0.3851599901792828,
+      "ev": -0.06667286509215131,
+      "decision": "NO_BET",
+      "model_confidence": 0.6826766722109685,
+      "data_quality": 0.9642857142857143,
+      "decision_reason": "EV/quality/confidence threshold not passed",
+      "p1_odds": 1.518,
+      "p2_odds": 2.63,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-06T07:00:10.989549Z",
+      "odds_source_updated_utc": null,
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "1",
+      "pick_name": "Federico Agustin Gomez",
+      "pick_probability": 0.6148400098207172,
+      "pick_odds": 1.518,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
     }
   ],
   "locks": [
@@ -22172,11 +22206,11 @@
       },
       "NO_BET": {
         "metrics": {
-          "n": 156,
+          "n": 157,
           "wins": 93,
           "losses": 39,
           "voids": 0,
-          "pending": 5,
+          "pending": 6,
           "review_required": 9,
           "unverifiable": 10,
           "wr": 0.7045454545454546,
@@ -22184,9 +22218,9 @@
           "roi": 0.04696212121212122,
           "pf": 1.1589487179487177,
           "max_dd": 6.267,
-          "avg_odds": 1.528751724137932,
-          "avg_ev": -0.11199781353871628,
-          "avg_probability": 0.5851505758390124,
+          "avg_odds": 1.5286780821917818,
+          "avg_ev": -0.11168736868634255,
+          "avg_probability": 0.585339680514055,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -25838,16 +25872,36 @@
             "status": "LOSS",
             "settled_utc": "2026-12-05T19:01:06.092075Z",
             "profit_1u": -1.0
+          },
+          {
+            "prediction_id": "bfb72772cbd4c6b148a48477",
+            "match_id": "1bd6bf13a265141c002b6e1c",
+            "tour": "ATP",
+            "player1_name": "Federico Agustin Gomez",
+            "player2_name": "Nicolas Kicker",
+            "start_utc": "2026-12-06T16:00:00Z",
+            "predicted_utc": "2026-12-06T07:00:17.300725Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Federico Agustin Gomez",
+            "model_probability": 0.6148400098207172,
+            "offered_odds": 1.518,
+            "ev": -0.06667286509215131,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 251,
+          "n": 252,
           "wins": 126,
           "losses": 92,
           "voids": 0,
-          "pending": 9,
+          "pending": 10,
           "review_required": 14,
           "unverifiable": 10,
           "wr": 0.5779816513761468,
@@ -25855,9 +25909,9 @@
           "roi": -0.023298165137614672,
           "pf": 0.9447934782608697,
           "max_dd": 13.158000000000001,
-          "avg_odds": 2.1252166666666668,
-          "avg_ev": 0.2329448139295985,
-          "avg_probability": 0.5840702458631217,
+          "avg_odds": 2.1226970954356847,
+          "avg_ev": 0.23170158704569083,
+          "avg_probability": 0.5841923481010487,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -31753,6 +31807,26 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "bfb72772cbd4c6b148a48477",
+            "match_id": "1bd6bf13a265141c002b6e1c",
+            "tour": "ATP",
+            "player1_name": "Federico Agustin Gomez",
+            "player2_name": "Nicolas Kicker",
+            "start_utc": "2026-12-06T16:00:00Z",
+            "predicted_utc": "2026-12-06T07:00:17.300725Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Federico Agustin Gomez",
+            "model_probability": 0.6148400098207172,
+            "offered_odds": 1.518,
+            "ev": -0.06667286509215131,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -32991,11 +33065,11 @@
           },
           {
             "label": "1.50-1.99",
-            "n": 54,
+            "n": 55,
             "wins": 33,
             "losses": 16,
             "voids": 0,
-            "pending": 2,
+            "pending": 3,
             "review_required": 3,
             "unverifiable": 0,
             "wr": 0.673469387755102,
@@ -33003,9 +33077,9 @@
             "roi": 0.1251020408163265,
             "pf": 1.383125,
             "max_dd": 3.5950000000000006,
-            "avg_odds": 1.6912592592592588,
-            "avg_ev": -0.049668874244707964,
-            "avg_probability": 0.5633002055052464,
+            "avg_odds": 1.6881090909090906,
+            "avg_ev": -0.04997803771466148,
+            "avg_probability": 0.5642372928564368,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -33343,11 +33417,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 113,
+            "n": 114,
             "wins": 77,
             "losses": 26,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 7,
             "unverifiable": 0,
             "wr": 0.7475728155339806,
@@ -33355,9 +33429,9 @@
             "roi": 0.0564757281553398,
             "pf": 1.2237307692307688,
             "max_dd": 3.402,
-            "avg_odds": 1.4181150442477888,
-            "avg_ev": -0.17853161186854008,
-            "avg_probability": 0.5840003851015316,
+            "avg_odds": 1.4189912280701766,
+            "avg_ev": -0.1775503947915542,
+            "avg_probability": 0.5842709081253841,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -34311,11 +34385,11 @@
           },
           {
             "label": "1.50-1.99",
-            "n": 66,
+            "n": 67,
             "wins": 39,
             "losses": 22,
             "voids": 0,
-            "pending": 2,
+            "pending": 3,
             "review_required": 3,
             "unverifiable": 0,
             "wr": 0.639344262295082,
@@ -34323,9 +34397,9 @@
             "roi": 0.07793442622950818,
             "pf": 1.2160909090909091,
             "max_dd": 3.932000000000001,
-            "avg_odds": 1.7141363636363636,
-            "avg_ev": -0.020216764994265154,
-            "avg_probability": 0.5725311702337849,
+            "avg_odds": 1.7112089552238805,
+            "avg_ev": -0.020910139622591813,
+            "avg_probability": 0.5731626454515002,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -34989,11 +35063,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 113,
+            "n": 114,
             "wins": 77,
             "losses": 26,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 7,
             "unverifiable": 0,
             "wr": 0.7475728155339806,
@@ -35001,9 +35075,9 @@
             "roi": 0.0564757281553398,
             "pf": 1.2237307692307688,
             "max_dd": 3.402,
-            "avg_odds": 1.4181150442477888,
-            "avg_ev": -0.17853161186854008,
-            "avg_probability": 0.5840003851015316,
+            "avg_odds": 1.4189912280701766,
+            "avg_ev": -0.1775503947915542,
+            "avg_probability": 0.5842709081253841,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
