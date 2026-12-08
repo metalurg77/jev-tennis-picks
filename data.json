@@ -1,75 +1,10 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-08T11:00:54.472514Z",
-  "generated_warsaw": "2026-12-08T12:00:54.472514+01:00",
-  "last_results_sync_utc": "2026-12-08T03:00:07.859056Z",
+  "generated_utc": "2026-12-08T15:00:16.820282Z",
+  "generated_warsaw": "2026-12-08T16:00:16.820282+01:00",
+  "last_results_sync_utc": "2026-12-08T11:01:05.357634Z",
   "status": "LIVE",
-  "singles": [
-    {
-      "match_id": "80fc8061ff5721fde2615495",
-      "tour": "ATP",
-      "surface": "CLAY",
-      "start_utc": "2026-12-08T13:00:00Z",
-      "tournament": "Rio De Janeiro Challenger",
-      "player1": "Javier Barranco Cosano",
-      "player2": "Joaquin  Aguilar Cardozo",
-      "prediction_id": "99db7c7cf63956c6ba6ee327",
-      "p1": 0.5647178636335641,
-      "p2": 0.43528213636643587,
-      "ev": 0.5360325890832947,
-      "decision": "PICK",
-      "model_confidence": 0.6742274984177252,
-      "data_quality": 0.9642857142857143,
-      "decision_reason": "positive EV and quality thresholds passed",
-      "p1_odds": 2.72,
-      "p2_odds": 1.39,
-      "bookmaker": "Marathonbet",
-      "odds_fetched_utc": "2026-12-07T15:00:06.906391Z",
-      "odds_source_updated_utc": null,
-      "lock_id": "LOCK_70525df3826c5ed6fa29",
-      "locked_utc": "2026-12-07T15:00:11.002901Z",
-      "settlement_status": null,
-      "settled_utc": null,
-      "profit_1u": null,
-      "settlement_reason": null,
-      "pick_side": "1",
-      "pick_name": "Javier Barranco Cosano",
-      "pick_probability": 0.5647178636335641,
-      "pick_odds": 2.72
-    },
-    {
-      "match_id": "9cac5187167d8593a361eda7",
-      "tour": "ATP",
-      "surface": "CLAY",
-      "start_utc": "2026-12-08T13:00:00Z",
-      "tournament": "Rio De Janeiro Challenger",
-      "player1": "Conner Huertas Del Pino",
-      "player2": "Gonzalo Villanueva",
-      "prediction_id": "4d2bb14c80e2fda37974c8ed",
-      "p1": 0.5168505626583919,
-      "p2": 0.4831494373416081,
-      "ev": 0.48852962045616866,
-      "decision": "PICK",
-      "model_confidence": 0.5106139341038558,
-      "data_quality": 0.8571428571428571,
-      "decision_reason": "positive EV and quality thresholds passed",
-      "p1_odds": 2.88,
-      "p2_odds": 1.35,
-      "bookmaker": "Marathonbet",
-      "odds_fetched_utc": "2026-12-07T15:00:06.906391Z",
-      "odds_source_updated_utc": null,
-      "lock_id": "LOCK_e97217c92d347bd386ca",
-      "locked_utc": "2026-12-07T15:00:11.002901Z",
-      "settlement_status": null,
-      "settled_utc": null,
-      "profit_1u": null,
-      "settlement_reason": null,
-      "pick_side": "1",
-      "pick_name": "Conner Huertas Del Pino",
-      "pick_probability": 0.5168505626583919,
-      "pick_odds": 2.88
-    }
-  ],
+  "singles": [],
   "no_bet": [
     {
       "match_id": "8eb360c225247707b1a5e42d",
@@ -14362,7 +14297,9 @@
     }
   ],
   "views": {
-    "active_singles": [
+    "active_singles": [],
+    "active_packages": [],
+    "awaiting_singles": [
       {
         "match_id": "80fc8061ff5721fde2615495",
         "tour": "ATP",
@@ -14426,48 +14363,7 @@
         "pick_name": "Conner Huertas Del Pino",
         "pick_probability": 0.5168505626583919,
         "pick_odds": 2.88
-      }
-    ],
-    "active_packages": [
-      {
-        "package_id": "PKG_2a3f18c1d8682e23e4ca8608",
-        "variant": "TOP2",
-        "created_utc": "2026-12-07T15:00:11.002901Z",
-        "combined_odds": 7.833600000000001,
-        "status": "PENDING",
-        "settled_utc": null,
-        "profit_1u": null,
-        "reason": null,
-        "legs": [
-          {
-            "match_id": "80fc8061ff5721fde2615495",
-            "prediction_id": "99db7c7cf63956c6ba6ee327",
-            "players": "Javier Barranco Cosano — Joaquin  Aguilar Cardozo",
-            "pick": "Javier Barranco Cosano",
-            "odds": 2.72,
-            "lock_id": "LOCK_70525df3826c5ed6fa29",
-            "start_utc": "2026-12-08T13:00:00Z",
-            "settled_utc": null,
-            "profit_1u": null,
-            "status": "PENDING"
-          },
-          {
-            "match_id": "9cac5187167d8593a361eda7",
-            "prediction_id": "4d2bb14c80e2fda37974c8ed",
-            "players": "Conner Huertas Del Pino — Gonzalo Villanueva",
-            "pick": "Conner Huertas Del Pino",
-            "odds": 2.88,
-            "lock_id": "LOCK_e97217c92d347bd386ca",
-            "start_utc": "2026-12-08T13:00:00Z",
-            "settled_utc": null,
-            "profit_1u": null,
-            "status": "PENDING"
-          }
-        ],
-        "dependency": "different matches; shared model/data-source risk"
-      }
-    ],
-    "awaiting_singles": [
+      },
       {
         "match_id": "6aea61b0c700faa5896751ee",
         "tour": "ATP",
@@ -14790,6 +14686,43 @@
       }
     ],
     "awaiting_packages": [
+      {
+        "package_id": "PKG_2a3f18c1d8682e23e4ca8608",
+        "variant": "TOP2",
+        "created_utc": "2026-12-07T15:00:11.002901Z",
+        "combined_odds": 7.833600000000001,
+        "status": "PENDING",
+        "settled_utc": null,
+        "profit_1u": null,
+        "reason": null,
+        "legs": [
+          {
+            "match_id": "80fc8061ff5721fde2615495",
+            "prediction_id": "99db7c7cf63956c6ba6ee327",
+            "players": "Javier Barranco Cosano — Joaquin  Aguilar Cardozo",
+            "pick": "Javier Barranco Cosano",
+            "odds": 2.72,
+            "lock_id": "LOCK_70525df3826c5ed6fa29",
+            "start_utc": "2026-12-08T13:00:00Z",
+            "settled_utc": null,
+            "profit_1u": null,
+            "status": "PENDING"
+          },
+          {
+            "match_id": "9cac5187167d8593a361eda7",
+            "prediction_id": "4d2bb14c80e2fda37974c8ed",
+            "players": "Conner Huertas Del Pino — Gonzalo Villanueva",
+            "pick": "Conner Huertas Del Pino",
+            "odds": 2.88,
+            "lock_id": "LOCK_e97217c92d347bd386ca",
+            "start_utc": "2026-12-08T13:00:00Z",
+            "settled_utc": null,
+            "profit_1u": null,
+            "status": "PENDING"
+          }
+        ],
+        "dependency": "different matches; shared model/data-source risk"
+      },
       {
         "package_id": "PKG_272f1b17fd4d90c33bd13b16",
         "variant": "TOP2",
