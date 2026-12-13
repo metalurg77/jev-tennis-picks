@@ -1,43 +1,10 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-13T11:01:09.383688Z",
-  "generated_warsaw": "2026-12-13T12:01:09.383688+01:00",
+  "generated_utc": "2026-12-13T15:00:31.301981Z",
+  "generated_warsaw": "2026-12-13T16:00:31.301981+01:00",
   "last_results_sync_utc": "2026-12-13T11:01:04.993042Z",
   "status": "LIVE",
-  "singles": [
-    {
-      "match_id": "a350f7f5eea55039ffc9165f",
-      "tour": "ATP",
-      "surface": "CLAY",
-      "start_utc": "2026-12-13T14:00:00Z",
-      "tournament": "Rio De Janeiro Challenger",
-      "player1": "Oriol Roca Batalla",
-      "player2": "Gonzalo Villanueva",
-      "prediction_id": "de6325e106f829ee0b952bc6",
-      "p1": 0.4881749076511237,
-      "p2": 0.5118250923488763,
-      "ev": 0.4228737567298759,
-      "decision": "PICK",
-      "model_confidence": 0.8201310565492455,
-      "data_quality": 0.9642857142857143,
-      "decision_reason": "positive EV and quality thresholds passed",
-      "p1_odds": 1.471,
-      "p2_odds": 2.78,
-      "bookmaker": "Marathonbet",
-      "odds_fetched_utc": "2026-12-13T07:00:22.555310Z",
-      "odds_source_updated_utc": null,
-      "lock_id": "LOCK_3d7aece31adfa6408dc7",
-      "locked_utc": "2026-12-13T07:00:27.867821Z",
-      "settlement_status": null,
-      "settled_utc": null,
-      "profit_1u": null,
-      "settlement_reason": null,
-      "pick_side": "2",
-      "pick_name": "Gonzalo Villanueva",
-      "pick_probability": 0.5118250923488763,
-      "pick_odds": 2.78
-    }
-  ],
+  "singles": [],
   "no_bet": [
     {
       "match_id": "8eb360c225247707b1a5e42d",
@@ -6190,6 +6157,40 @@
       "pick_name": "Robert Strombachs",
       "pick_probability": 0.5414317173842211,
       "pick_odds": 1.58,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
+    },
+    {
+      "match_id": "89600c2c1024fb2d294a2e62",
+      "tour": "ATP",
+      "surface": "CLAY",
+      "start_utc": "2026-12-14T13:30:00Z",
+      "tournament": "Blumenau Challenger",
+      "player1": "Daniel Dutra Da Silva",
+      "player2": "Santiago Fa Rodriguez Taverna",
+      "prediction_id": "d24fe1c570cc50d7942e2774",
+      "p1": 0.46822504297131773,
+      "p2": 0.5317749570286823,
+      "ev": -0.29114398228076654,
+      "decision": "NO_BET",
+      "model_confidence": 0.8076509538106014,
+      "data_quality": 0.9642857142857143,
+      "decision_reason": "EV/quality/confidence threshold not passed",
+      "p1_odds": 2.96,
+      "p2_odds": 1.333,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-13T15:00:04.568145Z",
+      "odds_source_updated_utc": null,
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "2",
+      "pick_name": "Santiago Fa Rodriguez Taverna",
+      "pick_probability": 0.5317749570286823,
+      "pick_odds": 1.333,
       "virtual_status": "PENDING",
       "virtual_profit_1u": null
     }
@@ -15662,7 +15663,9 @@
     }
   ],
   "views": {
-    "active_singles": [
+    "active_singles": [],
+    "active_packages": [],
+    "awaiting_singles": [
       {
         "match_id": "a350f7f5eea55039ffc9165f",
         "tour": "ATP",
@@ -15694,10 +15697,7 @@
         "pick_name": "Gonzalo Villanueva",
         "pick_probability": 0.5118250923488763,
         "pick_odds": 2.78
-      }
-    ],
-    "active_packages": [],
-    "awaiting_singles": [
+      },
       {
         "match_id": "acbd91eefef9fe54b5e9c921",
         "tour": "ATP",
@@ -24754,11 +24754,11 @@
       },
       "NO_BET": {
         "metrics": {
-          "n": 192,
+          "n": 193,
           "wins": 112,
           "losses": 46,
           "voids": 0,
-          "pending": 9,
+          "pending": 10,
           "review_required": 12,
           "unverifiable": 13,
           "wr": 0.7088607594936709,
@@ -24766,9 +24766,9 @@
           "roi": 0.03687341772151899,
           "pf": 1.1266521739130433,
           "max_dd": 6.533000000000001,
-          "avg_odds": 1.5068465909090918,
-          "avg_ev": -0.12977468557581917,
-          "avg_probability": 0.581731247479116,
+          "avg_odds": 1.505864406779662,
+          "avg_ev": -0.13068637651765502,
+          "avg_probability": 0.5814724065959531,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -29244,16 +29244,36 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "d24fe1c570cc50d7942e2774",
+            "match_id": "89600c2c1024fb2d294a2e62",
+            "tour": "ATP",
+            "player1_name": "Daniel Dutra Da Silva",
+            "player2_name": "Santiago Fa Rodriguez Taverna",
+            "start_utc": "2026-12-14T13:30:00Z",
+            "predicted_utc": "2026-12-13T15:00:07.989549Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Santiago Fa Rodriguez Taverna",
+            "model_probability": 0.5317749570286823,
+            "offered_odds": 1.333,
+            "ev": -0.29114398228076654,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 297,
+          "n": 298,
           "wins": 149,
           "losses": 106,
           "voids": 0,
-          "pending": 12,
+          "pending": 13,
           "review_required": 17,
           "unverifiable": 13,
           "wr": 0.5843137254901961,
@@ -29261,9 +29281,9 @@
           "roi": -0.023105882352941157,
           "pf": 0.9444150943396227,
           "max_dd": 16.101,
-          "avg_odds": 2.0749039145907457,
-          "avg_ev": 0.1954613719525642,
-          "avg_probability": 0.5803247110282787,
+          "avg_odds": 2.0722730496453883,
+          "avg_ev": 0.19373582105102757,
+          "avg_probability": 0.5801617923906961,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -36227,6 +36247,26 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "d24fe1c570cc50d7942e2774",
+            "match_id": "89600c2c1024fb2d294a2e62",
+            "tour": "ATP",
+            "player1_name": "Daniel Dutra Da Silva",
+            "player2_name": "Santiago Fa Rodriguez Taverna",
+            "start_utc": "2026-12-14T13:30:00Z",
+            "predicted_utc": "2026-12-13T15:00:07.989549Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Santiago Fa Rodriguez Taverna",
+            "model_probability": 0.5317749570286823,
+            "offered_odds": 1.333,
+            "ev": -0.29114398228076654,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -37257,11 +37297,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 95,
+            "n": 96,
             "wins": 68,
             "losses": 18,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 6,
             "unverifiable": 0,
             "wr": 0.7906976744186046,
@@ -37269,9 +37309,9 @@
             "roi": 0.0046046511627906885,
             "pf": 1.0220000000000002,
             "max_dd": 4.019,
-            "avg_odds": 1.2767052631578946,
-            "avg_ev": -0.2290990897179266,
-            "avg_probability": 0.6063570193212908,
+            "avg_odds": 1.2772916666666665,
+            "avg_ev": -0.22974539068212285,
+            "avg_probability": 0.6055801228390761,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -38009,11 +38049,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 143,
+            "n": 144,
             "wins": 96,
             "losses": 32,
             "voids": 0,
-            "pending": 5,
+            "pending": 6,
             "review_required": 10,
             "unverifiable": 0,
             "wr": 0.75,
@@ -38021,9 +38061,9 @@
             "roi": 0.05034374999999999,
             "pf": 1.2013749999999996,
             "max_dd": 4.051000000000001,
-            "avg_odds": 1.4123286713286727,
-            "avg_ev": -0.1873538579636044,
-            "avg_probability": 0.5799010897750148,
+            "avg_odds": 1.4117777777777791,
+            "avg_ev": -0.1880746227158069,
+            "avg_probability": 0.579566880519832,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -38765,11 +38805,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 100,
+            "n": 101,
             "wins": 73,
             "losses": 18,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 6,
             "unverifiable": 0,
             "wr": 0.8021978021978022,
@@ -38777,9 +38817,9 @@
             "roi": 0.025153846153846162,
             "pf": 1.1271666666666669,
             "max_dd": 4.019,
-            "avg_odds": 1.2818,
-            "avg_ev": -0.20933219600045963,
-            "avg_probability": 0.6184887762126655,
+            "avg_odds": 1.2823069306930694,
+            "avg_ev": -0.21014221368640323,
+            "avg_probability": 0.6176302235474775,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -39907,11 +39947,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 143,
+            "n": 144,
             "wins": 96,
             "losses": 32,
             "voids": 0,
-            "pending": 5,
+            "pending": 6,
             "review_required": 10,
             "unverifiable": 0,
             "wr": 0.75,
@@ -39919,9 +39959,9 @@
             "roi": 0.05034374999999999,
             "pf": 1.2013749999999996,
             "max_dd": 4.051000000000001,
-            "avg_odds": 1.4123286713286727,
-            "avg_ev": -0.1873538579636044,
-            "avg_probability": 0.5799010897750148,
+            "avg_odds": 1.4117777777777791,
+            "avg_ev": -0.1880746227158069,
+            "avg_probability": 0.579566880519832,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
