@@ -1,7 +1,7 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-13T07:02:15.570560Z",
-  "generated_warsaw": "2026-12-13T08:02:15.570560+01:00",
+  "generated_utc": "2026-12-13T11:00:34.899448Z",
+  "generated_warsaw": "2026-12-13T12:00:34.899448+01:00",
   "last_results_sync_utc": "2026-12-13T03:00:05.175302Z",
   "status": "LIVE",
   "singles": [
@@ -6156,6 +6156,40 @@
       "pick_name": "Kasidit Samrej",
       "pick_probability": 0.525442903084758,
       "pick_odds": null,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
+    },
+    {
+      "match_id": "119a93602106c9e7bccc6716",
+      "tour": "ATP",
+      "surface": "HARD",
+      "start_utc": "2026-12-14T07:30:00Z",
+      "tournament": "Nonthaburi 4 Challenger",
+      "player1": "Karan Singh",
+      "player2": "Robert Strombachs",
+      "prediction_id": "6f6bd6e93bfba7fa5ba4bbd9",
+      "p1": 0.4585682826157788,
+      "p2": 0.5414317173842211,
+      "ev": -0.14453788653293054,
+      "decision": "NO_BET",
+      "model_confidence": 0.703882552177546,
+      "data_quality": 0.8571428571428571,
+      "decision_reason": "EV/quality/confidence threshold not passed",
+      "p1_odds": 2.2,
+      "p2_odds": 1.58,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-13T11:00:05.274896Z",
+      "odds_source_updated_utc": null,
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "2",
+      "pick_name": "Robert Strombachs",
+      "pick_probability": 0.5414317173842211,
+      "pick_odds": 1.58,
       "virtual_status": "PENDING",
       "virtual_profit_1u": null
     }
@@ -24720,11 +24754,11 @@
       },
       "NO_BET": {
         "metrics": {
-          "n": 191,
+          "n": 192,
           "wins": 111,
           "losses": 45,
           "voids": 0,
-          "pending": 10,
+          "pending": 11,
           "review_required": 12,
           "unverifiable": 13,
           "wr": 0.7115384615384616,
@@ -24732,9 +24766,9 @@
           "roi": 0.04174358974358975,
           "pf": 1.144711111111111,
           "max_dd": 6.533000000000001,
-          "avg_odds": 1.5064285714285723,
-          "avg_ev": -0.12969032442749284,
-          "avg_probability": 0.5819422397832776,
+          "avg_odds": 1.5068465909090918,
+          "avg_ev": -0.12977468557581917,
+          "avg_probability": 0.581731247479116,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -29182,16 +29216,36 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "6f6bd6e93bfba7fa5ba4bbd9",
+            "match_id": "119a93602106c9e7bccc6716",
+            "tour": "ATP",
+            "player1_name": "Karan Singh",
+            "player2_name": "Robert Strombachs",
+            "start_utc": "2026-12-14T07:30:00Z",
+            "predicted_utc": "2026-12-13T11:00:08.930694Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Robert Strombachs",
+            "model_probability": 0.5414317173842211,
+            "offered_odds": 1.58,
+            "ev": -0.14453788653293054,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 296,
+          "n": 297,
           "wins": 148,
           "losses": 105,
           "voids": 0,
-          "pending": 13,
+          "pending": 14,
           "review_required": 17,
           "unverifiable": 13,
           "wr": 0.5849802371541502,
@@ -29199,9 +29253,9 @@
           "roi": -0.02057707509881421,
           "pf": 0.9504190476190476,
           "max_dd": 16.101,
-          "avg_odds": 2.076671428571427,
-          "avg_ev": 0.1966756550185838,
-          "avg_probability": 0.5804561062770761,
+          "avg_odds": 2.0749039145907457,
+          "avg_ev": 0.1954613719525642,
+          "avg_probability": 0.5803247110282787,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -36137,6 +36191,26 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "6f6bd6e93bfba7fa5ba4bbd9",
+            "match_id": "119a93602106c9e7bccc6716",
+            "tour": "ATP",
+            "player1_name": "Karan Singh",
+            "player2_name": "Robert Strombachs",
+            "start_utc": "2026-12-14T07:30:00Z",
+            "predicted_utc": "2026-12-13T11:00:08.930694Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Robert Strombachs",
+            "model_probability": 0.5414317173842211,
+            "offered_odds": 1.58,
+            "ev": -0.14453788653293054,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -37527,11 +37601,11 @@
           },
           {
             "label": "1.50-1.99",
-            "n": 65,
+            "n": 66,
             "wins": 37,
             "losses": 20,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 5,
             "unverifiable": 0,
             "wr": 0.6491228070175439,
@@ -37539,9 +37613,9 @@
             "roi": 0.08166666666666665,
             "pf": 1.2327499999999998,
             "max_dd": 3.5950000000000006,
-            "avg_odds": 1.6811230769230765,
-            "avg_ev": -0.061145288618220855,
-            "avg_probability": 0.5596484734294942,
+            "avg_odds": 1.6795909090909085,
+            "avg_ev": -0.06240881282904978,
+            "avg_probability": 0.5593724619742628,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -37911,11 +37985,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 142,
+            "n": 143,
             "wins": 95,
             "losses": 31,
             "voids": 0,
-            "pending": 6,
+            "pending": 7,
             "review_required": 10,
             "unverifiable": 0,
             "wr": 0.753968253968254,
@@ -37923,9 +37997,9 @@
             "roi": 0.05658730158730158,
             "pf": 1.2299999999999995,
             "max_dd": 4.051000000000001,
-            "avg_odds": 1.411147887323945,
-            "avg_ev": -0.18765537888917255,
-            "avg_probability": 0.5801720008481893,
+            "avg_odds": 1.4123286713286727,
+            "avg_ev": -0.1873538579636044,
+            "avg_probability": 0.5799010897750148,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -39039,11 +39113,11 @@
           },
           {
             "label": "1.50-1.99",
-            "n": 77,
+            "n": 78,
             "wins": 43,
             "losses": 26,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 5,
             "unverifiable": 0,
             "wr": 0.6231884057971014,
@@ -39051,9 +39125,9 @@
             "roi": 0.04752173913043477,
             "pf": 1.1261153846153846,
             "max_dd": 3.982,
-            "avg_odds": 1.702311688311688,
-            "avg_ev": -0.034112091436254884,
-            "avg_probability": 0.5681298300138132,
+            "avg_odds": 1.7007435897435896,
+            "avg_ev": -0.03552780675800713,
+            "avg_probability": 0.5677875465185621,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -39793,11 +39867,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 142,
+            "n": 143,
             "wins": 95,
             "losses": 31,
             "voids": 0,
-            "pending": 6,
+            "pending": 7,
             "review_required": 10,
             "unverifiable": 0,
             "wr": 0.753968253968254,
@@ -39805,9 +39879,9 @@
             "roi": 0.05658730158730158,
             "pf": 1.2299999999999995,
             "max_dd": 4.051000000000001,
-            "avg_odds": 1.411147887323945,
-            "avg_ev": -0.18765537888917255,
-            "avg_probability": 0.5801720008481893,
+            "avg_odds": 1.4123286713286727,
+            "avg_ev": -0.1873538579636044,
+            "avg_probability": 0.5799010897750148,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
