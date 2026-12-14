@@ -1,8 +1,8 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-14T11:00:25.744657Z",
-  "generated_warsaw": "2026-12-14T12:00:25.744657+01:00",
-  "last_results_sync_utc": "2026-12-14T07:01:06.581673Z",
+  "generated_utc": "2026-12-14T15:00:27.826328Z",
+  "generated_warsaw": "2026-12-14T16:00:27.826328+01:00",
+  "last_results_sync_utc": "2026-12-14T11:01:03.803992Z",
   "status": "LIVE",
   "singles": [
     {
@@ -6258,6 +6258,40 @@
       "pick_name": "Franco Agamenone",
       "pick_probability": 0.5886996514745496,
       "pick_odds": null,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
+    },
+    {
+      "match_id": "3c0e5769fc70b77997fb8f80",
+      "tour": "ATP",
+      "surface": "CLAY",
+      "start_utc": "2026-12-15T15:00:00Z",
+      "tournament": "La Paz 2 Challenger",
+      "player1": "Radu David Turcanu",
+      "player2": "Alan Magadan",
+      "prediction_id": "008d57a12e2933bdab119112",
+      "p1": 0.5887667875200574,
+      "p2": 0.4112332124799426,
+      "ev": -0.028534800591905385,
+      "decision": "NO_BET",
+      "model_confidence": 0.6705593597421097,
+      "data_quality": 0.8571428571428571,
+      "decision_reason": "EV/quality/confidence threshold not passed",
+      "p1_odds": 1.65,
+      "p2_odds": 2.08,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-14T15:00:05.514880Z",
+      "odds_source_updated_utc": null,
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "1",
+      "pick_name": "Radu David Turcanu",
+      "pick_probability": 0.5887667875200574,
+      "pick_odds": 1.65,
       "virtual_status": "PENDING",
       "virtual_profit_1u": null
     }
@@ -24946,11 +24980,11 @@
       },
       "NO_BET": {
         "metrics": {
-          "n": 194,
+          "n": 195,
           "wins": 113,
           "losses": 46,
           "voids": 0,
-          "pending": 10,
+          "pending": 11,
           "review_required": 12,
           "unverifiable": 13,
           "wr": 0.710691823899371,
@@ -24958,9 +24992,9 @@
           "roi": 0.03840251572327044,
           "pf": 1.1327391304347825,
           "max_dd": 6.533000000000001,
-          "avg_odds": 1.505864406779662,
-          "avg_ev": -0.13068637651765502,
-          "avg_probability": 0.5815096604355335,
+          "avg_odds": 1.5066741573033717,
+          "avg_ev": -0.13011249125964522,
+          "avg_probability": 0.5815468764718644,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -29480,16 +29514,36 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "008d57a12e2933bdab119112",
+            "match_id": "3c0e5769fc70b77997fb8f80",
+            "tour": "ATP",
+            "player1_name": "Radu David Turcanu",
+            "player2_name": "Alan Magadan",
+            "start_utc": "2026-12-15T15:00:00Z",
+            "predicted_utc": "2026-12-14T15:00:09.786903Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Radu David Turcanu",
+            "model_probability": 0.5887667875200574,
+            "offered_odds": 1.65,
+            "ev": -0.028534800591905385,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 300,
+          "n": 301,
           "wins": 150,
           "losses": 107,
           "voids": 0,
-          "pending": 13,
+          "pending": 14,
           "review_required": 17,
           "unverifiable": 13,
           "wr": 0.5836575875486382,
@@ -29497,9 +29551,9 @@
           "roi": -0.02572762645914395,
           "pf": 0.9382056074766356,
           "max_dd": 16.101,
-          "avg_odds": 2.07498586572438,
-          "avg_ev": 0.1953944441214322,
-          "avg_probability": 0.5802084052772972,
+          "avg_odds": 2.0734894366197167,
+          "avg_ev": 0.19460596086539933,
+          "avg_probability": 0.5802368384408944,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -36531,6 +36585,26 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "008d57a12e2933bdab119112",
+            "match_id": "3c0e5769fc70b77997fb8f80",
+            "tour": "ATP",
+            "player1_name": "Radu David Turcanu",
+            "player2_name": "Alan Magadan",
+            "start_utc": "2026-12-15T15:00:00Z",
+            "predicted_utc": "2026-12-14T15:00:09.786903Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Radu David Turcanu",
+            "model_probability": 0.5887667875200574,
+            "offered_odds": 1.65,
+            "ev": -0.028534800591905385,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -37937,11 +38011,11 @@
           },
           {
             "label": "1.50-1.99",
-            "n": 66,
+            "n": 67,
             "wins": 37,
             "losses": 21,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 5,
             "unverifiable": 0,
             "wr": 0.6379310344827587,
@@ -37949,9 +38023,9 @@
             "roi": 0.06301724137931033,
             "pf": 1.174047619047619,
             "max_dd": 3.5950000000000006,
-            "avg_odds": 1.6795909090909085,
-            "avg_ev": -0.06240881282904978,
-            "avg_probability": 0.5593724619742628,
+            "avg_odds": 1.6791492537313428,
+            "avg_ev": -0.061903230556853595,
+            "avg_probability": 0.5598111832510657,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -38325,11 +38399,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 144,
+            "n": 145,
             "wins": 97,
             "losses": 32,
             "voids": 0,
-            "pending": 5,
+            "pending": 6,
             "review_required": 10,
             "unverifiable": 0,
             "wr": 0.751937984496124,
@@ -38337,9 +38411,9 @@
             "roi": 0.05212403100775193,
             "pf": 1.2101249999999997,
             "max_dd": 4.051000000000001,
-            "avg_odds": 1.4117777777777791,
-            "avg_ev": -0.1880746227158069,
-            "avg_probability": 0.579566880519832,
+            "avg_odds": 1.4134206896551738,
+            "avg_ev": -0.18697434808046967,
+            "avg_probability": 0.5796303281543163,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -39473,11 +39547,11 @@
           },
           {
             "label": "1.50-1.99",
-            "n": 78,
+            "n": 79,
             "wins": 43,
             "losses": 27,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 5,
             "unverifiable": 0,
             "wr": 0.6142857142857143,
@@ -39485,9 +39559,9 @@
             "roi": 0.03255714285714284,
             "pf": 1.0844074074074075,
             "max_dd": 3.982,
-            "avg_odds": 1.7007435897435896,
-            "avg_ev": -0.03552780675800713,
-            "avg_probability": 0.5677875465185621,
+            "avg_odds": 1.7001012658227848,
+            "avg_ev": -0.03543928769261343,
+            "avg_probability": 0.5680531065312392,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -40235,11 +40309,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 144,
+            "n": 145,
             "wins": 97,
             "losses": 32,
             "voids": 0,
-            "pending": 5,
+            "pending": 6,
             "review_required": 10,
             "unverifiable": 0,
             "wr": 0.751937984496124,
@@ -40247,9 +40321,9 @@
             "roi": 0.05212403100775193,
             "pf": 1.2101249999999997,
             "max_dd": 4.051000000000001,
-            "avg_odds": 1.4117777777777791,
-            "avg_ev": -0.1880746227158069,
-            "avg_probability": 0.579566880519832,
+            "avg_odds": 1.4134206896551738,
+            "avg_ev": -0.18697434808046967,
+            "avg_probability": 0.5796303281543163,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
