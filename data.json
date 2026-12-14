@@ -1,10 +1,43 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-13T19:01:08.064473Z",
-  "generated_warsaw": "2026-12-13T20:01:08.064473+01:00",
-  "last_results_sync_utc": "2026-12-13T19:01:03.439447Z",
+  "generated_utc": "2026-12-14T11:00:25.744657Z",
+  "generated_warsaw": "2026-12-14T12:00:25.744657+01:00",
+  "last_results_sync_utc": "2026-12-14T07:01:06.581673Z",
   "status": "LIVE",
-  "singles": [],
+  "singles": [
+    {
+      "match_id": "d0c6416807c2762cdab87ed7",
+      "tour": "ATP",
+      "surface": "HARD",
+      "start_utc": "2026-12-15T09:00:00Z",
+      "tournament": "Guanzate Challenger",
+      "player1": "Oleksii Krutykh",
+      "player2": "Daniel Rincon",
+      "prediction_id": "4311c5bf0d84d098209a80ea",
+      "p1": 0.5856077992871626,
+      "p2": 0.41439220071283744,
+      "ev": 0.6631261499755416,
+      "decision": "PICK",
+      "model_confidence": 0.5528695016164188,
+      "data_quality": 0.9642857142857143,
+      "decision_reason": "positive EV and quality thresholds passed",
+      "p1_odds": 2.84,
+      "p2_odds": 1.36,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-14T11:00:05.477691Z",
+      "odds_source_updated_utc": null,
+      "lock_id": "LOCK_3a791ae4434a737056ba",
+      "locked_utc": "2026-12-14T11:00:09.746531Z",
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "1",
+      "pick_name": "Oleksii Krutykh",
+      "pick_probability": 0.5856077992871626,
+      "pick_odds": 2.84
+    }
+  ],
   "no_bet": [
     {
       "match_id": "8eb360c225247707b1a5e42d",
@@ -9941,6 +9974,38 @@
       "pick_name": "Gonzalo Villanueva",
       "pick_probability": 0.5118250923488763,
       "pick_odds": 2.78
+    },
+    {
+      "match_id": "d0c6416807c2762cdab87ed7",
+      "tour": "ATP",
+      "surface": "HARD",
+      "start_utc": "2026-12-15T09:00:00Z",
+      "tournament": "Guanzate Challenger",
+      "player1": "Oleksii Krutykh",
+      "player2": "Daniel Rincon",
+      "prediction_id": "4311c5bf0d84d098209a80ea",
+      "p1": 0.5856077992871626,
+      "p2": 0.41439220071283744,
+      "ev": 0.6631261499755416,
+      "decision": "PICK",
+      "model_confidence": 0.5528695016164188,
+      "data_quality": 0.9642857142857143,
+      "decision_reason": "positive EV and quality thresholds passed",
+      "p1_odds": 2.84,
+      "p2_odds": 1.36,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-14T11:00:05.477691Z",
+      "odds_source_updated_utc": null,
+      "lock_id": "LOCK_3a791ae4434a737056ba",
+      "locked_utc": "2026-12-14T11:00:09.746531Z",
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "1",
+      "pick_name": "Oleksii Krutykh",
+      "pick_probability": 0.5856077992871626,
+      "pick_odds": 2.84
     }
   ],
   "results": [
@@ -15729,7 +15794,40 @@
     }
   ],
   "views": {
-    "active_singles": [],
+    "active_singles": [
+      {
+        "match_id": "d0c6416807c2762cdab87ed7",
+        "tour": "ATP",
+        "surface": "HARD",
+        "start_utc": "2026-12-15T09:00:00Z",
+        "tournament": "Guanzate Challenger",
+        "player1": "Oleksii Krutykh",
+        "player2": "Daniel Rincon",
+        "prediction_id": "4311c5bf0d84d098209a80ea",
+        "p1": 0.5856077992871626,
+        "p2": 0.41439220071283744,
+        "ev": 0.6631261499755416,
+        "decision": "PICK",
+        "model_confidence": 0.5528695016164188,
+        "data_quality": 0.9642857142857143,
+        "decision_reason": "positive EV and quality thresholds passed",
+        "p1_odds": 2.84,
+        "p2_odds": 1.36,
+        "bookmaker": "Marathonbet",
+        "odds_fetched_utc": "2026-12-14T11:00:05.477691Z",
+        "odds_source_updated_utc": null,
+        "lock_id": "LOCK_3a791ae4434a737056ba",
+        "locked_utc": "2026-12-14T11:00:09.746531Z",
+        "settlement_status": null,
+        "settled_utc": null,
+        "profit_1u": null,
+        "settlement_reason": null,
+        "pick_side": "1",
+        "pick_name": "Oleksii Krutykh",
+        "pick_probability": 0.5856077992871626,
+        "pick_odds": 2.84
+      }
+    ],
     "active_packages": [],
     "awaiting_singles": [
       {
@@ -21669,7 +21767,7 @@
   },
   "status_counts": {
     "SINGLE": {
-      "pending": 3,
+      "pending": 4,
       "review_required": 6
     },
     "TOP2": {
@@ -22313,11 +22411,11 @@
     "groups": {
       "LOCK": {
         "metrics": {
-          "n": 105,
+          "n": 106,
           "wins": 37,
           "losses": 61,
           "voids": 0,
-          "pending": 2,
+          "pending": 3,
           "review_required": 5,
           "unverifiable": 0,
           "wr": 0.37755102040816324,
@@ -22325,9 +22423,9 @@
           "roi": -0.1297755102040816,
           "pf": 0.7915081967213115,
           "max_dd": 16.278,
-          "avg_odds": 3.0270761904761927,
-          "avg_ev": 0.7406189540953781,
-          "avg_probability": 0.5777527586610337,
+          "avg_odds": 3.025311320754719,
+          "avg_ev": 0.7398878899055683,
+          "avg_probability": 0.577826862817884,
           "equity": [
             {
               "at": "2026-11-13T07:07:30.850702Z",
@@ -24823,6 +24921,26 @@
             "status": "LOSS",
             "settled_utc": "2026-12-13T19:01:03.439447Z",
             "profit_1u": -1.0
+          },
+          {
+            "prediction_id": "4311c5bf0d84d098209a80ea",
+            "match_id": "d0c6416807c2762cdab87ed7",
+            "tour": "ATP",
+            "player1_name": "Oleksii Krutykh",
+            "player2_name": "Daniel Rincon",
+            "start_utc": "2026-12-15T09:00:00Z",
+            "predicted_utc": "2026-12-14T11:00:09.746531Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Oleksii Krutykh",
+            "model_probability": 0.5856077992871626,
+            "offered_odds": 2.84,
+            "ev": 0.6631261499755416,
+            "selection_group": "LOCK",
+            "selection_reason": "positive EV and quality thresholds passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
@@ -29367,11 +29485,11 @@
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 299,
+          "n": 300,
           "wins": 150,
           "losses": 107,
           "voids": 0,
-          "pending": 12,
+          "pending": 13,
           "review_required": 17,
           "unverifiable": 13,
           "wr": 0.5836575875486382,
@@ -29379,9 +29497,9 @@
           "roi": -0.02572762645914395,
           "pf": 0.9382056074766356,
           "max_dd": 16.101,
-          "avg_odds": 2.0722730496453883,
-          "avg_ev": 0.19373582105102757,
-          "avg_probability": 0.580190347103351,
+          "avg_odds": 2.07498586572438,
+          "avg_ev": 0.1953944441214322,
+          "avg_probability": 0.5802084052772972,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -36393,6 +36511,26 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "4311c5bf0d84d098209a80ea",
+            "match_id": "d0c6416807c2762cdab87ed7",
+            "tour": "ATP",
+            "player1_name": "Oleksii Krutykh",
+            "player2_name": "Daniel Rincon",
+            "start_utc": "2026-12-15T09:00:00Z",
+            "predicted_utc": "2026-12-14T11:00:09.746531Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Oleksii Krutykh",
+            "model_probability": 0.5856077992871626,
+            "offered_odds": 2.84,
+            "ev": 0.6631261499755416,
+            "selection_group": "LOCK",
+            "selection_reason": "positive EV and quality thresholds passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -36638,11 +36776,11 @@
           },
           {
             "label": "2.50-2.99",
-            "n": 31,
+            "n": 32,
             "wins": 8,
             "losses": 23,
             "voids": 0,
-            "pending": 0,
+            "pending": 1,
             "review_required": 0,
             "unverifiable": 0,
             "wr": 0.25806451612903225,
@@ -36650,9 +36788,9 @@
             "roi": -0.2980645161290323,
             "pf": 0.5982608695652174,
             "max_dd": 10.28,
-            "avg_odds": 2.7577419354838706,
-            "avg_ev": 0.5134823224903211,
-            "avg_probability": 0.5498476307263774,
+            "avg_odds": 2.7603125,
+            "avg_ev": 0.5181586920992343,
+            "avg_probability": 0.5509651359939021,
             "equity": [
               {
                 "at": "2026-11-13T21:00:03.713434Z",
@@ -37247,11 +37385,11 @@
           },
           {
             "label": "50%+",
-            "n": 46,
+            "n": 47,
             "wins": 12,
             "losses": 28,
             "voids": 0,
-            "pending": 1,
+            "pending": 2,
             "review_required": 5,
             "unverifiable": 0,
             "wr": 0.3,
@@ -37259,9 +37397,9 @@
             "roi": -0.11049999999999996,
             "pf": 0.842142857142857,
             "max_dd": 9.0,
-            "avg_odds": 4.099782608695653,
-            "avg_ev": 1.3777179556095058,
-            "avg_probability": 0.5730716687915433,
+            "avg_odds": 4.0729787234042565,
+            "avg_ev": 1.3625138746385703,
+            "avg_probability": 0.5733383949723011,
             "equity": [
               {
                 "at": "2026-11-13T07:07:30.850702Z",
@@ -39815,11 +39953,11 @@
           },
           {
             "label": "2.50-2.99",
-            "n": 32,
+            "n": 33,
             "wins": 9,
             "losses": 23,
             "voids": 0,
-            "pending": 0,
+            "pending": 1,
             "review_required": 0,
             "unverifiable": 0,
             "wr": 0.28125,
@@ -39827,9 +39965,9 @@
             "roi": -0.23375,
             "pf": 0.6747826086956522,
             "max_dd": 10.28,
-            "avg_odds": 2.7578125,
-            "avg_ev": 0.5145856302661996,
-            "avg_probability": 0.5502009902204178,
+            "avg_odds": 2.7603030303030303,
+            "avg_ev": 0.5190868581361797,
+            "avg_probability": 0.551273923828501,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -41061,11 +41199,11 @@
           },
           {
             "label": "50%+",
-            "n": 47,
+            "n": 48,
             "wins": 13,
             "losses": 28,
             "voids": 0,
-            "pending": 1,
+            "pending": 2,
             "review_required": 5,
             "unverifiable": 0,
             "wr": 0.3170731707317073,
@@ -41073,9 +41211,9 @@
             "roi": -0.0648780487804878,
             "pf": 0.9049999999999999,
             "max_dd": 8.0,
-            "avg_odds": 4.071276595744682,
-            "avg_ev": 1.3600811516884193,
-            "avg_probability": 0.5728181255095033,
+            "avg_odds": 4.045625000000001,
+            "avg_ev": 1.345561255819401,
+            "avg_probability": 0.5730845770465379,
             "equity": [
               {
                 "at": "2026-11-13T07:07:30.850702Z",
