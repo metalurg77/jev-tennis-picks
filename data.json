@@ -1,8 +1,8 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-15T11:00:36.988727Z",
-  "generated_warsaw": "2026-12-15T12:00:36.988727+01:00",
-  "last_results_sync_utc": "2026-12-15T07:01:05.212604Z",
+  "generated_utc": "2026-12-15T11:01:14.017175Z",
+  "generated_warsaw": "2026-12-15T12:01:14.017175+01:00",
+  "last_results_sync_utc": "2026-12-15T11:01:07.793036Z",
   "status": "LIVE",
   "singles": [],
   "no_bet": [
@@ -6089,7 +6089,7 @@
       "pick_name": "Hiroki Moriya",
       "pick_probability": 0.6091474123432912,
       "pick_odds": null,
-      "virtual_status": "PENDING",
+      "virtual_status": "UNVERIFIABLE",
       "virtual_profit_1u": null
     },
     {
@@ -24984,9 +24984,9 @@
           "wins": 114,
           "losses": 46,
           "voids": 0,
-          "pending": 11,
+          "pending": 10,
           "review_required": 12,
-          "unverifiable": 13,
+          "unverifiable": 14,
           "wr": 0.7125,
           "profit": 6.686000000000001,
           "roi": 0.041787500000000005,
@@ -29435,8 +29435,8 @@
             "ev": null,
             "selection_group": "NO_BET",
             "selection_reason": "real pre-match odds unavailable",
-            "status": "PENDING",
-            "settled_utc": null,
+            "status": "UNVERIFIABLE",
+            "settled_utc": "2026-12-15T11:01:07.793036Z",
             "profit_1u": null
           },
           {
@@ -29567,9 +29567,9 @@
           "wins": 151,
           "losses": 107,
           "voids": 0,
-          "pending": 14,
+          "pending": 13,
           "review_required": 17,
-          "unverifiable": 13,
+          "unverifiable": 14,
           "wr": 0.5852713178294574,
           "profit": -6.031999999999995,
           "roi": -0.02337984496124029,
@@ -36510,8 +36510,8 @@
             "ev": null,
             "selection_group": "NO_BET",
             "selection_reason": "real pre-match odds unavailable",
-            "status": "PENDING",
-            "settled_utc": null,
+            "status": "UNVERIFIABLE",
+            "settled_utc": "2026-12-15T11:01:07.793036Z",
             "profit_1u": null
           },
           {
