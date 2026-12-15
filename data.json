@@ -1,43 +1,10 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-14T15:01:10.743132Z",
-  "generated_warsaw": "2026-12-14T16:01:10.743132+01:00",
-  "last_results_sync_utc": "2026-12-14T15:01:05.728590Z",
+  "generated_utc": "2026-12-15T11:00:36.988727Z",
+  "generated_warsaw": "2026-12-15T12:00:36.988727+01:00",
+  "last_results_sync_utc": "2026-12-15T07:01:05.212604Z",
   "status": "LIVE",
-  "singles": [
-    {
-      "match_id": "d0c6416807c2762cdab87ed7",
-      "tour": "ATP",
-      "surface": "HARD",
-      "start_utc": "2026-12-15T09:00:00Z",
-      "tournament": "Guanzate Challenger",
-      "player1": "Oleksii Krutykh",
-      "player2": "Daniel Rincon",
-      "prediction_id": "4311c5bf0d84d098209a80ea",
-      "p1": 0.5856077992871626,
-      "p2": 0.41439220071283744,
-      "ev": 0.6631261499755416,
-      "decision": "PICK",
-      "model_confidence": 0.5528695016164188,
-      "data_quality": 0.9642857142857143,
-      "decision_reason": "positive EV and quality thresholds passed",
-      "p1_odds": 2.84,
-      "p2_odds": 1.36,
-      "bookmaker": "Marathonbet",
-      "odds_fetched_utc": "2026-12-14T11:00:05.477691Z",
-      "odds_source_updated_utc": null,
-      "lock_id": "LOCK_3a791ae4434a737056ba",
-      "locked_utc": "2026-12-14T11:00:09.746531Z",
-      "settlement_status": null,
-      "settled_utc": null,
-      "profit_1u": null,
-      "settlement_reason": null,
-      "pick_side": "1",
-      "pick_name": "Oleksii Krutykh",
-      "pick_probability": 0.5856077992871626,
-      "pick_odds": 2.84
-    }
-  ],
+  "singles": [],
   "no_bet": [
     {
       "match_id": "8eb360c225247707b1a5e42d",
@@ -6292,6 +6259,40 @@
       "pick_name": "Radu David Turcanu",
       "pick_probability": 0.5887667875200574,
       "pick_odds": 1.65,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
+    },
+    {
+      "match_id": "60d81dad3b2206f826ae2afa",
+      "tour": "ATP",
+      "surface": "HARD",
+      "start_utc": "2026-12-16T04:00:00Z",
+      "tournament": "Nonthaburi 4 Challenger",
+      "player1": "Robert Strombachs",
+      "player2": "Fitriadi M Rifqi",
+      "prediction_id": "c47e64849d380b29b24aba21",
+      "p1": 0.6145819720559557,
+      "p2": 0.38541802794404434,
+      "ev": -0.11868945207175963,
+      "decision": "NO_BET",
+      "model_confidence": 0.7648638550647451,
+      "data_quality": 0.9642857142857143,
+      "decision_reason": "EV/quality/confidence threshold not passed",
+      "p1_odds": 1.434,
+      "p2_odds": 2.85,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-15T11:00:10.394275Z",
+      "odds_source_updated_utc": null,
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "1",
+      "pick_name": "Robert Strombachs",
+      "pick_probability": 0.6145819720559557,
+      "pick_odds": 1.434,
       "virtual_status": "PENDING",
       "virtual_profit_1u": null
     }
@@ -15828,7 +15829,9 @@
     }
   ],
   "views": {
-    "active_singles": [
+    "active_singles": [],
+    "active_packages": [],
+    "awaiting_singles": [
       {
         "match_id": "d0c6416807c2762cdab87ed7",
         "tour": "ATP",
@@ -15860,10 +15863,7 @@
         "pick_name": "Oleksii Krutykh",
         "pick_probability": 0.5856077992871626,
         "pick_odds": 2.84
-      }
-    ],
-    "active_packages": [],
-    "awaiting_singles": [
+      },
       {
         "match_id": "acbd91eefef9fe54b5e9c921",
         "tour": "ATP",
@@ -24980,11 +24980,11 @@
       },
       "NO_BET": {
         "metrics": {
-          "n": 195,
+          "n": 196,
           "wins": 114,
           "losses": 46,
           "voids": 0,
-          "pending": 10,
+          "pending": 11,
           "review_required": 12,
           "unverifiable": 13,
           "wr": 0.7125,
@@ -24992,9 +24992,9 @@
           "roi": 0.041787500000000005,
           "pf": 1.1453478260869563,
           "max_dd": 6.533000000000001,
-          "avg_odds": 1.5066741573033717,
-          "avg_ev": -0.13011249125964522,
-          "avg_probability": 0.5815468764718644,
+          "avg_odds": 1.5062681564245821,
+          "avg_ev": -0.13004867539826037,
+          "avg_probability": 0.5817154228779057,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -29538,16 +29538,36 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "c47e64849d380b29b24aba21",
+            "match_id": "60d81dad3b2206f826ae2afa",
+            "tour": "ATP",
+            "player1_name": "Robert Strombachs",
+            "player2_name": "Fitriadi M Rifqi",
+            "start_utc": "2026-12-16T04:00:00Z",
+            "predicted_utc": "2026-12-15T11:00:20.160472Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Robert Strombachs",
+            "model_probability": 0.6145819720559557,
+            "offered_odds": 1.434,
+            "ev": -0.11868945207175963,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 301,
+          "n": 302,
           "wins": 151,
           "losses": 107,
           "voids": 0,
-          "pending": 13,
+          "pending": 14,
           "review_required": 17,
           "unverifiable": 13,
           "wr": 0.5852713178294574,
@@ -29555,9 +29575,9 @@
           "roi": -0.02337984496124029,
           "pf": 0.9436261682242991,
           "max_dd": 16.101,
-          "avg_odds": 2.0734894366197167,
-          "avg_ev": 0.19460596086539933,
-          "avg_probability": 0.5802368384408944,
+          "avg_odds": 2.071245614035086,
+          "avg_ev": 0.1935066787147426,
+          "avg_probability": 0.5803505640488913,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -36613,6 +36633,26 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "c47e64849d380b29b24aba21",
+            "match_id": "60d81dad3b2206f826ae2afa",
+            "tour": "ATP",
+            "player1_name": "Robert Strombachs",
+            "player2_name": "Fitriadi M Rifqi",
+            "start_utc": "2026-12-16T04:00:00Z",
+            "predicted_utc": "2026-12-15T11:00:20.160472Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Robert Strombachs",
+            "model_probability": 0.6145819720559557,
+            "offered_odds": 1.434,
+            "ev": -0.11868945207175963,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -37651,11 +37691,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 96,
+            "n": 97,
             "wins": 69,
             "losses": 18,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 6,
             "unverifiable": 0,
             "wr": 0.7931034482758621,
@@ -37663,9 +37703,9 @@
             "roi": 0.007770114942528728,
             "pf": 1.0375555555555558,
             "max_dd": 4.019,
-            "avg_odds": 1.2772916666666665,
-            "avg_ev": -0.22974539068212285,
-            "avg_probability": 0.6055801228390761,
+            "avg_odds": 1.2789072164948452,
+            "avg_ev": -0.22860048409851086,
+            "avg_probability": 0.6056729254083224,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -38411,11 +38451,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 145,
+            "n": 146,
             "wins": 98,
             "losses": 32,
             "voids": 0,
-            "pending": 5,
+            "pending": 6,
             "review_required": 10,
             "unverifiable": 0,
             "wr": 0.7538461538461538,
@@ -38423,9 +38463,9 @@
             "roi": 0.05618461538461538,
             "pf": 1.2282499999999996,
             "max_dd": 4.051000000000001,
-            "avg_odds": 1.4134206896551738,
-            "avg_ev": -0.18697434808046967,
-            "avg_probability": 0.5796303281543163,
+            "avg_odds": 1.4135616438356178,
+            "avg_ev": -0.18650664331328673,
+            "avg_probability": 0.5798697229755604,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -39175,11 +39215,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 101,
+            "n": 102,
             "wins": 74,
             "losses": 18,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 6,
             "unverifiable": 0,
             "wr": 0.8043478260869565,
@@ -39187,9 +39227,9 @@
             "roi": 0.02792391304347827,
             "pf": 1.1427222222222226,
             "max_dd": 4.019,
-            "avg_odds": 1.2823069306930694,
-            "avg_ev": -0.21014221368640323,
-            "avg_probability": 0.6176302235474775,
+            "avg_odds": 1.2837941176470589,
+            "avg_ev": -0.2092456179842989,
+            "avg_probability": 0.6176003387289333,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -40329,11 +40369,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 145,
+            "n": 146,
             "wins": 98,
             "losses": 32,
             "voids": 0,
-            "pending": 5,
+            "pending": 6,
             "review_required": 10,
             "unverifiable": 0,
             "wr": 0.7538461538461538,
@@ -40341,9 +40381,9 @@
             "roi": 0.05618461538461538,
             "pf": 1.2282499999999996,
             "max_dd": 4.051000000000001,
-            "avg_odds": 1.4134206896551738,
-            "avg_ev": -0.18697434808046967,
-            "avg_probability": 0.5796303281543163,
+            "avg_odds": 1.4135616438356178,
+            "avg_ev": -0.18650664331328673,
+            "avg_probability": 0.5798697229755604,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
