@@ -1,8 +1,8 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-16T15:00:52.159604Z",
-  "generated_warsaw": "2026-12-16T16:00:52.159604+01:00",
-  "last_results_sync_utc": "2026-12-16T11:01:07.440554Z",
+  "generated_utc": "2026-12-16T19:00:40.718399Z",
+  "generated_warsaw": "2026-12-16T20:00:40.718399+01:00",
+  "last_results_sync_utc": "2026-12-16T15:01:26.927594Z",
   "status": "LIVE",
   "singles": [
     {
@@ -6394,6 +6394,40 @@
       "pick_name": "Walid Ahouda",
       "pick_probability": 0.5155925013422422,
       "pick_odds": null,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
+    },
+    {
+      "match_id": "3e9fe51c21be8fa8dbd3ac0a",
+      "tour": "ATP",
+      "surface": "CLAY",
+      "start_utc": "2026-12-17T16:00:00Z",
+      "tournament": "La Paz 2 Challenger",
+      "player1": "Brandon Perez",
+      "player2": "Mateus Alves",
+      "prediction_id": "61d3641018061869b03b7cc2",
+      "p1": 0.41424474301304337,
+      "p2": 0.5857552569869566,
+      "ev": -0.3293102307499346,
+      "decision": "NO_BET",
+      "model_confidence": 0.6763424198442997,
+      "data_quality": 0.9642857142857143,
+      "decision_reason": "EV/quality/confidence threshold not passed",
+      "p1_odds": 4.7,
+      "p2_odds": 1.145,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-16T19:00:10.367835Z",
+      "odds_source_updated_utc": null,
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "2",
+      "pick_name": "Mateus Alves",
+      "pick_probability": 0.5857552569869566,
+      "pick_odds": 1.145,
       "virtual_status": "PENDING",
       "virtual_profit_1u": null
     }
@@ -25206,11 +25240,11 @@
       },
       "NO_BET": {
         "metrics": {
-          "n": 198,
+          "n": 199,
           "wins": 116,
           "losses": 47,
           "voids": 0,
-          "pending": 6,
+          "pending": 7,
           "review_required": 12,
           "unverifiable": 17,
           "wr": 0.7116564417177914,
@@ -25218,9 +25252,9 @@
           "roi": 0.03958895705521473,
           "pf": 1.1372978723404252,
           "max_dd": 6.533000000000001,
-          "avg_odds": 1.5062681564245821,
-          "avg_ev": -0.13004867539826037,
-          "avg_probability": 0.5810016542126993,
+          "avg_odds": 1.504261111111112,
+          "avg_ev": -0.13115568403910302,
+          "avg_probability": 0.5810255416638263,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -29836,16 +29870,36 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "61d3641018061869b03b7cc2",
+            "match_id": "3e9fe51c21be8fa8dbd3ac0a",
+            "tour": "ATP",
+            "player1_name": "Brandon Perez",
+            "player2_name": "Mateus Alves",
+            "start_utc": "2026-12-17T16:00:00Z",
+            "predicted_utc": "2026-12-16T19:00:21.121178Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Mateus Alves",
+            "model_probability": 0.5857552569869566,
+            "offered_odds": 1.145,
+            "ev": -0.3293102307499346,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 305,
+          "n": 306,
           "wins": 153,
           "losses": 109,
           "voids": 0,
-          "pending": 9,
+          "pending": 10,
           "review_required": 17,
           "unverifiable": 17,
           "wr": 0.583969465648855,
@@ -29853,9 +29907,9 @@
           "roi": -0.027729007633587766,
           "pf": 0.933348623853211,
           "max_dd": 16.101,
-          "avg_odds": 2.07917832167832,
-          "avg_ev": 0.1982101115938789,
-          "avg_probability": 0.5799112336261567,
+          "avg_odds": 2.0759233449477335,
+          "avg_ev": 0.19637206162055554,
+          "avg_probability": 0.5799303317417148,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -37007,6 +37061,26 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "61d3641018061869b03b7cc2",
+            "match_id": "3e9fe51c21be8fa8dbd3ac0a",
+            "tour": "ATP",
+            "player1_name": "Brandon Perez",
+            "player2_name": "Mateus Alves",
+            "start_utc": "2026-12-17T16:00:00Z",
+            "predicted_utc": "2026-12-16T19:00:21.121178Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Mateus Alves",
+            "model_probability": 0.5857552569869566,
+            "offered_odds": 1.145,
+            "ev": -0.3293102307499346,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -38053,11 +38127,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 97,
+            "n": 98,
             "wins": 71,
             "losses": 18,
             "voids": 0,
-            "pending": 2,
+            "pending": 3,
             "review_required": 6,
             "unverifiable": 0,
             "wr": 0.797752808988764,
@@ -38065,9 +38139,9 @@
             "roi": 0.016213483146067405,
             "pf": 1.080166666666667,
             "max_dd": 4.019,
-            "avg_odds": 1.2789072164948452,
-            "avg_ev": -0.22860048409851086,
-            "avg_probability": 0.6056729254083224,
+            "avg_odds": 1.2775408163265303,
+            "avg_ev": -0.2296281345745458,
+            "avg_probability": 0.6054696838938186,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -38825,11 +38899,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 146,
+            "n": 147,
             "wins": 100,
             "losses": 33,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 10,
             "unverifiable": 0,
             "wr": 0.7518796992481203,
@@ -38837,9 +38911,9 @@
             "roi": 0.05316541353383458,
             "pf": 1.2142727272727267,
             "max_dd": 4.051000000000001,
-            "avg_odds": 1.4135616438356178,
-            "avg_ev": -0.18650664331328673,
-            "avg_probability": 0.5798697229755604,
+            "avg_odds": 1.4117346938775523,
+            "avg_ev": -0.18747809628904624,
+            "avg_probability": 0.5799097606218965,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -39601,11 +39675,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 102,
+            "n": 103,
             "wins": 76,
             "losses": 18,
             "voids": 0,
-            "pending": 2,
+            "pending": 3,
             "review_required": 6,
             "unverifiable": 0,
             "wr": 0.8085106382978723,
@@ -39613,9 +39687,9 @@
             "roi": 0.03548936170212767,
             "pf": 1.1853333333333336,
             "max_dd": 4.019,
-            "avg_odds": 1.2837941176470589,
-            "avg_ev": -0.2092456179842989,
-            "avg_probability": 0.6176003387289333,
+            "avg_odds": 1.2824466019417478,
+            "avg_ev": -0.21041129383639245,
+            "avg_probability": 0.6172911631780403,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -40771,11 +40845,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 146,
+            "n": 147,
             "wins": 100,
             "losses": 33,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 10,
             "unverifiable": 0,
             "wr": 0.7518796992481203,
@@ -40783,9 +40857,9 @@
             "roi": 0.05316541353383458,
             "pf": 1.2142727272727267,
             "max_dd": 4.051000000000001,
-            "avg_odds": 1.4135616438356178,
-            "avg_ev": -0.18650664331328673,
-            "avg_probability": 0.5798697229755604,
+            "avg_odds": 1.4117346938775523,
+            "avg_ev": -0.18747809628904624,
+            "avg_probability": 0.5799097606218965,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
