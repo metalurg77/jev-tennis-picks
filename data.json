@@ -1,10 +1,43 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-16T11:01:17.057425Z",
-  "generated_warsaw": "2026-12-16T12:01:17.057425+01:00",
+  "generated_utc": "2026-12-16T15:00:52.159604Z",
+  "generated_warsaw": "2026-12-16T16:00:52.159604+01:00",
   "last_results_sync_utc": "2026-12-16T11:01:07.440554Z",
   "status": "LIVE",
-  "singles": [],
+  "singles": [
+    {
+      "match_id": "94cfe8ad8d7f503cf2e6b090",
+      "tour": "ATP",
+      "surface": "CLAY",
+      "start_utc": "2026-12-17T13:00:00Z",
+      "tournament": "Blumenau Challenger",
+      "player1": "Vladyslav Orlov",
+      "player2": "Nicolas Kicker",
+      "prediction_id": "19556228147e40db3f82886a",
+      "p1": 0.5849512631676796,
+      "p2": 0.41504873683232035,
+      "ev": 1.5386884821477298,
+      "decision": "PICK",
+      "model_confidence": 0.5504050965369921,
+      "data_quality": 0.9642857142857143,
+      "decision_reason": "positive EV and quality thresholds passed",
+      "p1_odds": 4.34,
+      "p2_odds": 1.238,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-16T15:00:28.284891Z",
+      "odds_source_updated_utc": null,
+      "lock_id": "LOCK_7cd72209cd1310ff7575",
+      "locked_utc": "2026-12-16T15:00:34.767077Z",
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "1",
+      "pick_name": "Vladyslav Orlov",
+      "pick_probability": 0.5849512631676796,
+      "pick_odds": 4.34
+    }
+  ],
   "no_bet": [
     {
       "match_id": "8eb360c225247707b1a5e42d",
@@ -6329,6 +6362,40 @@
       "pick_odds": 1.434,
       "virtual_status": "WIN",
       "virtual_profit_1u": 0.43399999999999994
+    },
+    {
+      "match_id": "69d9a791352320e3235d8fbe",
+      "tour": "ATP",
+      "surface": "CLAY",
+      "start_utc": "2026-12-17T13:00:00Z",
+      "tournament": "M25 Punta Cana",
+      "player1": "Enmanuel Munoz",
+      "player2": "Walid Ahouda",
+      "prediction_id": "ff5129a40020b48d15e616c2",
+      "p1": 0.48440749865775773,
+      "p2": 0.5155925013422422,
+      "ev": null,
+      "decision": "NO_BET",
+      "model_confidence": 0.5303482499798604,
+      "data_quality": 0.7142857142857143,
+      "decision_reason": "real pre-match odds unavailable",
+      "p1_odds": null,
+      "p2_odds": null,
+      "bookmaker": null,
+      "odds_fetched_utc": null,
+      "odds_source_updated_utc": null,
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "2",
+      "pick_name": "Walid Ahouda",
+      "pick_probability": 0.5155925013422422,
+      "pick_odds": null,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
     }
   ],
   "locks": [
@@ -10075,6 +10142,38 @@
       "pick_name": "Oleksii Krutykh",
       "pick_probability": 0.5856077992871626,
       "pick_odds": 2.84
+    },
+    {
+      "match_id": "94cfe8ad8d7f503cf2e6b090",
+      "tour": "ATP",
+      "surface": "CLAY",
+      "start_utc": "2026-12-17T13:00:00Z",
+      "tournament": "Blumenau Challenger",
+      "player1": "Vladyslav Orlov",
+      "player2": "Nicolas Kicker",
+      "prediction_id": "19556228147e40db3f82886a",
+      "p1": 0.5849512631676796,
+      "p2": 0.41504873683232035,
+      "ev": 1.5386884821477298,
+      "decision": "PICK",
+      "model_confidence": 0.5504050965369921,
+      "data_quality": 0.9642857142857143,
+      "decision_reason": "positive EV and quality thresholds passed",
+      "p1_odds": 4.34,
+      "p2_odds": 1.238,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-16T15:00:28.284891Z",
+      "odds_source_updated_utc": null,
+      "lock_id": "LOCK_7cd72209cd1310ff7575",
+      "locked_utc": "2026-12-16T15:00:34.767077Z",
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "1",
+      "pick_name": "Vladyslav Orlov",
+      "pick_probability": 0.5849512631676796,
+      "pick_odds": 4.34
     }
   ],
   "results": [
@@ -15895,7 +15994,40 @@
     }
   ],
   "views": {
-    "active_singles": [],
+    "active_singles": [
+      {
+        "match_id": "94cfe8ad8d7f503cf2e6b090",
+        "tour": "ATP",
+        "surface": "CLAY",
+        "start_utc": "2026-12-17T13:00:00Z",
+        "tournament": "Blumenau Challenger",
+        "player1": "Vladyslav Orlov",
+        "player2": "Nicolas Kicker",
+        "prediction_id": "19556228147e40db3f82886a",
+        "p1": 0.5849512631676796,
+        "p2": 0.41504873683232035,
+        "ev": 1.5386884821477298,
+        "decision": "PICK",
+        "model_confidence": 0.5504050965369921,
+        "data_quality": 0.9642857142857143,
+        "decision_reason": "positive EV and quality thresholds passed",
+        "p1_odds": 4.34,
+        "p2_odds": 1.238,
+        "bookmaker": "Marathonbet",
+        "odds_fetched_utc": "2026-12-16T15:00:28.284891Z",
+        "odds_source_updated_utc": null,
+        "lock_id": "LOCK_7cd72209cd1310ff7575",
+        "locked_utc": "2026-12-16T15:00:34.767077Z",
+        "settlement_status": null,
+        "settled_utc": null,
+        "profit_1u": null,
+        "settlement_reason": null,
+        "pick_side": "1",
+        "pick_name": "Vladyslav Orlov",
+        "pick_probability": 0.5849512631676796,
+        "pick_odds": 4.34
+      }
+    ],
     "active_packages": [],
     "awaiting_singles": [
       {
@@ -21867,7 +21999,7 @@
   },
   "status_counts": {
     "SINGLE": {
-      "pending": 3,
+      "pending": 4,
       "review_required": 6
     },
     "TOP2": {
@@ -22515,11 +22647,11 @@
     "groups": {
       "LOCK": {
         "metrics": {
-          "n": 106,
+          "n": 107,
           "wins": 37,
           "losses": 62,
           "voids": 0,
-          "pending": 2,
+          "pending": 3,
           "review_required": 5,
           "unverifiable": 0,
           "wr": 0.37373737373737376,
@@ -22527,9 +22659,9 @@
           "roi": -0.13856565656565653,
           "pf": 0.7787419354838709,
           "max_dd": 16.278,
-          "avg_odds": 3.025311320754719,
-          "avg_ev": 0.7398878899055683,
-          "avg_probability": 0.577826862817884,
+          "avg_odds": 3.0375981308411233,
+          "avg_ev": 0.7473533160012895,
+          "avg_probability": 0.5778934459987233,
           "equity": [
             {
               "at": "2026-11-13T07:07:30.850702Z",
@@ -25049,16 +25181,36 @@
             "status": "LOSS",
             "settled_utc": "2026-12-15T19:01:05.143121Z",
             "profit_1u": -1.0
+          },
+          {
+            "prediction_id": "19556228147e40db3f82886a",
+            "match_id": "94cfe8ad8d7f503cf2e6b090",
+            "tour": "ATP",
+            "player1_name": "Vladyslav Orlov",
+            "player2_name": "Nicolas Kicker",
+            "start_utc": "2026-12-17T13:00:00Z",
+            "predicted_utc": "2026-12-16T15:00:34.767077Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Vladyslav Orlov",
+            "model_probability": 0.5849512631676796,
+            "offered_odds": 4.34,
+            "ev": 1.5386884821477298,
+            "selection_group": "LOCK",
+            "selection_reason": "positive EV and quality thresholds passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "NO_BET": {
         "metrics": {
-          "n": 197,
+          "n": 198,
           "wins": 116,
           "losses": 47,
           "voids": 0,
-          "pending": 5,
+          "pending": 6,
           "review_required": 12,
           "unverifiable": 17,
           "wr": 0.7116564417177914,
@@ -25068,7 +25220,7 @@
           "max_dd": 6.533000000000001,
           "avg_odds": 1.5062681564245821,
           "avg_ev": -0.13004867539826037,
-          "avg_probability": 0.5813336803694021,
+          "avg_probability": 0.5810016542126993,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -29664,16 +29816,36 @@
             "status": "WIN",
             "settled_utc": "2026-12-16T11:01:07.440554Z",
             "profit_1u": 0.43399999999999994
+          },
+          {
+            "prediction_id": "ff5129a40020b48d15e616c2",
+            "match_id": "69d9a791352320e3235d8fbe",
+            "tour": "ATP",
+            "player1_name": "Enmanuel Munoz",
+            "player2_name": "Walid Ahouda",
+            "start_utc": "2026-12-17T13:00:00Z",
+            "predicted_utc": "2026-12-16T15:00:34.767077Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Walid Ahouda",
+            "model_probability": 0.5155925013422422,
+            "offered_odds": null,
+            "ev": null,
+            "selection_group": "NO_BET",
+            "selection_reason": "real pre-match odds unavailable",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 303,
+          "n": 305,
           "wins": 153,
           "losses": 109,
           "voids": 0,
-          "pending": 7,
+          "pending": 9,
           "review_required": 17,
           "unverifiable": 17,
           "wr": 0.583969465648855,
@@ -29681,9 +29853,9 @@
           "roi": -0.027729007633587766,
           "pf": 0.933348623853211,
           "max_dd": 16.101,
-          "avg_odds": 2.071245614035086,
-          "avg_ev": 0.1935066787147426,
-          "avg_probability": 0.5801068729091349,
+          "avg_odds": 2.07917832167832,
+          "avg_ev": 0.1982101115938789,
+          "avg_probability": 0.5799112336261567,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -36795,6 +36967,46 @@
             "status": "WIN",
             "settled_utc": "2026-12-16T11:01:07.440554Z",
             "profit_1u": 0.43399999999999994
+          },
+          {
+            "prediction_id": "19556228147e40db3f82886a",
+            "match_id": "94cfe8ad8d7f503cf2e6b090",
+            "tour": "ATP",
+            "player1_name": "Vladyslav Orlov",
+            "player2_name": "Nicolas Kicker",
+            "start_utc": "2026-12-17T13:00:00Z",
+            "predicted_utc": "2026-12-16T15:00:34.767077Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Vladyslav Orlov",
+            "model_probability": 0.5849512631676796,
+            "offered_odds": 4.34,
+            "ev": 1.5386884821477298,
+            "selection_group": "LOCK",
+            "selection_reason": "positive EV and quality thresholds passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
+          },
+          {
+            "prediction_id": "ff5129a40020b48d15e616c2",
+            "match_id": "69d9a791352320e3235d8fbe",
+            "tour": "ATP",
+            "player1_name": "Enmanuel Munoz",
+            "player2_name": "Walid Ahouda",
+            "start_utc": "2026-12-17T13:00:00Z",
+            "predicted_utc": "2026-12-16T15:00:34.767077Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Walid Ahouda",
+            "model_probability": 0.5155925013422422,
+            "offered_odds": null,
+            "ev": null,
+            "selection_group": "NO_BET",
+            "selection_reason": "real pre-match odds unavailable",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -37276,11 +37488,11 @@
           },
           {
             "label": "4.00+",
-            "n": 10,
+            "n": 11,
             "wins": 0,
             "losses": 6,
             "voids": 0,
-            "pending": 0,
+            "pending": 1,
             "review_required": 4,
             "unverifiable": 0,
             "wr": 0.0,
@@ -37288,9 +37500,9 @@
             "roi": -1.0,
             "pf": 0.0,
             "max_dd": 6.0,
-            "avg_odds": 7.737999999999998,
-            "avg_ev": 3.55286543432306,
-            "avg_probability": 0.5594321481674636,
+            "avg_odds": 7.429090909090908,
+            "avg_ev": 3.369758438670757,
+            "avg_probability": 0.5617520677129377,
             "equity": [
               {
                 "at": "2026-11-13T08:23:33.736540Z",
@@ -37653,11 +37865,11 @@
           },
           {
             "label": "50%+",
-            "n": 47,
+            "n": 48,
             "wins": 12,
             "losses": 29,
             "voids": 0,
-            "pending": 1,
+            "pending": 2,
             "review_required": 5,
             "unverifiable": 0,
             "wr": 0.2926829268292683,
@@ -37665,9 +37877,9 @@
             "roi": -0.13219512195121946,
             "pf": 0.8131034482758619,
             "max_dd": 9.0,
-            "avg_odds": 4.0729787234042565,
-            "avg_ev": 1.3625138746385703,
-            "avg_probability": 0.5733383949723011,
+            "avg_odds": 4.078541666666667,
+            "avg_ev": 1.366184178961678,
+            "avg_probability": 0.5735803297263714,
             "equity": [
               {
                 "at": "2026-11-13T07:07:30.850702Z",
@@ -40513,11 +40725,11 @@
           },
           {
             "label": "4.00+",
-            "n": 10,
+            "n": 11,
             "wins": 0,
             "losses": 6,
             "voids": 0,
-            "pending": 0,
+            "pending": 1,
             "review_required": 4,
             "unverifiable": 0,
             "wr": 0.0,
@@ -40525,9 +40737,9 @@
             "roi": -1.0,
             "pf": 0.0,
             "max_dd": 6.0,
-            "avg_odds": 7.737999999999998,
-            "avg_ev": 3.55286543432306,
-            "avg_probability": 0.5594321481674636,
+            "avg_odds": 7.429090909090908,
+            "avg_ev": 3.369758438670757,
+            "avg_probability": 0.5617520677129377,
             "equity": [
               {
                 "at": "2026-11-13T08:23:33.736540Z",
@@ -41539,11 +41751,11 @@
           },
           {
             "label": "50%+",
-            "n": 48,
+            "n": 49,
             "wins": 13,
             "losses": 29,
             "voids": 0,
-            "pending": 1,
+            "pending": 2,
             "review_required": 5,
             "unverifiable": 0,
             "wr": 0.30952380952380953,
@@ -41551,9 +41763,9 @@
             "roi": -0.08714285714285712,
             "pf": 0.8737931034482758,
             "max_dd": 8.0,
-            "avg_odds": 4.045625000000001,
-            "avg_ev": 1.345561255819401,
-            "avg_probability": 0.5730845770465379,
+            "avg_odds": 4.051632653061226,
+            "avg_ev": 1.3495026277852853,
+            "avg_probability": 0.5733267543143162,
             "equity": [
               {
                 "at": "2026-11-13T07:07:30.850702Z",
