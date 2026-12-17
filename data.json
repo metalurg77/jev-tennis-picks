@@ -1,43 +1,10 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-16T19:00:40.718399Z",
-  "generated_warsaw": "2026-12-16T20:00:40.718399+01:00",
-  "last_results_sync_utc": "2026-12-16T15:01:26.927594Z",
+  "generated_utc": "2026-12-17T15:00:25.847557Z",
+  "generated_warsaw": "2026-12-17T16:00:25.847557+01:00",
+  "last_results_sync_utc": "2026-12-17T11:01:05.250127Z",
   "status": "LIVE",
-  "singles": [
-    {
-      "match_id": "94cfe8ad8d7f503cf2e6b090",
-      "tour": "ATP",
-      "surface": "CLAY",
-      "start_utc": "2026-12-17T13:00:00Z",
-      "tournament": "Blumenau Challenger",
-      "player1": "Vladyslav Orlov",
-      "player2": "Nicolas Kicker",
-      "prediction_id": "19556228147e40db3f82886a",
-      "p1": 0.5849512631676796,
-      "p2": 0.41504873683232035,
-      "ev": 1.5386884821477298,
-      "decision": "PICK",
-      "model_confidence": 0.5504050965369921,
-      "data_quality": 0.9642857142857143,
-      "decision_reason": "positive EV and quality thresholds passed",
-      "p1_odds": 4.34,
-      "p2_odds": 1.238,
-      "bookmaker": "Marathonbet",
-      "odds_fetched_utc": "2026-12-16T15:00:28.284891Z",
-      "odds_source_updated_utc": null,
-      "lock_id": "LOCK_7cd72209cd1310ff7575",
-      "locked_utc": "2026-12-16T15:00:34.767077Z",
-      "settlement_status": null,
-      "settled_utc": null,
-      "profit_1u": null,
-      "settlement_reason": null,
-      "pick_side": "1",
-      "pick_name": "Vladyslav Orlov",
-      "pick_probability": 0.5849512631676796,
-      "pick_odds": 4.34
-    }
-  ],
+  "singles": [],
   "no_bet": [
     {
       "match_id": "8eb360c225247707b1a5e42d",
@@ -16028,7 +15995,9 @@
     }
   ],
   "views": {
-    "active_singles": [
+    "active_singles": [],
+    "active_packages": [],
+    "awaiting_singles": [
       {
         "match_id": "94cfe8ad8d7f503cf2e6b090",
         "tour": "ATP",
@@ -16060,10 +16029,7 @@
         "pick_name": "Vladyslav Orlov",
         "pick_probability": 0.5849512631676796,
         "pick_odds": 4.34
-      }
-    ],
-    "active_packages": [],
-    "awaiting_singles": [
+      },
       {
         "match_id": "acbd91eefef9fe54b5e9c921",
         "tour": "ATP",
