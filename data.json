@@ -1,42 +1,10 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-17T19:01:01.491600Z",
-  "generated_warsaw": "2026-12-17T20:01:01.491600+01:00",
-  "last_results_sync_utc": "2026-12-17T15:01:06.108403Z",
+  "generated_utc": "2026-12-17T23:01:01.851164Z",
+  "generated_warsaw": "2026-12-18T00:01:01.851164+01:00",
+  "last_results_sync_utc": "2026-12-17T23:00:54.422319Z",
   "status": "LIVE",
   "singles": [
-    {
-      "match_id": "22d7b9c15f38d9beea599c13",
-      "tour": "WTA",
-      "surface": "HARD",
-      "start_utc": "2026-12-17T22:30:00Z",
-      "tournament": "W50 Tauranga",
-      "player1": "Jia Jing Lu",
-      "player2": "Vivian Yang",
-      "prediction_id": "6b4e48e3bac5d1d848c0443e",
-      "p1": 0.43477086504520546,
-      "p2": 0.5652291349547945,
-      "ev": 0.45263887683382187,
-      "decision": "PICK",
-      "model_confidence": 0.503511589849056,
-      "data_quality": 0.9642857142857143,
-      "decision_reason": "positive EV and quality thresholds passed",
-      "p1_odds": 1.48,
-      "p2_odds": 2.57,
-      "bookmaker": "Marathonbet",
-      "odds_fetched_utc": "2026-12-17T19:00:10.887498Z",
-      "odds_source_updated_utc": null,
-      "lock_id": "LOCK_23b767ccfa1aa3bc2c68",
-      "locked_utc": "2026-12-17T19:00:18.948322Z",
-      "settlement_status": null,
-      "settled_utc": null,
-      "profit_1u": null,
-      "settlement_reason": null,
-      "pick_side": "2",
-      "pick_name": "Vivian Yang",
-      "pick_probability": 0.5652291349547945,
-      "pick_odds": 2.57
-    },
     {
       "match_id": "091a1e607ae53d3fee1cdd84",
       "tour": "WTA",
@@ -6426,7 +6394,7 @@
       "pick_name": "Walid Ahouda",
       "pick_probability": 0.5155925013422422,
       "pick_odds": null,
-      "virtual_status": "PENDING",
+      "virtual_status": "UNVERIFIABLE",
       "virtual_profit_1u": null
     },
     {
@@ -6460,8 +6428,8 @@
       "pick_name": "Mateus Alves",
       "pick_probability": 0.5857552569869566,
       "pick_odds": 1.145,
-      "virtual_status": "PENDING",
-      "virtual_profit_1u": null
+      "virtual_status": "WIN",
+      "virtual_profit_1u": 0.14500000000000002
     },
     {
       "match_id": "4d34fffbdd8af7acac32d03e",
@@ -16299,38 +16267,6 @@
   "views": {
     "active_singles": [
       {
-        "match_id": "22d7b9c15f38d9beea599c13",
-        "tour": "WTA",
-        "surface": "HARD",
-        "start_utc": "2026-12-17T22:30:00Z",
-        "tournament": "W50 Tauranga",
-        "player1": "Jia Jing Lu",
-        "player2": "Vivian Yang",
-        "prediction_id": "6b4e48e3bac5d1d848c0443e",
-        "p1": 0.43477086504520546,
-        "p2": 0.5652291349547945,
-        "ev": 0.45263887683382187,
-        "decision": "PICK",
-        "model_confidence": 0.503511589849056,
-        "data_quality": 0.9642857142857143,
-        "decision_reason": "positive EV and quality thresholds passed",
-        "p1_odds": 1.48,
-        "p2_odds": 2.57,
-        "bookmaker": "Marathonbet",
-        "odds_fetched_utc": "2026-12-17T19:00:10.887498Z",
-        "odds_source_updated_utc": null,
-        "lock_id": "LOCK_23b767ccfa1aa3bc2c68",
-        "locked_utc": "2026-12-17T19:00:18.948322Z",
-        "settlement_status": null,
-        "settled_utc": null,
-        "profit_1u": null,
-        "settlement_reason": null,
-        "pick_side": "2",
-        "pick_name": "Vivian Yang",
-        "pick_probability": 0.5652291349547945,
-        "pick_odds": 2.57
-      },
-      {
         "match_id": "091a1e607ae53d3fee1cdd84",
         "tour": "WTA",
         "surface": "HARD",
@@ -16363,46 +16299,40 @@
         "pick_odds": 3.07
       }
     ],
-    "active_packages": [
+    "active_packages": [],
+    "awaiting_singles": [
       {
-        "package_id": "PKG_30b20e6245824da386000c71",
-        "variant": "TOP2",
-        "created_utc": "2026-12-17T19:00:18.948322Z",
-        "combined_odds": 7.889899999999999,
-        "status": "PENDING",
+        "match_id": "22d7b9c15f38d9beea599c13",
+        "tour": "WTA",
+        "surface": "HARD",
+        "start_utc": "2026-12-17T22:30:00Z",
+        "tournament": "W50 Tauranga",
+        "player1": "Jia Jing Lu",
+        "player2": "Vivian Yang",
+        "prediction_id": "6b4e48e3bac5d1d848c0443e",
+        "p1": 0.43477086504520546,
+        "p2": 0.5652291349547945,
+        "ev": 0.45263887683382187,
+        "decision": "PICK",
+        "model_confidence": 0.503511589849056,
+        "data_quality": 0.9642857142857143,
+        "decision_reason": "positive EV and quality thresholds passed",
+        "p1_odds": 1.48,
+        "p2_odds": 2.57,
+        "bookmaker": "Marathonbet",
+        "odds_fetched_utc": "2026-12-17T19:00:10.887498Z",
+        "odds_source_updated_utc": null,
+        "lock_id": "LOCK_23b767ccfa1aa3bc2c68",
+        "locked_utc": "2026-12-17T19:00:18.948322Z",
+        "settlement_status": null,
         "settled_utc": null,
         "profit_1u": null,
-        "reason": null,
-        "legs": [
-          {
-            "match_id": "091a1e607ae53d3fee1cdd84",
-            "prediction_id": "3517fa6d136764e9a793069f",
-            "players": "Yuki Naito — Astra Sharma",
-            "pick": "Yuki Naito",
-            "odds": 3.07,
-            "lock_id": "LOCK_e3dd409ee9e528203737",
-            "start_utc": "2026-12-18T03:00:00Z",
-            "settled_utc": null,
-            "profit_1u": null,
-            "status": "PENDING"
-          },
-          {
-            "match_id": "22d7b9c15f38d9beea599c13",
-            "prediction_id": "6b4e48e3bac5d1d848c0443e",
-            "players": "Jia Jing Lu — Vivian Yang",
-            "pick": "Vivian Yang",
-            "odds": 2.57,
-            "lock_id": "LOCK_23b767ccfa1aa3bc2c68",
-            "start_utc": "2026-12-17T22:30:00Z",
-            "settled_utc": null,
-            "profit_1u": null,
-            "status": "PENDING"
-          }
-        ],
-        "dependency": "different matches; shared model/data-source risk"
-      }
-    ],
-    "awaiting_singles": [
+        "settlement_reason": null,
+        "pick_side": "2",
+        "pick_name": "Vivian Yang",
+        "pick_probability": 0.5652291349547945,
+        "pick_odds": 2.57
+      },
       {
         "match_id": "94cfe8ad8d7f503cf2e6b090",
         "tour": "ATP",
@@ -16725,6 +16655,43 @@
       }
     ],
     "awaiting_packages": [
+      {
+        "package_id": "PKG_30b20e6245824da386000c71",
+        "variant": "TOP2",
+        "created_utc": "2026-12-17T19:00:18.948322Z",
+        "combined_odds": 7.889899999999999,
+        "status": "PENDING",
+        "settled_utc": null,
+        "profit_1u": null,
+        "reason": null,
+        "legs": [
+          {
+            "match_id": "091a1e607ae53d3fee1cdd84",
+            "prediction_id": "3517fa6d136764e9a793069f",
+            "players": "Yuki Naito — Astra Sharma",
+            "pick": "Yuki Naito",
+            "odds": 3.07,
+            "lock_id": "LOCK_e3dd409ee9e528203737",
+            "start_utc": "2026-12-18T03:00:00Z",
+            "settled_utc": null,
+            "profit_1u": null,
+            "status": "PENDING"
+          },
+          {
+            "match_id": "22d7b9c15f38d9beea599c13",
+            "prediction_id": "6b4e48e3bac5d1d848c0443e",
+            "players": "Jia Jing Lu — Vivian Yang",
+            "pick": "Vivian Yang",
+            "odds": 2.57,
+            "lock_id": "LOCK_23b767ccfa1aa3bc2c68",
+            "start_utc": "2026-12-17T22:30:00Z",
+            "settled_utc": null,
+            "profit_1u": null,
+            "status": "PENDING"
+          }
+        ],
+        "dependency": "different matches; shared model/data-source risk"
+      },
       {
         "package_id": "PKG_272f1b17fd4d90c33bd13b16",
         "variant": "TOP2",
@@ -25652,16 +25619,16 @@
       "NO_BET": {
         "metrics": {
           "n": 203,
-          "wins": 116,
+          "wins": 117,
           "losses": 47,
           "voids": 0,
-          "pending": 11,
+          "pending": 9,
           "review_required": 12,
-          "unverifiable": 17,
-          "wr": 0.7116564417177914,
-          "profit": 6.453000000000001,
-          "roi": 0.03958895705521473,
-          "pf": 1.1372978723404252,
+          "unverifiable": 18,
+          "wr": 0.7134146341463414,
+          "profit": 6.598000000000001,
+          "roi": 0.04023170731707318,
+          "pf": 1.140382978723404,
           "max_dd": 6.533000000000001,
           "avg_odds": 1.5027650273224051,
           "avg_ev": -0.13102825846648783,
@@ -26318,6 +26285,10 @@
             {
               "at": "2026-12-16T11:01:07.440554Z",
               "equity": 6.453
+            },
+            {
+              "at": "2026-12-17T23:00:54.422319Z",
+              "equity": 6.598
             }
           ]
         },
@@ -30278,8 +30249,8 @@
             "ev": null,
             "selection_group": "NO_BET",
             "selection_reason": "real pre-match odds unavailable",
-            "status": "PENDING",
-            "settled_utc": null,
+            "status": "UNVERIFIABLE",
+            "settled_utc": "2026-12-17T23:00:54.422319Z",
             "profit_1u": null
           },
           {
@@ -30298,9 +30269,9 @@
             "ev": -0.3293102307499346,
             "selection_group": "NO_BET",
             "selection_reason": "EV/quality/confidence threshold not passed",
-            "status": "PENDING",
-            "settled_utc": null,
-            "profit_1u": null
+            "status": "WIN",
+            "settled_utc": "2026-12-17T23:00:54.422319Z",
+            "profit_1u": 0.14500000000000002
           },
           {
             "prediction_id": "90750f324efa36dacfdcdecb",
@@ -30387,16 +30358,16 @@
       "ALL_PICKS": {
         "metrics": {
           "n": 312,
-          "wins": 153,
+          "wins": 154,
           "losses": 109,
           "voids": 0,
-          "pending": 16,
+          "pending": 14,
           "review_required": 17,
-          "unverifiable": 17,
-          "wr": 0.583969465648855,
-          "profit": -7.264999999999994,
-          "roi": -0.027729007633587766,
-          "pf": 0.933348623853211,
+          "unverifiable": 18,
+          "wr": 0.5855513307984791,
+          "profit": -7.119999999999994,
+          "roi": -0.027072243346007583,
+          "pf": 0.9346788990825687,
           "max_dd": 16.101,
           "avg_odds": 2.0742089041095877,
           "avg_ev": 0.19512708007678894,
@@ -31449,6 +31420,10 @@
             {
               "at": "2026-12-16T11:01:07.440554Z",
               "equity": -7.265
+            },
+            {
+              "at": "2026-12-17T23:00:54.422319Z",
+              "equity": -7.12
             }
           ]
         },
@@ -37549,8 +37524,8 @@
             "ev": null,
             "selection_group": "NO_BET",
             "selection_reason": "real pre-match odds unavailable",
-            "status": "PENDING",
-            "settled_utc": null,
+            "status": "UNVERIFIABLE",
+            "settled_utc": "2026-12-17T23:00:54.422319Z",
             "profit_1u": null
           },
           {
@@ -37569,9 +37544,9 @@
             "ev": -0.3293102307499346,
             "selection_group": "NO_BET",
             "selection_reason": "EV/quality/confidence threshold not passed",
-            "status": "PENDING",
-            "settled_utc": null,
-            "profit_1u": null
+            "status": "WIN",
+            "settled_utc": "2026-12-17T23:00:54.422319Z",
+            "profit_1u": 0.14500000000000002
           },
           {
             "prediction_id": "6b4e48e3bac5d1d848c0443e",
@@ -38739,16 +38714,16 @@
           {
             "label": "1.00-1.49",
             "n": 100,
-            "wins": 71,
+            "wins": 72,
             "losses": 18,
             "voids": 0,
-            "pending": 5,
+            "pending": 4,
             "review_required": 6,
             "unverifiable": 0,
-            "wr": 0.797752808988764,
-            "profit": 1.4429999999999992,
-            "roi": 0.016213483146067405,
-            "pf": 1.080166666666667,
+            "wr": 0.8,
+            "profit": 1.5879999999999992,
+            "roi": 0.017644444444444435,
+            "pf": 1.0882222222222224,
             "max_dd": 4.019,
             "avg_odds": 1.2778799999999997,
             "avg_ev": -0.22858931245383102,
@@ -39109,6 +39084,10 @@
               {
                 "at": "2026-12-16T11:01:07.440554Z",
                 "equity": 1.443
+              },
+              {
+                "at": "2026-12-17T23:00:54.422319Z",
+                "equity": 1.588
               }
             ]
           },
@@ -39511,16 +39490,16 @@
           {
             "label": "<0%",
             "n": 150,
-            "wins": 100,
+            "wins": 101,
             "losses": 33,
             "voids": 0,
-            "pending": 7,
+            "pending": 6,
             "review_required": 10,
             "unverifiable": 0,
-            "wr": 0.7518796992481203,
-            "profit": 7.071,
-            "roi": 0.05316541353383458,
-            "pf": 1.2142727272727267,
+            "wr": 0.753731343283582,
+            "profit": 7.215999999999999,
+            "roi": 0.05385074626865671,
+            "pf": 1.2186666666666663,
             "max_dd": 4.051000000000001,
             "avg_odds": 1.4117600000000015,
             "avg_ev": -0.18619618884545686,
@@ -40057,6 +40036,10 @@
               {
                 "at": "2026-12-16T11:01:07.440554Z",
                 "equity": 7.071
+              },
+              {
+                "at": "2026-12-17T23:00:54.422319Z",
+                "equity": 7.216
               }
             ]
           },
@@ -40287,16 +40270,16 @@
           {
             "label": "1.00-1.49",
             "n": 105,
-            "wins": 76,
+            "wins": 77,
             "losses": 18,
             "voids": 0,
-            "pending": 5,
+            "pending": 4,
             "review_required": 6,
             "unverifiable": 0,
-            "wr": 0.8085106382978723,
-            "profit": 3.336000000000001,
-            "roi": 0.03548936170212767,
-            "pf": 1.1853333333333336,
+            "wr": 0.8105263157894737,
+            "profit": 3.481000000000001,
+            "roi": 0.036642105263157906,
+            "pf": 1.1933888888888893,
             "max_dd": 4.019,
             "avg_odds": 1.2826761904761905,
             "avg_ev": -0.2097879744973908,
@@ -40677,6 +40660,10 @@
               {
                 "at": "2026-12-16T11:01:07.440554Z",
                 "equity": 3.336
+              },
+              {
+                "at": "2026-12-17T23:00:54.422319Z",
+                "equity": 3.481
               }
             ]
           },
@@ -41457,16 +41444,16 @@
           {
             "label": "<0%",
             "n": 150,
-            "wins": 100,
+            "wins": 101,
             "losses": 33,
             "voids": 0,
-            "pending": 7,
+            "pending": 6,
             "review_required": 10,
             "unverifiable": 0,
-            "wr": 0.7518796992481203,
-            "profit": 7.071,
-            "roi": 0.05316541353383458,
-            "pf": 1.2142727272727267,
+            "wr": 0.753731343283582,
+            "profit": 7.215999999999999,
+            "roi": 0.05385074626865671,
+            "pf": 1.2186666666666663,
             "max_dd": 4.051000000000001,
             "avg_odds": 1.4117600000000015,
             "avg_ev": -0.18619618884545686,
@@ -42003,6 +41990,10 @@
               {
                 "at": "2026-12-16T11:01:07.440554Z",
                 "equity": 7.071
+              },
+              {
+                "at": "2026-12-17T23:00:54.422319Z",
+                "equity": 7.216
               }
             ]
           },
@@ -42626,7 +42617,7 @@
       }
     },
     "calibration": {
-      "n": 262,
+      "n": 263,
       "bins": [
         {
           "bin": "0-10%",
@@ -42660,9 +42651,9 @@
         },
         {
           "bin": "50-60%",
-          "n": 194,
-          "predicted": 0.5472756089035975,
-          "actual": 0.5360824742268041
+          "n": 195,
+          "predicted": 0.5474729404322302,
+          "actual": 0.5384615384615384
         },
         {
           "bin": "60-70%",
@@ -42689,8 +42680,8 @@
           "actual": 1.0
         }
       ],
-      "brier": 0.2334503727712966,
-      "log_loss": 0.6561696657724222
+      "brier": 0.23321519533533708,
+      "log_loss": 0.6557083865369308
     }
   },
   "source": {
