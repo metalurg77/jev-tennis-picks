@@ -1,73 +1,41 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-18T15:01:16.491018Z",
-  "generated_warsaw": "2026-12-18T16:01:16.491018+01:00",
+  "generated_utc": "2026-12-18T19:00:37.568517Z",
+  "generated_warsaw": "2026-12-18T20:00:37.568517+01:00",
   "last_results_sync_utc": "2026-12-18T15:01:09.845912Z",
   "status": "LIVE",
   "singles": [
     {
-      "match_id": "5a2bba04b1d7a122872d2e35",
-      "tour": "ATP",
-      "surface": "CLAY",
-      "start_utc": "2026-12-18T16:00:00Z",
-      "tournament": "La Paz 2 Challenger",
-      "player1": "Juan Alejandro Hernandez Serrano",
-      "player2": "Alan Magadan",
-      "prediction_id": "04467e57a7175921788aa61e",
-      "p1": 0.55639562008704,
-      "p2": 0.44360437991296,
-      "ev": 0.26858201379845115,
+      "match_id": "24a384263ea2477a90852e5f",
+      "tour": "WTA",
+      "surface": "HARD",
+      "start_utc": "2026-12-19T15:30:00Z",
+      "tournament": "Open BLS de Limoges - Limoges",
+      "player1": "Ekaterina Alexandrova",
+      "player2": "Shuai Zhang",
+      "prediction_id": "82e14b83cfcf107a973b96a3",
+      "p1": 0.7553435826281059,
+      "p2": 0.24465641737189414,
+      "ev": 0.06503445150562914,
       "decision": "PICK",
-      "model_confidence": 0.7701288145082007,
-      "data_quality": 0.9642857142857143,
+      "model_confidence": 0.7020449926773383,
+      "data_quality": 1.0,
       "decision_reason": "positive EV and quality thresholds passed",
-      "p1_odds": 2.28,
-      "p2_odds": 1.666,
+      "p1_odds": 1.41,
+      "p2_odds": 2.64,
       "bookmaker": "Marathonbet",
-      "odds_fetched_utc": "2026-12-18T07:00:17.466652Z",
+      "odds_fetched_utc": "2026-12-18T19:00:07.269348Z",
       "odds_source_updated_utc": null,
-      "lock_id": "LOCK_6931b63bf70e84c510da",
-      "locked_utc": "2026-12-18T07:00:22.033408Z",
+      "lock_id": "LOCK_ee060dc57d2bbd305822",
+      "locked_utc": "2026-12-18T19:00:18.811706Z",
       "settlement_status": null,
       "settled_utc": null,
       "profit_1u": null,
       "settlement_reason": null,
       "pick_side": "1",
-      "pick_name": "Juan Alejandro Hernandez Serrano",
-      "pick_probability": 0.55639562008704,
-      "pick_odds": 2.28
-    },
-    {
-      "match_id": "7de3b775ffd51c7c65f1f7a5",
-      "tour": "ATP",
-      "surface": "CLAY",
-      "start_utc": "2026-12-18T16:00:00Z",
-      "tournament": "Blumenau Challenger",
-      "player1": "Alvaro Guillen Meza",
-      "player2": "Santiago Fa Rodriguez Taverna",
-      "prediction_id": "ec9303c611217b118362370d",
-      "p1": 0.46493449491886263,
-      "p2": 0.5350655050811374,
-      "ev": 0.16644280107687948,
-      "decision": "PICK",
-      "model_confidence": 0.816423101560966,
-      "data_quality": 0.9642857142857143,
-      "decision_reason": "positive EV and quality thresholds passed",
-      "p1_odds": 1.74,
-      "p2_odds": 2.18,
-      "bookmaker": "Marathonbet",
-      "odds_fetched_utc": "2026-12-18T07:00:17.466652Z",
-      "odds_source_updated_utc": null,
-      "lock_id": "LOCK_83f397370079599943bc",
-      "locked_utc": "2026-12-18T07:00:22.033408Z",
-      "settlement_status": null,
-      "settled_utc": null,
-      "profit_1u": null,
-      "settlement_reason": null,
-      "pick_side": "2",
-      "pick_name": "Santiago Fa Rodriguez Taverna",
-      "pick_probability": 0.5350655050811374,
-      "pick_odds": 2.18
+      "pick_name": "Ekaterina Alexandrova",
+      "pick_probability": 0.7553435826281059,
+      "pick_odds": 1.41
     }
   ],
   "no_bet": [
@@ -10742,6 +10710,38 @@
       "pick_name": "Santiago Fa Rodriguez Taverna",
       "pick_probability": 0.5350655050811374,
       "pick_odds": 2.18
+    },
+    {
+      "match_id": "24a384263ea2477a90852e5f",
+      "tour": "WTA",
+      "surface": "HARD",
+      "start_utc": "2026-12-19T15:30:00Z",
+      "tournament": "Open BLS de Limoges - Limoges",
+      "player1": "Ekaterina Alexandrova",
+      "player2": "Shuai Zhang",
+      "prediction_id": "82e14b83cfcf107a973b96a3",
+      "p1": 0.7553435826281059,
+      "p2": 0.24465641737189414,
+      "ev": 0.06503445150562914,
+      "decision": "PICK",
+      "model_confidence": 0.7020449926773383,
+      "data_quality": 1.0,
+      "decision_reason": "positive EV and quality thresholds passed",
+      "p1_odds": 1.41,
+      "p2_odds": 2.64,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-18T19:00:07.269348Z",
+      "odds_source_updated_utc": null,
+      "lock_id": "LOCK_ee060dc57d2bbd305822",
+      "locked_utc": "2026-12-18T19:00:18.811706Z",
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "1",
+      "pick_name": "Ekaterina Alexandrova",
+      "pick_probability": 0.7553435826281059,
+      "pick_odds": 1.41
     }
   ],
   "results": [
@@ -16734,6 +16734,41 @@
   "views": {
     "active_singles": [
       {
+        "match_id": "24a384263ea2477a90852e5f",
+        "tour": "WTA",
+        "surface": "HARD",
+        "start_utc": "2026-12-19T15:30:00Z",
+        "tournament": "Open BLS de Limoges - Limoges",
+        "player1": "Ekaterina Alexandrova",
+        "player2": "Shuai Zhang",
+        "prediction_id": "82e14b83cfcf107a973b96a3",
+        "p1": 0.7553435826281059,
+        "p2": 0.24465641737189414,
+        "ev": 0.06503445150562914,
+        "decision": "PICK",
+        "model_confidence": 0.7020449926773383,
+        "data_quality": 1.0,
+        "decision_reason": "positive EV and quality thresholds passed",
+        "p1_odds": 1.41,
+        "p2_odds": 2.64,
+        "bookmaker": "Marathonbet",
+        "odds_fetched_utc": "2026-12-18T19:00:07.269348Z",
+        "odds_source_updated_utc": null,
+        "lock_id": "LOCK_ee060dc57d2bbd305822",
+        "locked_utc": "2026-12-18T19:00:18.811706Z",
+        "settlement_status": null,
+        "settled_utc": null,
+        "profit_1u": null,
+        "settlement_reason": null,
+        "pick_side": "1",
+        "pick_name": "Ekaterina Alexandrova",
+        "pick_probability": 0.7553435826281059,
+        "pick_odds": 1.41
+      }
+    ],
+    "active_packages": [],
+    "awaiting_singles": [
+      {
         "match_id": "5a2bba04b1d7a122872d2e35",
         "tour": "ATP",
         "surface": "CLAY",
@@ -16796,48 +16831,7 @@
         "pick_name": "Santiago Fa Rodriguez Taverna",
         "pick_probability": 0.5350655050811374,
         "pick_odds": 2.18
-      }
-    ],
-    "active_packages": [
-      {
-        "package_id": "PKG_b19dfb9a11935220c117b9fd",
-        "variant": "TOP2",
-        "created_utc": "2026-12-18T07:00:22.033408Z",
-        "combined_odds": 4.9704,
-        "status": "PENDING",
-        "settled_utc": null,
-        "profit_1u": null,
-        "reason": null,
-        "legs": [
-          {
-            "match_id": "5a2bba04b1d7a122872d2e35",
-            "prediction_id": "04467e57a7175921788aa61e",
-            "players": "Juan Alejandro Hernandez Serrano — Alan Magadan",
-            "pick": "Juan Alejandro Hernandez Serrano",
-            "odds": 2.28,
-            "lock_id": "LOCK_6931b63bf70e84c510da",
-            "start_utc": "2026-12-18T16:00:00Z",
-            "settled_utc": null,
-            "profit_1u": null,
-            "status": "PENDING"
-          },
-          {
-            "match_id": "7de3b775ffd51c7c65f1f7a5",
-            "prediction_id": "ec9303c611217b118362370d",
-            "players": "Alvaro Guillen Meza — Santiago Fa Rodriguez Taverna",
-            "pick": "Santiago Fa Rodriguez Taverna",
-            "odds": 2.18,
-            "lock_id": "LOCK_83f397370079599943bc",
-            "start_utc": "2026-12-18T16:00:00Z",
-            "settled_utc": null,
-            "profit_1u": null,
-            "status": "PENDING"
-          }
-        ],
-        "dependency": "different matches; shared model/data-source risk"
-      }
-    ],
-    "awaiting_singles": [
+      },
       {
         "match_id": "acbd91eefef9fe54b5e9c921",
         "tour": "ATP",
@@ -17128,6 +17122,43 @@
       }
     ],
     "awaiting_packages": [
+      {
+        "package_id": "PKG_b19dfb9a11935220c117b9fd",
+        "variant": "TOP2",
+        "created_utc": "2026-12-18T07:00:22.033408Z",
+        "combined_odds": 4.9704,
+        "status": "PENDING",
+        "settled_utc": null,
+        "profit_1u": null,
+        "reason": null,
+        "legs": [
+          {
+            "match_id": "5a2bba04b1d7a122872d2e35",
+            "prediction_id": "04467e57a7175921788aa61e",
+            "players": "Juan Alejandro Hernandez Serrano — Alan Magadan",
+            "pick": "Juan Alejandro Hernandez Serrano",
+            "odds": 2.28,
+            "lock_id": "LOCK_6931b63bf70e84c510da",
+            "start_utc": "2026-12-18T16:00:00Z",
+            "settled_utc": null,
+            "profit_1u": null,
+            "status": "PENDING"
+          },
+          {
+            "match_id": "7de3b775ffd51c7c65f1f7a5",
+            "prediction_id": "ec9303c611217b118362370d",
+            "players": "Alvaro Guillen Meza — Santiago Fa Rodriguez Taverna",
+            "pick": "Santiago Fa Rodriguez Taverna",
+            "odds": 2.18,
+            "lock_id": "LOCK_83f397370079599943bc",
+            "start_utc": "2026-12-18T16:00:00Z",
+            "settled_utc": null,
+            "profit_1u": null,
+            "status": "PENDING"
+          }
+        ],
+        "dependency": "different matches; shared model/data-source risk"
+      },
       {
         "package_id": "PKG_272f1b17fd4d90c33bd13b16",
         "variant": "TOP2",
@@ -22940,7 +22971,7 @@
   },
   "status_counts": {
     "SINGLE": {
-      "pending": 5,
+      "pending": 6,
       "review_required": 6
     },
     "TOP2": {
@@ -23604,11 +23635,11 @@
     "groups": {
       "LOCK": {
         "metrics": {
-          "n": 111,
+          "n": 112,
           "wins": 38,
           "losses": 64,
           "voids": 0,
-          "pending": 4,
+          "pending": 5,
           "review_required": 5,
           "unverifiable": 0,
           "wr": 0.37254901960784315,
@@ -23616,9 +23647,9 @@
           "roi": -0.13380392156862742,
           "pf": 0.78675,
           "max_dd": 16.278,
-          "avg_odds": 3.0191261261261277,
-          "avg_ev": 0.7332459774474321,
-          "avg_probability": 0.576500549248807,
+          "avg_odds": 3.0047589285714302,
+          "avg_ev": 0.727279803108666,
+          "avg_probability": 0.5780973620468365,
           "equity": [
             {
               "at": "2026-11-13T07:07:30.850702Z",
@@ -26245,6 +26276,26 @@
             "model_probability": 0.5350655050811374,
             "offered_odds": 2.18,
             "ev": 0.16644280107687948,
+            "selection_group": "LOCK",
+            "selection_reason": "positive EV and quality thresholds passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
+          },
+          {
+            "prediction_id": "82e14b83cfcf107a973b96a3",
+            "match_id": "24a384263ea2477a90852e5f",
+            "tour": "WTA",
+            "player1_name": "Ekaterina Alexandrova",
+            "player2_name": "Shuai Zhang",
+            "start_utc": "2026-12-19T15:30:00Z",
+            "predicted_utc": "2026-12-18T19:00:18.811706Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Ekaterina Alexandrova",
+            "model_probability": 0.7553435826281059,
+            "offered_odds": 1.41,
+            "ev": 0.06503445150562914,
             "selection_group": "LOCK",
             "selection_reason": "positive EV and quality thresholds passed",
             "status": "PENDING",
@@ -31138,11 +31189,11 @@
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 321,
+          "n": 322,
           "wins": 156,
           "losses": 111,
           "voids": 0,
-          "pending": 18,
+          "pending": 19,
           "review_required": 17,
           "unverifiable": 19,
           "wr": 0.5842696629213483,
@@ -31150,9 +31201,9 @@
           "roi": -0.024756554307116083,
           "pf": 0.9404504504504503,
           "max_dd": 16.101,
-          "avg_odds": 2.0596433333333315,
-          "avg_ev": 0.1876133405142733,
-          "avg_probability": 0.5805438681245827,
+          "avg_odds": 2.0574850498338852,
+          "avg_ev": 0.18720610168035756,
+          "avg_probability": 0.5810867243808049,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -38644,6 +38695,26 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "82e14b83cfcf107a973b96a3",
+            "match_id": "24a384263ea2477a90852e5f",
+            "tour": "WTA",
+            "player1_name": "Ekaterina Alexandrova",
+            "player2_name": "Shuai Zhang",
+            "start_utc": "2026-12-19T15:30:00Z",
+            "predicted_utc": "2026-12-18T19:00:18.811706Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Ekaterina Alexandrova",
+            "model_probability": 0.7553435826281059,
+            "offered_odds": 1.41,
+            "ev": 0.06503445150562914,
+            "selection_group": "LOCK",
+            "selection_reason": "positive EV and quality thresholds passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -38653,11 +38724,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 5,
+            "n": 6,
             "wins": 5,
             "losses": 0,
             "voids": 0,
-            "pending": 0,
+            "pending": 1,
             "review_required": 0,
             "unverifiable": 0,
             "wr": 1.0,
@@ -38665,9 +38736,9 @@
             "roi": 0.3786,
             "pf": "INF",
             "max_dd": 0.0,
-            "avg_odds": 1.3786,
-            "avg_ev": 0.16623878463141306,
-            "avg_probability": 0.848992157148784,
+            "avg_odds": 1.3838333333333332,
+            "avg_ev": 0.14937139577711575,
+            "avg_probability": 0.8333840613953375,
             "equity": [
               {
                 "at": "2026-11-15T23:00:07.910729Z",
@@ -39242,11 +39313,11 @@
           },
           {
             "label": "5-10%",
-            "n": 4,
+            "n": 5,
             "wins": 2,
             "losses": 2,
             "voids": 0,
-            "pending": 0,
+            "pending": 1,
             "review_required": 0,
             "unverifiable": 0,
             "wr": 0.5,
@@ -39254,9 +39325,9 @@
             "roi": -0.17374999999999996,
             "pf": 0.6525000000000001,
             "max_dd": 2.0,
-            "avg_odds": 1.86125,
-            "avg_ev": 0.08335566693732072,
-            "avg_probability": 0.5940348821163208,
+            "avg_odds": 1.7710000000000001,
+            "avg_ev": 0.0796914238509824,
+            "avg_probability": 0.6262966222186778,
             "equity": [
               {
                 "at": "2026-11-15T23:00:07.910729Z",
@@ -41278,11 +41349,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 110,
+            "n": 111,
             "wins": 78,
             "losses": 18,
             "voids": 0,
-            "pending": 8,
+            "pending": 9,
             "review_required": 6,
             "unverifiable": 0,
             "wr": 0.8125,
@@ -41290,9 +41361,9 @@
             "roi": 0.04084375000000001,
             "pf": 1.2178333333333338,
             "max_dd": 4.019,
-            "avg_odds": 1.2807909090909093,
-            "avg_ev": -0.21039019845728885,
-            "avg_probability": 0.618234925213518,
+            "avg_odds": 1.2819549549549552,
+            "avg_ev": -0.20790889530446977,
+            "avg_probability": 0.619470138343379,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -43112,11 +43183,11 @@
           },
           {
             "label": "5-10%",
-            "n": 11,
+            "n": 12,
             "wins": 5,
             "losses": 6,
             "voids": 0,
-            "pending": 0,
+            "pending": 1,
             "review_required": 0,
             "unverifiable": 0,
             "wr": 0.45454545454545453,
@@ -43124,9 +43195,9 @@
             "roi": -0.18227272727272725,
             "pf": 0.6658333333333334,
             "max_dd": 4.0,
-            "avg_odds": 1.8904545454545454,
-            "avg_ev": 0.07692966630249744,
-            "avg_probability": 0.577108681331011,
+            "avg_odds": 1.8504166666666666,
+            "avg_ev": 0.07593839840275841,
+            "avg_probability": 0.5919615897724355,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
