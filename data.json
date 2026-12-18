@@ -1,43 +1,10 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-17T23:01:01.851164Z",
-  "generated_warsaw": "2026-12-18T00:01:01.851164+01:00",
-  "last_results_sync_utc": "2026-12-17T23:00:54.422319Z",
+  "generated_utc": "2026-12-18T03:00:14.823657Z",
+  "generated_warsaw": "2026-12-18T04:00:14.823657+01:00",
+  "last_results_sync_utc": "2026-12-18T03:00:09.432609Z",
   "status": "LIVE",
-  "singles": [
-    {
-      "match_id": "091a1e607ae53d3fee1cdd84",
-      "tour": "WTA",
-      "surface": "HARD",
-      "start_utc": "2026-12-18T03:00:00Z",
-      "tournament": "W50 Tauranga",
-      "player1": "Yuki Naito",
-      "player2": "Astra Sharma",
-      "prediction_id": "3517fa6d136764e9a793069f",
-      "p1": 0.5002719846312192,
-      "p2": 0.49972801536878075,
-      "ev": 0.535834992817843,
-      "decision": "PICK",
-      "model_confidence": 0.7088979551203858,
-      "data_quality": 0.9642857142857143,
-      "decision_reason": "positive EV and quality thresholds passed",
-      "p1_odds": 3.07,
-      "p2_odds": 1.35,
-      "bookmaker": "Marathonbet",
-      "odds_fetched_utc": "2026-12-17T19:00:10.887498Z",
-      "odds_source_updated_utc": null,
-      "lock_id": "LOCK_e3dd409ee9e528203737",
-      "locked_utc": "2026-12-17T19:00:18.948322Z",
-      "settlement_status": null,
-      "settled_utc": null,
-      "profit_1u": null,
-      "settlement_reason": null,
-      "pick_side": "1",
-      "pick_name": "Yuki Naito",
-      "pick_probability": 0.5002719846312192,
-      "pick_odds": 3.07
-    }
-  ],
+  "singles": [],
   "no_bet": [
     {
       "match_id": "8eb360c225247707b1a5e42d",
@@ -16265,7 +16232,9 @@
     }
   ],
   "views": {
-    "active_singles": [
+    "active_singles": [],
+    "active_packages": [],
+    "awaiting_singles": [
       {
         "match_id": "091a1e607ae53d3fee1cdd84",
         "tour": "WTA",
@@ -16297,10 +16266,7 @@
         "pick_name": "Yuki Naito",
         "pick_probability": 0.5002719846312192,
         "pick_odds": 3.07
-      }
-    ],
-    "active_packages": [],
-    "awaiting_singles": [
+      },
       {
         "match_id": "22d7b9c15f38d9beea599c13",
         "tour": "WTA",
