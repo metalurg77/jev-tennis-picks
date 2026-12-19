@@ -1,7 +1,7 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-19T07:01:14.189864Z",
-  "generated_warsaw": "2026-12-19T08:01:14.189864+01:00",
+  "generated_utc": "2026-12-19T11:00:36.990379Z",
+  "generated_warsaw": "2026-12-19T12:00:36.990379+01:00",
   "last_results_sync_utc": "2026-12-19T07:01:08.314145Z",
   "status": "LIVE",
   "singles": [
@@ -6868,6 +6868,40 @@
       "pick_name": "Oriol Roca Batalla",
       "pick_probability": 0.5776184375630509,
       "pick_odds": 1.431,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
+    },
+    {
+      "match_id": "3d7589a737dead7142163e52",
+      "tour": "WTA",
+      "surface": "HARD",
+      "start_utc": "2026-12-19T22:00:00Z",
+      "tournament": "W50 Tauranga",
+      "player1": "Yuki Naito",
+      "player2": "Aoi Ito",
+      "prediction_id": "4db75428cf06f642a33c83a6",
+      "p1": 0.41745941150228716,
+      "p2": 0.5825405884977128,
+      "ev": -0.17279236433324785,
+      "decision": "NO_BET",
+      "model_confidence": 0.7801845235431307,
+      "data_quality": 1.0,
+      "decision_reason": "EV/quality/confidence threshold not passed",
+      "p1_odds": 2.7,
+      "p2_odds": 1.42,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-19T11:00:06.799795Z",
+      "odds_source_updated_utc": null,
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "2",
+      "pick_name": "Aoi Ito",
+      "pick_probability": 0.5825405884977128,
+      "pick_odds": 1.42,
       "virtual_status": "PENDING",
       "virtual_profit_1u": null
     }
@@ -26540,11 +26574,11 @@
       },
       "NO_BET": {
         "metrics": {
-          "n": 211,
+          "n": 212,
           "wins": 124,
           "losses": 48,
           "voids": 0,
-          "pending": 6,
+          "pending": 7,
           "review_required": 13,
           "unverifiable": 20,
           "wr": 0.7209302325581395,
@@ -26552,9 +26586,9 @@
           "roi": 0.04573255813953489,
           "pf": 1.1638749999999998,
           "max_dd": 6.533000000000001,
-          "avg_odds": 1.495794736842106,
-          "avg_ev": -0.13305120714858035,
-          "avg_probability": 0.5826570575305052,
+          "avg_odds": 1.495397905759163,
+          "avg_ev": -0.13325927603436394,
+          "avg_probability": 0.5826565081482751,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -31466,16 +31500,36 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "4db75428cf06f642a33c83a6",
+            "match_id": "3d7589a737dead7142163e52",
+            "tour": "WTA",
+            "player1_name": "Yuki Naito",
+            "player2_name": "Aoi Ito",
+            "start_utc": "2026-12-19T22:00:00Z",
+            "predicted_utc": "2026-12-19T11:00:08.969275Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Aoi Ito",
+            "model_probability": 0.5825405884977128,
+            "offered_odds": 1.42,
+            "ev": -0.17279236433324785,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 324,
+          "n": 325,
           "wins": 163,
           "losses": 113,
           "voids": 0,
-          "pending": 10,
+          "pending": 11,
           "review_required": 18,
           "unverifiable": 20,
           "wr": 0.5905797101449275,
@@ -31483,9 +31537,9 @@
           "roi": -0.019934782608695634,
           "pf": 0.9513097345132742,
           "max_dd": 16.101,
-          "avg_odds": 2.058924092409239,
-          "avg_ev": 0.18740526892704998,
-          "avg_probability": 0.5808734213774971,
+          "avg_odds": 2.056822368421051,
+          "avg_ev": 0.18622040829132533,
+          "avg_probability": 0.5808785511224824,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -39073,6 +39127,26 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "4db75428cf06f642a33c83a6",
+            "match_id": "3d7589a737dead7142163e52",
+            "tour": "WTA",
+            "player1_name": "Yuki Naito",
+            "player2_name": "Aoi Ito",
+            "start_utc": "2026-12-19T22:00:00Z",
+            "predicted_utc": "2026-12-19T11:00:08.969275Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Aoi Ito",
+            "model_probability": 0.5825405884977128,
+            "offered_odds": 1.42,
+            "ev": -0.17279236433324785,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -40159,11 +40233,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 106,
+            "n": 107,
             "wins": 78,
             "losses": 18,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 7,
             "unverifiable": 0,
             "wr": 0.8125,
@@ -40171,9 +40245,9 @@
             "roi": 0.03435416666666666,
             "pf": 1.1832222222222226,
             "max_dd": 4.019,
-            "avg_odds": 1.2775943396226412,
-            "avg_ev": -0.2278070166915671,
-            "avg_probability": 0.6069669757104351,
+            "avg_odds": 1.2789252336448595,
+            "avg_ev": -0.2272928610620501,
+            "avg_probability": 0.6067386917177928,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -40967,11 +41041,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 156,
+            "n": 157,
             "wins": 107,
             "losses": 34,
             "voids": 0,
-            "pending": 4,
+            "pending": 5,
             "review_required": 11,
             "unverifiable": 0,
             "wr": 0.7588652482269503,
@@ -40979,9 +41053,9 @@
             "roi": 0.05892907801418438,
             "pf": 1.2443823529411762,
             "max_dd": 4.051000000000001,
-            "avg_odds": 1.4088717948717964,
-            "avg_ev": -0.18739186351148718,
-            "avg_probability": 0.5809420671694315,
+            "avg_odds": 1.4089426751592369,
+            "avg_ev": -0.18729887307086146,
+            "avg_probability": 0.5809522488339429,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -41779,11 +41853,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 112,
+            "n": 113,
             "wins": 83,
             "losses": 18,
             "voids": 0,
-            "pending": 4,
+            "pending": 5,
             "review_required": 7,
             "unverifiable": 0,
             "wr": 0.8217821782178217,
@@ -41791,9 +41865,9 @@
             "roi": 0.0513960396039604,
             "pf": 1.2883888888888895,
             "max_dd": 4.019,
-            "avg_odds": 1.2832857142857146,
-            "avg_ev": -0.20760103030931626,
-            "avg_probability": 0.6190964624435547,
+            "avg_odds": 1.2844955752212392,
+            "avg_ev": -0.20729298901749263,
+            "avg_probability": 0.6187729591342994,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -43005,11 +43079,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 156,
+            "n": 157,
             "wins": 107,
             "losses": 34,
             "voids": 0,
-            "pending": 4,
+            "pending": 5,
             "review_required": 11,
             "unverifiable": 0,
             "wr": 0.7588652482269503,
@@ -43017,9 +43091,9 @@
             "roi": 0.05892907801418438,
             "pf": 1.2443823529411762,
             "max_dd": 4.051000000000001,
-            "avg_odds": 1.4088717948717964,
-            "avg_ev": -0.18739186351148718,
-            "avg_probability": 0.5809420671694315,
+            "avg_odds": 1.4089426751592369,
+            "avg_ev": -0.18729887307086146,
+            "avg_probability": 0.5809522488339429,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
