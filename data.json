@@ -1,8 +1,8 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-20T23:00:15.738962Z",
-  "generated_warsaw": "2026-12-21T00:00:15.738962+01:00",
-  "last_results_sync_utc": "2026-12-20T23:00:09.459040Z",
+  "generated_utc": "2026-12-21T15:01:19.855864Z",
+  "generated_warsaw": "2026-12-21T16:01:19.855864+01:00",
+  "last_results_sync_utc": "2026-12-21T15:01:06.256370Z",
   "status": "LIVE",
   "singles": [],
   "no_bet": [
@@ -6939,7 +6939,7 @@
       "pick_name": "Sevil Yuldasheva",
       "pick_probability": 0.5128310043654496,
       "pick_odds": null,
-      "virtual_status": "PENDING",
+      "virtual_status": "UNVERIFIABLE",
       "virtual_profit_1u": null
     }
   ],
@@ -27020,9 +27020,9 @@
           "wins": 127,
           "losses": 49,
           "voids": 0,
-          "pending": 6,
+          "pending": 5,
           "review_required": 13,
-          "unverifiable": 20,
+          "unverifiable": 21,
           "wr": 0.7215909090909091,
           "profit": 8.566,
           "roi": 0.04867045454545455,
@@ -32035,8 +32035,8 @@
             "ev": null,
             "selection_group": "NO_BET",
             "selection_reason": "real pre-match odds unavailable",
-            "status": "PENDING",
-            "settled_utc": null,
+            "status": "UNVERIFIABLE",
+            "settled_utc": "2026-12-21T15:01:06.256370Z",
             "profit_1u": null
           }
         ]
@@ -32047,9 +32047,9 @@
           "wins": 169,
           "losses": 115,
           "voids": 0,
-          "pending": 8,
+          "pending": 7,
           "review_required": 18,
-          "unverifiable": 20,
+          "unverifiable": 21,
           "wr": 0.5950704225352113,
           "profit": -4.283999999999994,
           "roi": -0.015084507042253498,
@@ -39794,8 +39794,8 @@
             "ev": null,
             "selection_group": "NO_BET",
             "selection_reason": "real pre-match odds unavailable",
-            "status": "PENDING",
-            "settled_utc": null,
+            "status": "UNVERIFIABLE",
+            "settled_utc": "2026-12-21T15:01:06.256370Z",
             "profit_1u": null
           }
         ]
