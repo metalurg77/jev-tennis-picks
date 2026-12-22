@@ -1,8 +1,8 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-22T07:00:26.946531Z",
-  "generated_warsaw": "2026-12-22T08:00:26.946531+01:00",
-  "last_results_sync_utc": "2026-12-22T03:00:07.177831Z",
+  "generated_utc": "2026-12-22T19:00:31.307201Z",
+  "generated_warsaw": "2026-12-22T20:00:31.307201+01:00",
+  "last_results_sync_utc": "2026-12-22T15:01:04.335144Z",
   "status": "LIVE",
   "singles": [],
   "no_bet": [
@@ -6973,6 +6973,40 @@
       "pick_name": "Robert Strombachs",
       "pick_probability": 0.6768559910850523,
       "pick_odds": null,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
+    },
+    {
+      "match_id": "5467579f75af0a90baf26c31",
+      "tour": "WTA",
+      "surface": "HARD",
+      "start_utc": "2026-12-23T04:05:00Z",
+      "tournament": "W35 Pune",
+      "player1": "Vaidehi Chaudhari",
+      "player2": "Hiroko Kuwata",
+      "prediction_id": "bf2fb8d8efaac25a506bfa07",
+      "p1": 0.5593560894863472,
+      "p2": 0.4406439105136528,
+      "ev": -0.30080488814206596,
+      "decision": "NO_BET",
+      "model_confidence": 0.574385722218118,
+      "data_quality": 0.8571428571428571,
+      "decision_reason": "EV/quality/confidence threshold not passed",
+      "p1_odds": 1.25,
+      "p2_odds": 3.34,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-22T19:00:07.312665Z",
+      "odds_source_updated_utc": "2026-12-22T17:05:46.368000Z",
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "1",
+      "pick_name": "Vaidehi Chaudhari",
+      "pick_probability": 0.5593560894863472,
+      "pick_odds": 1.25,
       "virtual_status": "PENDING",
       "virtual_profit_1u": null
     }
@@ -27050,11 +27084,11 @@
       },
       "NO_BET": {
         "metrics": {
-          "n": 216,
+          "n": 217,
           "wins": 127,
           "losses": 49,
           "voids": 0,
-          "pending": 6,
+          "pending": 7,
           "review_required": 13,
           "unverifiable": 21,
           "wr": 0.7215909090909091,
@@ -27062,9 +27096,9 @@
           "roi": 0.04867045454545455,
           "pf": 1.1748163265306122,
           "max_dd": 6.533000000000001,
-          "avg_odds": 1.4968393782383425,
-          "avg_ev": -0.13300946532640326,
-          "avg_probability": 0.5824456395525827,
+          "avg_odds": 1.4955670103092789,
+          "avg_ev": -0.13387439018627784,
+          "avg_probability": 0.5823392360960562,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -32092,16 +32126,36 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "bf2fb8d8efaac25a506bfa07",
+            "match_id": "5467579f75af0a90baf26c31",
+            "tour": "WTA",
+            "player1_name": "Vaidehi Chaudhari",
+            "player2_name": "Hiroko Kuwata",
+            "start_utc": "2026-12-23T04:05:00Z",
+            "predicted_utc": "2026-12-22T19:00:15.756424Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Vaidehi Chaudhari",
+            "model_probability": 0.5593560894863472,
+            "offered_odds": 1.25,
+            "ev": -0.30080488814206596,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 331,
+          "n": 332,
           "wins": 169,
           "losses": 115,
           "voids": 0,
-          "pending": 8,
+          "pending": 9,
           "review_required": 18,
           "unverifiable": 21,
           "wr": 0.5950704225352113,
@@ -32109,9 +32163,9 @@
           "roi": -0.015084507042253498,
           "pf": 0.9627478260869562,
           "max_dd": 16.101,
-          "avg_odds": 2.050814935064933,
-          "avg_ev": 0.18414403378653324,
-          "avg_probability": 0.5817913519936837,
+          "avg_odds": 2.048223300970872,
+          "avg_ev": 0.1825746197997093,
+          "avg_probability": 0.5817237759017941,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -39871,6 +39925,26 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "bf2fb8d8efaac25a506bfa07",
+            "match_id": "5467579f75af0a90baf26c31",
+            "tour": "WTA",
+            "player1_name": "Vaidehi Chaudhari",
+            "player2_name": "Hiroko Kuwata",
+            "start_utc": "2026-12-23T04:05:00Z",
+            "predicted_utc": "2026-12-22T19:00:15.756424Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Vaidehi Chaudhari",
+            "model_probability": 0.5593560894863472,
+            "offered_odds": 1.25,
+            "ev": -0.30080488814206596,
+            "selection_group": "NO_BET",
+            "selection_reason": "EV/quality/confidence threshold not passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -40989,11 +41063,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 108,
+            "n": 109,
             "wins": 80,
             "losses": 19,
             "voids": 0,
-            "pending": 2,
+            "pending": 3,
             "review_required": 7,
             "unverifiable": 0,
             "wr": 0.8080808080808081,
@@ -41001,9 +41075,9 @@
             "roi": 0.03189898989898989,
             "pf": 1.1662105263157898,
             "max_dd": 4.019,
-            "avg_odds": 1.2803148148148145,
-            "avg_ev": -0.2269199287759742,
-            "avg_probability": 0.6063885001526567,
+            "avg_odds": 1.2800366972477062,
+            "avg_ev": -0.2275977724398833,
+            "avg_probability": 0.6059570101465437,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -41813,11 +41887,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 159,
+            "n": 160,
             "wins": 110,
             "losses": 35,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 11,
             "unverifiable": 0,
             "wr": 0.7586206896551724,
@@ -41825,9 +41899,9 @@
             "roi": 0.06213103448275861,
             "pf": 1.2573999999999999,
             "max_dd": 4.051000000000001,
-            "avg_odds": 1.4117798742138379,
-            "avg_ev": -0.18631590036199724,
-            "avg_probability": 0.5805339275937238,
+            "avg_odds": 1.4107687500000012,
+            "avg_ev": -0.18703145653562267,
+            "avg_probability": 0.5804015661055526,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -42641,11 +42715,11 @@
         "odds": [
           {
             "label": "1.00-1.49",
-            "n": 115,
+            "n": 116,
             "wins": 87,
             "losses": 19,
             "voids": 0,
-            "pending": 2,
+            "pending": 3,
             "review_required": 7,
             "unverifiable": 0,
             "wr": 0.8207547169811321,
@@ -42653,9 +42727,9 @@
             "roi": 0.05611320754716982,
             "pf": 1.313052631578948,
             "max_dd": 4.019,
-            "avg_odds": 1.2875130434782611,
-            "avg_ev": -0.20323953894721317,
-            "avg_probability": 0.620201731648187,
+            "avg_odds": 1.287189655172414,
+            "avg_ev": -0.20408061954372053,
+            "avg_probability": 0.6196772002502402,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -43899,11 +43973,11 @@
         "ev": [
           {
             "label": "<0%",
-            "n": 159,
+            "n": 160,
             "wins": 110,
             "losses": 35,
             "voids": 0,
-            "pending": 3,
+            "pending": 4,
             "review_required": 11,
             "unverifiable": 0,
             "wr": 0.7586206896551724,
@@ -43911,9 +43985,9 @@
             "roi": 0.06213103448275861,
             "pf": 1.2573999999999999,
             "max_dd": 4.051000000000001,
-            "avg_odds": 1.4117798742138379,
-            "avg_ev": -0.18631590036199724,
-            "avg_probability": 0.5805339275937238,
+            "avg_odds": 1.4107687500000012,
+            "avg_ev": -0.18703145653562267,
+            "avg_probability": 0.5804015661055526,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
