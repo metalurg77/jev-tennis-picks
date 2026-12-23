@@ -1,7 +1,7 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-23T11:01:19.010531Z",
-  "generated_warsaw": "2026-12-23T12:01:19.010531+01:00",
+  "generated_utc": "2026-12-23T15:00:55.338994Z",
+  "generated_warsaw": "2026-12-23T16:00:55.338994+01:00",
   "last_results_sync_utc": "2026-12-23T11:01:13.499304Z",
   "status": "LIVE",
   "singles": [],
@@ -7009,6 +7009,40 @@
       "pick_odds": 1.25,
       "virtual_status": "WIN",
       "virtual_profit_1u": 0.25
+    },
+    {
+      "match_id": "ac474bce40887c114d027de7",
+      "tour": "WTA",
+      "surface": "HARD",
+      "start_utc": "2026-12-24T05:00:00Z",
+      "tournament": "W35 Pune",
+      "player1": "Shrivalli Rashmikaa Bhamidipaty",
+      "player2": "Dalila Jakupovic",
+      "prediction_id": "cb7054b938f895b816f84a7a",
+      "p1": 0.5777935756128301,
+      "p2": 0.42220642438716993,
+      "ev": null,
+      "decision": "NO_BET",
+      "model_confidence": 0.6446639606692528,
+      "data_quality": 0.9642857142857143,
+      "decision_reason": "real pre-match odds unavailable",
+      "p1_odds": null,
+      "p2_odds": null,
+      "bookmaker": null,
+      "odds_fetched_utc": null,
+      "odds_source_updated_utc": null,
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "1",
+      "pick_name": "Shrivalli Rashmikaa Bhamidipaty",
+      "pick_probability": 0.5777935756128301,
+      "pick_odds": null,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
     }
   ],
   "locks": [
@@ -27084,11 +27118,11 @@
       },
       "NO_BET": {
         "metrics": {
-          "n": 217,
+          "n": 218,
           "wins": 128,
           "losses": 49,
           "voids": 0,
-          "pending": 6,
+          "pending": 7,
           "review_required": 13,
           "unverifiable": 21,
           "wr": 0.7231638418079096,
@@ -27098,7 +27132,7 @@
           "max_dd": 6.533000000000001,
           "avg_odds": 1.4955670103092789,
           "avg_ev": -0.13387439018627784,
-          "avg_probability": 0.5823392360960562,
+          "avg_probability": 0.5823183844424634,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -32150,16 +32184,36 @@
             "status": "WIN",
             "settled_utc": "2026-12-23T11:01:13.499304Z",
             "profit_1u": 0.25
+          },
+          {
+            "prediction_id": "cb7054b938f895b816f84a7a",
+            "match_id": "ac474bce40887c114d027de7",
+            "tour": "WTA",
+            "player1_name": "Shrivalli Rashmikaa Bhamidipaty",
+            "player2_name": "Dalila Jakupovic",
+            "start_utc": "2026-12-24T05:00:00Z",
+            "predicted_utc": "2026-12-23T15:00:15.408666Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Shrivalli Rashmikaa Bhamidipaty",
+            "model_probability": 0.5777935756128301,
+            "offered_odds": null,
+            "ev": null,
+            "selection_group": "NO_BET",
+            "selection_reason": "real pre-match odds unavailable",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 332,
+          "n": 333,
           "wins": 170,
           "losses": 115,
           "voids": 0,
-          "pending": 8,
+          "pending": 9,
           "review_required": 18,
           "unverifiable": 21,
           "wr": 0.5964912280701754,
@@ -32169,7 +32223,7 @@
           "max_dd": 16.101,
           "avg_odds": 2.048223300970872,
           "avg_ev": 0.1825746197997093,
-          "avg_probability": 0.5817237759017941,
+          "avg_probability": 0.581711973498524,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -39953,6 +40007,26 @@
             "status": "WIN",
             "settled_utc": "2026-12-23T11:01:13.499304Z",
             "profit_1u": 0.25
+          },
+          {
+            "prediction_id": "cb7054b938f895b816f84a7a",
+            "match_id": "ac474bce40887c114d027de7",
+            "tour": "WTA",
+            "player1_name": "Shrivalli Rashmikaa Bhamidipaty",
+            "player2_name": "Dalila Jakupovic",
+            "start_utc": "2026-12-24T05:00:00Z",
+            "predicted_utc": "2026-12-23T15:00:15.408666Z",
+            "model_version": "0.2.0",
+            "pick_side": "1",
+            "predicted_winner_name": "Shrivalli Rashmikaa Bhamidipaty",
+            "model_probability": 0.5777935756128301,
+            "offered_odds": null,
+            "ev": null,
+            "selection_group": "NO_BET",
+            "selection_reason": "real pre-match odds unavailable",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
