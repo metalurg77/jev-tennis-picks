@@ -1,10 +1,43 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-24T11:01:39.413298Z",
-  "generated_warsaw": "2026-12-24T12:01:39.413298+01:00",
-  "last_results_sync_utc": "2026-12-24T11:01:32.782098Z",
+  "generated_utc": "2026-12-24T19:00:48.778237Z",
+  "generated_warsaw": "2026-12-24T20:00:48.778237+01:00",
+  "last_results_sync_utc": "2026-12-24T15:01:06.031780Z",
   "status": "LIVE",
-  "singles": [],
+  "singles": [
+    {
+      "match_id": "bbb11ea3221a64f26b4bb7c5",
+      "tour": "WTA",
+      "surface": "HARD",
+      "start_utc": "2026-12-25T04:30:00Z",
+      "tournament": "W35 Pune",
+      "player1": "Sahaja Yamalapalli",
+      "player2": "Shrivalli Rashmikaa Bhamidipaty",
+      "prediction_id": "2651ae5a8090453dfb8bf00b",
+      "p1": 0.4884285867184291,
+      "p2": 0.511571413281571,
+      "ev": 0.2328871060085862,
+      "decision": "PICK",
+      "model_confidence": 0.7545886505685123,
+      "data_quality": 0.9642857142857143,
+      "decision_reason": "positive EV and quality thresholds passed",
+      "p1_odds": 1.46,
+      "p2_odds": 2.41,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-24T19:00:06.667261Z",
+      "odds_source_updated_utc": "2026-12-24T17:04:59.738000Z",
+      "lock_id": "LOCK_9f96f3d3bf4a98e41196",
+      "locked_utc": "2026-12-24T19:00:14.351499Z",
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "2",
+      "pick_name": "Shrivalli Rashmikaa Bhamidipaty",
+      "pick_probability": 0.511571413281571,
+      "pick_odds": 2.41
+    }
+  ],
   "no_bet": [
     {
       "match_id": "8eb360c225247707b1a5e42d",
@@ -7111,6 +7144,40 @@
       "pick_odds": null,
       "virtual_status": "PENDING",
       "virtual_profit_1u": null
+    },
+    {
+      "match_id": "0be00ed3b7f953e68ee6de85",
+      "tour": "ATP",
+      "surface": "CLAY",
+      "start_utc": "2026-12-25T07:00:00Z",
+      "tournament": "M15 Antalya",
+      "player1": "Dmitry Popko",
+      "player2": "Arda Azkara",
+      "prediction_id": "74aecccd27b932f2b4af3927",
+      "p1": 0.43009946894325424,
+      "p2": 0.5699005310567458,
+      "ev": null,
+      "decision": "NO_BET",
+      "model_confidence": 0.43867688016125417,
+      "data_quality": 0.8214285714285714,
+      "decision_reason": "real pre-match odds unavailable",
+      "p1_odds": null,
+      "p2_odds": null,
+      "bookmaker": null,
+      "odds_fetched_utc": null,
+      "odds_source_updated_utc": null,
+      "lock_id": null,
+      "locked_utc": null,
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "2",
+      "pick_name": "Arda Azkara",
+      "pick_probability": 0.5699005310567458,
+      "pick_odds": null,
+      "virtual_status": "PENDING",
+      "virtual_profit_1u": null
     }
   ],
   "locks": [
@@ -11145,6 +11212,38 @@
       "pick_name": "Ekaterina Alexandrova",
       "pick_probability": 0.8329367546825863,
       "pick_odds": 1.487
+    },
+    {
+      "match_id": "bbb11ea3221a64f26b4bb7c5",
+      "tour": "WTA",
+      "surface": "HARD",
+      "start_utc": "2026-12-25T04:30:00Z",
+      "tournament": "W35 Pune",
+      "player1": "Sahaja Yamalapalli",
+      "player2": "Shrivalli Rashmikaa Bhamidipaty",
+      "prediction_id": "2651ae5a8090453dfb8bf00b",
+      "p1": 0.4884285867184291,
+      "p2": 0.511571413281571,
+      "ev": 0.2328871060085862,
+      "decision": "PICK",
+      "model_confidence": 0.7545886505685123,
+      "data_quality": 0.9642857142857143,
+      "decision_reason": "positive EV and quality thresholds passed",
+      "p1_odds": 1.46,
+      "p2_odds": 2.41,
+      "bookmaker": "Marathonbet",
+      "odds_fetched_utc": "2026-12-24T19:00:06.667261Z",
+      "odds_source_updated_utc": "2026-12-24T17:04:59.738000Z",
+      "lock_id": "LOCK_9f96f3d3bf4a98e41196",
+      "locked_utc": "2026-12-24T19:00:14.351499Z",
+      "settlement_status": null,
+      "settled_utc": null,
+      "profit_1u": null,
+      "settlement_reason": null,
+      "pick_side": "2",
+      "pick_name": "Shrivalli Rashmikaa Bhamidipaty",
+      "pick_probability": 0.511571413281571,
+      "pick_odds": 2.41
     }
   ],
   "results": [
@@ -17364,7 +17463,40 @@
     }
   ],
   "views": {
-    "active_singles": [],
+    "active_singles": [
+      {
+        "match_id": "bbb11ea3221a64f26b4bb7c5",
+        "tour": "WTA",
+        "surface": "HARD",
+        "start_utc": "2026-12-25T04:30:00Z",
+        "tournament": "W35 Pune",
+        "player1": "Sahaja Yamalapalli",
+        "player2": "Shrivalli Rashmikaa Bhamidipaty",
+        "prediction_id": "2651ae5a8090453dfb8bf00b",
+        "p1": 0.4884285867184291,
+        "p2": 0.511571413281571,
+        "ev": 0.2328871060085862,
+        "decision": "PICK",
+        "model_confidence": 0.7545886505685123,
+        "data_quality": 0.9642857142857143,
+        "decision_reason": "positive EV and quality thresholds passed",
+        "p1_odds": 1.46,
+        "p2_odds": 2.41,
+        "bookmaker": "Marathonbet",
+        "odds_fetched_utc": "2026-12-24T19:00:06.667261Z",
+        "odds_source_updated_utc": "2026-12-24T17:04:59.738000Z",
+        "lock_id": "LOCK_9f96f3d3bf4a98e41196",
+        "locked_utc": "2026-12-24T19:00:14.351499Z",
+        "settlement_status": null,
+        "settled_utc": null,
+        "profit_1u": null,
+        "settlement_reason": null,
+        "pick_side": "2",
+        "pick_name": "Shrivalli Rashmikaa Bhamidipaty",
+        "pick_probability": 0.511571413281571,
+        "pick_odds": 2.41
+      }
+    ],
     "active_packages": [],
     "awaiting_singles": [
       {
@@ -23735,7 +23867,7 @@
   },
   "status_counts": {
     "SINGLE": {
-      "pending": 3,
+      "pending": 4,
       "review_required": 6
     },
     "TOP2": {
@@ -24431,11 +24563,11 @@
     "groups": {
       "LOCK": {
         "metrics": {
-          "n": 115,
+          "n": 116,
           "wins": 42,
           "losses": 66,
           "voids": 0,
-          "pending": 2,
+          "pending": 3,
           "review_required": 5,
           "unverifiable": 0,
           "wr": 0.3888888888888889,
@@ -24443,9 +24575,9 @@
           "roi": -0.11898148148148145,
           "pf": 0.8053030303030303,
           "max_dd": 16.278,
-          "avg_odds": 2.9805304347826103,
-          "avg_ev": 0.7164103409934612,
-          "avg_probability": 0.5805624292743611,
+          "avg_odds": 2.975612068965519,
+          "avg_ev": 0.7122420372435916,
+          "avg_probability": 0.5799676791364922,
           "equity": [
             {
               "at": "2026-11-13T07:07:30.850702Z",
@@ -27181,16 +27313,36 @@
             "status": "WIN",
             "settled_utc": "2026-12-20T19:01:07.909229Z",
             "profit_1u": 0.4870000000000001
+          },
+          {
+            "prediction_id": "2651ae5a8090453dfb8bf00b",
+            "match_id": "bbb11ea3221a64f26b4bb7c5",
+            "tour": "WTA",
+            "player1_name": "Sahaja Yamalapalli",
+            "player2_name": "Shrivalli Rashmikaa Bhamidipaty",
+            "start_utc": "2026-12-25T04:30:00Z",
+            "predicted_utc": "2026-12-24T19:00:14.351499Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Shrivalli Rashmikaa Bhamidipaty",
+            "model_probability": 0.511571413281571,
+            "offered_odds": 2.41,
+            "ev": 0.2328871060085862,
+            "selection_group": "LOCK",
+            "selection_reason": "positive EV and quality thresholds passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "NO_BET": {
         "metrics": {
-          "n": 220,
+          "n": 221,
           "wins": 129,
           "losses": 49,
           "voids": 0,
-          "pending": 7,
+          "pending": 8,
           "review_required": 13,
           "unverifiable": 22,
           "wr": 0.7247191011235955,
@@ -27200,7 +27352,7 @@
           "max_dd": 6.533000000000001,
           "avg_odds": 1.4935128205128212,
           "avg_ev": -0.13528847846578926,
-          "avg_probability": 0.5819484289798843,
+          "avg_probability": 0.5818939136046666,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -32316,16 +32468,36 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "74aecccd27b932f2b4af3927",
+            "match_id": "0be00ed3b7f953e68ee6de85",
+            "tour": "ATP",
+            "player1_name": "Dmitry Popko",
+            "player2_name": "Arda Azkara",
+            "start_utc": "2026-12-25T07:00:00Z",
+            "predicted_utc": "2026-12-24T19:00:14.351499Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Arda Azkara",
+            "model_probability": 0.5699005310567458,
+            "offered_odds": null,
+            "ev": null,
+            "selection_group": "NO_BET",
+            "selection_reason": "real pre-match odds unavailable",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       },
       "ALL_PICKS": {
         "metrics": {
-          "n": 335,
+          "n": 337,
           "wins": 171,
           "losses": 115,
           "voids": 0,
-          "pending": 9,
+          "pending": 11,
           "review_required": 18,
           "unverifiable": 22,
           "wr": 0.5979020979020979,
@@ -32333,9 +32505,9 @@
           "roi": -0.01377272727272725,
           "pf": 0.9657478260869562,
           "max_dd": 16.101,
-          "avg_odds": 2.045148387096772,
-          "avg_ev": 0.1806643093981263,
-          "avg_probability": 0.581472638036197,
+          "avg_odds": 2.046321543408358,
+          "avg_ev": 0.18083222835828855,
+          "avg_probability": 0.5812308774079059,
           "equity": [
             {
               "at": "2026-11-13T11:00:02.458581Z",
@@ -40183,6 +40355,46 @@
             "status": "PENDING",
             "settled_utc": null,
             "profit_1u": null
+          },
+          {
+            "prediction_id": "2651ae5a8090453dfb8bf00b",
+            "match_id": "bbb11ea3221a64f26b4bb7c5",
+            "tour": "WTA",
+            "player1_name": "Sahaja Yamalapalli",
+            "player2_name": "Shrivalli Rashmikaa Bhamidipaty",
+            "start_utc": "2026-12-25T04:30:00Z",
+            "predicted_utc": "2026-12-24T19:00:14.351499Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Shrivalli Rashmikaa Bhamidipaty",
+            "model_probability": 0.511571413281571,
+            "offered_odds": 2.41,
+            "ev": 0.2328871060085862,
+            "selection_group": "LOCK",
+            "selection_reason": "positive EV and quality thresholds passed",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
+          },
+          {
+            "prediction_id": "74aecccd27b932f2b4af3927",
+            "match_id": "0be00ed3b7f953e68ee6de85",
+            "tour": "ATP",
+            "player1_name": "Dmitry Popko",
+            "player2_name": "Arda Azkara",
+            "start_utc": "2026-12-25T07:00:00Z",
+            "predicted_utc": "2026-12-24T19:00:14.351499Z",
+            "model_version": "0.2.0",
+            "pick_side": "2",
+            "predicted_winner_name": "Arda Azkara",
+            "model_probability": 0.5699005310567458,
+            "offered_odds": null,
+            "ev": null,
+            "selection_group": "NO_BET",
+            "selection_reason": "real pre-match odds unavailable",
+            "status": "PENDING",
+            "settled_utc": null,
+            "profit_1u": null
           }
         ]
       }
@@ -40312,11 +40524,11 @@
           },
           {
             "label": "2.00-2.49",
-            "n": 30,
+            "n": 31,
             "wins": 14,
             "losses": 15,
             "voids": 0,
-            "pending": 1,
+            "pending": 2,
             "review_required": 0,
             "unverifiable": 0,
             "wr": 0.4827586206896552,
@@ -40324,9 +40536,9 @@
             "roi": 0.08293103448275865,
             "pf": 1.1603333333333334,
             "max_dd": 4.0,
-            "avg_odds": 2.2215000000000003,
-            "avg_ev": 0.23635597796044827,
-            "avg_probability": 0.5566191484787328,
+            "avg_odds": 2.2275806451612907,
+            "avg_ev": 0.23624407886522694,
+            "avg_probability": 0.5551659957304373,
             "equity": [
               {
                 "at": "2026-11-15T23:00:07.910729Z",
@@ -40941,11 +41153,11 @@
           },
           {
             "label": "20-50%",
-            "n": 35,
+            "n": 36,
             "wins": 13,
             "losses": 22,
             "voids": 0,
-            "pending": 0,
+            "pending": 1,
             "review_required": 0,
             "unverifiable": 0,
             "wr": 0.37142857142857144,
@@ -40953,9 +41165,9 @@
             "roi": -0.2193714285714286,
             "pf": 0.6509999999999999,
             "max_dd": 12.129999999999999,
-            "avg_odds": 2.379485714285714,
-            "avg_ev": 0.3479344208486444,
-            "avg_probability": 0.5796346780923898,
+            "avg_odds": 2.380333333333333,
+            "avg_ev": 0.34473866210308723,
+            "avg_probability": 0.5777440318476449,
             "equity": [
               {
                 "at": "2026-11-15T23:00:07.910729Z",
@@ -43745,11 +43957,11 @@
           },
           {
             "label": "2.00-2.49",
-            "n": 44,
+            "n": 45,
             "wins": 20,
             "losses": 22,
             "voids": 0,
-            "pending": 1,
+            "pending": 2,
             "review_required": 1,
             "unverifiable": 0,
             "wr": 0.47619047619047616,
@@ -43757,9 +43969,9 @@
             "roi": 0.05761904761904767,
             "pf": 1.11,
             "max_dd": 7.524999999999999,
-            "avg_odds": 2.203409090909091,
-            "avg_ev": 0.21783958354707164,
-            "avg_probability": 0.5526481179429047,
+            "avg_odds": 2.208,
+            "avg_ev": 0.2181739729351053,
+            "avg_probability": 0.551735302283764,
             "equity": [
               {
                 "at": "2026-11-13T11:00:02.458581Z",
@@ -45115,11 +45327,11 @@
           },
           {
             "label": "20-50%",
-            "n": 41,
+            "n": 42,
             "wins": 16,
             "losses": 25,
             "voids": 0,
-            "pending": 0,
+            "pending": 1,
             "review_required": 0,
             "unverifiable": 0,
             "wr": 0.3902439024390244,
@@ -45127,9 +45339,9 @@
             "roi": -0.16982926829268286,
             "pf": 0.7214800000000002,
             "max_dd": 13.129999999999999,
-            "avg_odds": 2.3623658536585364,
-            "avg_ev": 0.3359937232726693,
-            "avg_probability": 0.5768973156123087,
+            "avg_odds": 2.3634999999999997,
+            "avg_ev": 0.3335388038140007,
+            "avg_probability": 0.5753419369853864,
             "equity": [
               {
                 "at": "2026-11-13T18:00:03.834687Z",
