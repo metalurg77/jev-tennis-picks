@@ -1,8 +1,8 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-24T19:00:48.778237Z",
-  "generated_warsaw": "2026-12-24T20:00:48.778237+01:00",
-  "last_results_sync_utc": "2026-12-24T15:01:06.031780Z",
+  "generated_utc": "2026-12-24T23:00:11.123552Z",
+  "generated_warsaw": "2026-12-25T00:00:11.123552+01:00",
+  "last_results_sync_utc": "2026-12-24T23:00:06.082376Z",
   "status": "LIVE",
   "singles": [
     {
@@ -7142,7 +7142,7 @@
       "pick_name": "Sapfo Sakellaridi",
       "pick_probability": 0.5440882152371409,
       "pick_odds": null,
-      "virtual_status": "PENDING",
+      "virtual_status": "UNVERIFIABLE",
       "virtual_profit_1u": null
     },
     {
@@ -27342,9 +27342,9 @@
           "wins": 129,
           "losses": 49,
           "voids": 0,
-          "pending": 8,
+          "pending": 7,
           "review_required": 13,
-          "unverifiable": 22,
+          "unverifiable": 23,
           "wr": 0.7247191011235955,
           "profit": 8.911000000000001,
           "roi": 0.050061797752808994,
@@ -32465,8 +32465,8 @@
             "ev": null,
             "selection_group": "NO_BET",
             "selection_reason": "real pre-match odds unavailable",
-            "status": "PENDING",
-            "settled_utc": null,
+            "status": "UNVERIFIABLE",
+            "settled_utc": "2026-12-24T23:00:06.082376Z",
             "profit_1u": null
           },
           {
@@ -32497,9 +32497,9 @@
           "wins": 171,
           "losses": 115,
           "voids": 0,
-          "pending": 11,
+          "pending": 10,
           "review_required": 18,
-          "unverifiable": 22,
+          "unverifiable": 23,
           "wr": 0.5979020979020979,
           "profit": -3.938999999999994,
           "roi": -0.01377272727272725,
@@ -40352,8 +40352,8 @@
             "ev": null,
             "selection_group": "NO_BET",
             "selection_reason": "real pre-match odds unavailable",
-            "status": "PENDING",
-            "settled_utc": null,
+            "status": "UNVERIFIABLE",
+            "settled_utc": "2026-12-24T23:00:06.082376Z",
             "profit_1u": null
           },
           {
