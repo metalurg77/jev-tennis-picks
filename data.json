@@ -1,43 +1,10 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-25T07:00:32.120156Z",
-  "generated_warsaw": "2026-12-25T08:00:32.120156+01:00",
-  "last_results_sync_utc": "2026-12-25T03:00:05.279591Z",
+  "generated_utc": "2026-12-25T11:00:12.231039Z",
+  "generated_warsaw": "2026-12-25T12:00:12.231039+01:00",
+  "last_results_sync_utc": "2026-12-25T07:01:06.544204Z",
   "status": "LIVE",
-  "singles": [
-    {
-      "match_id": "557d1b6429b07122064a1fb1",
-      "tour": "ATP",
-      "surface": "HARD",
-      "start_utc": "2026-12-25T10:00:00Z",
-      "tournament": "M15 Monastir",
-      "player1": "Kris Van Wyk",
-      "player2": "Ammar Elamin",
-      "prediction_id": "633736fb2b3caa030d959ea9",
-      "p1": 0.47875933399359527,
-      "p2": 0.5212406660064047,
-      "ev": 0.4959607114383817,
-      "decision": "PICK",
-      "model_confidence": 0.4910810949765759,
-      "data_quality": 0.8571428571428571,
-      "decision_reason": "positive EV and quality thresholds passed",
-      "p1_odds": 1.393,
-      "p2_odds": 2.87,
-      "bookmaker": "Marathonbet",
-      "odds_fetched_utc": "2026-12-25T07:00:09.709181Z",
-      "odds_source_updated_utc": "2026-12-25T05:03:21.430000Z",
-      "lock_id": "LOCK_ea1affb2c5b40629c5ea",
-      "locked_utc": "2026-12-25T07:00:11.052036Z",
-      "settlement_status": null,
-      "settled_utc": null,
-      "profit_1u": null,
-      "settlement_reason": null,
-      "pick_side": "2",
-      "pick_name": "Ammar Elamin",
-      "pick_probability": 0.5212406660064047,
-      "pick_odds": 2.87
-    }
-  ],
+  "singles": [],
   "no_bet": [
     {
       "match_id": "8eb360c225247707b1a5e42d",
@@ -17529,7 +17496,9 @@
     }
   ],
   "views": {
-    "active_singles": [
+    "active_singles": [],
+    "active_packages": [],
+    "awaiting_singles": [
       {
         "match_id": "557d1b6429b07122064a1fb1",
         "tour": "ATP",
@@ -17561,10 +17530,7 @@
         "pick_name": "Ammar Elamin",
         "pick_probability": 0.5212406660064047,
         "pick_odds": 2.87
-      }
-    ],
-    "active_packages": [],
-    "awaiting_singles": [
+      },
       {
         "match_id": "bbb11ea3221a64f26b4bb7c5",
         "tour": "WTA",
