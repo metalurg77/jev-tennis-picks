@@ -1,8 +1,8 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-25T19:01:09.373741Z",
-  "generated_warsaw": "2026-12-25T20:01:09.373741+01:00",
-  "last_results_sync_utc": "2026-12-25T19:01:04.103026Z",
+  "generated_utc": "2026-12-26T15:01:10.155247Z",
+  "generated_warsaw": "2026-12-26T16:01:10.155247+01:00",
+  "last_results_sync_utc": "2026-12-26T15:01:05.075622Z",
   "status": "LIVE",
   "singles": [],
   "no_bet": [
@@ -7211,7 +7211,7 @@
       "pick_name": "Adelina Lachinova",
       "pick_probability": 0.5593399830512251,
       "pick_odds": null,
-      "virtual_status": "PENDING",
+      "virtual_status": "UNVERIFIABLE",
       "virtual_profit_1u": null
     },
     {
@@ -27608,9 +27608,9 @@
           "wins": 129,
           "losses": 49,
           "voids": 0,
-          "pending": 9,
+          "pending": 8,
           "review_required": 14,
-          "unverifiable": 24,
+          "unverifiable": 25,
           "wr": 0.7247191011235955,
           "profit": 8.911000000000001,
           "roi": 0.050061797752808994,
@@ -32811,8 +32811,8 @@
             "ev": null,
             "selection_group": "NO_BET",
             "selection_reason": "real pre-match odds unavailable",
-            "status": "PENDING",
-            "settled_utc": null,
+            "status": "UNVERIFIABLE",
+            "settled_utc": "2026-12-26T15:01:05.075622Z",
             "profit_1u": null
           },
           {
@@ -32843,9 +32843,9 @@
           "wins": 172,
           "losses": 116,
           "voids": 0,
-          "pending": 11,
+          "pending": 10,
           "review_required": 19,
-          "unverifiable": 24,
+          "unverifiable": 25,
           "wr": 0.5972222222222222,
           "profit": -3.0689999999999937,
           "roi": -0.010656249999999978,
@@ -40826,8 +40826,8 @@
             "ev": null,
             "selection_group": "NO_BET",
             "selection_reason": "real pre-match odds unavailable",
-            "status": "PENDING",
-            "settled_utc": null,
+            "status": "UNVERIFIABLE",
+            "settled_utc": "2026-12-26T15:01:05.075622Z",
             "profit_1u": null
           },
           {
