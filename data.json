@@ -1,8 +1,8 @@
 {
   "schema": "jev-tennis-public-v7",
-  "generated_utc": "2026-12-26T19:01:11.178236Z",
-  "generated_warsaw": "2026-12-26T20:01:11.178236+01:00",
-  "last_results_sync_utc": "2026-12-26T19:01:05.412274Z",
+  "generated_utc": "2026-12-26T23:00:14.963470Z",
+  "generated_warsaw": "2026-12-27T00:00:14.963470+01:00",
+  "last_results_sync_utc": "2026-12-26T23:00:07.945620Z",
   "status": "LIVE",
   "singles": [],
   "no_bet": [
@@ -7279,7 +7279,7 @@
       "pick_name": "Petr Nesterov",
       "pick_probability": 0.5070578414523312,
       "pick_odds": null,
-      "virtual_status": "PENDING",
+      "virtual_status": "UNVERIFIABLE",
       "virtual_profit_1u": null
     }
   ],
@@ -27608,9 +27608,9 @@
           "wins": 129,
           "losses": 49,
           "voids": 0,
-          "pending": 7,
+          "pending": 6,
           "review_required": 14,
-          "unverifiable": 26,
+          "unverifiable": 27,
           "wr": 0.7247191011235955,
           "profit": 8.911000000000001,
           "roi": 0.050061797752808994,
@@ -32831,8 +32831,8 @@
             "ev": null,
             "selection_group": "NO_BET",
             "selection_reason": "real pre-match odds unavailable",
-            "status": "PENDING",
-            "settled_utc": null,
+            "status": "UNVERIFIABLE",
+            "settled_utc": "2026-12-26T23:00:07.945620Z",
             "profit_1u": null
           }
         ]
@@ -32843,9 +32843,9 @@
           "wins": 172,
           "losses": 116,
           "voids": 0,
-          "pending": 9,
+          "pending": 8,
           "review_required": 19,
-          "unverifiable": 26,
+          "unverifiable": 27,
           "wr": 0.5972222222222222,
           "profit": -3.0689999999999937,
           "roi": -0.010656249999999978,
@@ -40846,8 +40846,8 @@
             "ev": null,
             "selection_group": "NO_BET",
             "selection_reason": "real pre-match odds unavailable",
-            "status": "PENDING",
-            "settled_utc": null,
+            "status": "UNVERIFIABLE",
+            "settled_utc": "2026-12-26T23:00:07.945620Z",
             "profit_1u": null
           }
         ]
